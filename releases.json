@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.4",
+    "name": "Oasis Launcher 1.4",
+    "body": "## What's New in Oasis Launcher 1.4\n\n- **Interactive Extensions Fixed:**\n  - Extension popups (uBlock Origin, Dark Reader, Bitwarden, etc.) now render in-window using GeckoView's TextureView backend with proper active/focus handoff, keyboard (`imePadding`) support, link/dashboard opening (`onNewSession`), downloads, and JS/file prompts — working in both Browser Mode and full-screen web apps.\n  - Wired extension `ActionDelegate` and `TabDelegate` on the main thread across install, enable, update, and refresh, and fixed per-tab/default action merging.\n  - The Extensions sheet now lists all enabled extensions with both quick action triggers and direct 1-tap Settings buttons.\n- **Full Oasis Launcher Branding:** Updated app label, release slug (`oasis-launcher`), APK filename (`oasis-launcher-1.4-android-release.apk`), and downloads metadata to **Oasis Launcher**.\n",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-f25d534fba2603a7759e",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.4-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-f25d534fba2603a7759e/oasis-launcher-1.4-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:463e69034b55c76c9bd8cc6fe19135003165f6e4a006d427fa4bf35c76c2fbdd"
+      }
+    ]
+  },
+  {
     "tag_name": "kiosk-launcher-v1.3",
     "name": "Oasis Browser 1.3",
     "body": "## What's New in Oasis Browser 1.3\n\n- **Oasis Browser Rebrand & New Icon:** Renamed to **Oasis Browser** — a minimal, zero-tracking Android browser with full Firefox extension support and true full-screen web apps instead of clunky PWA views. Upgrades existing installs in place without losing saved sites, tabs, or extensions.\n- **FreeChat-Inspired Theme Engine & Appearance Studio:** Choose from 4 styles (**Tonal**, **Expressive**, **Editorial**, **Cyber Glass**), 8 curated palettes led by **Oasis** emerald-teal (or Android 12+ Wallpaper dynamic color), **AMOLED true black**, and **Sans / Editorial / Mono** typography with a live preview.\n- **Zero-Tracking Privacy Defaults:** Built-in Global Privacy Control (`Sec-GPC`), Firefox Total Cookie Protection (cross-site cookie isolation), fingerprinting/cryptomining/tracker blocking, tracking query-parameter stripping, and browsing history kept off by default.\n- **Scroll-to-Hide Browser Chrome:** Scrolling down on any website smoothly slides the bottom toolbar (search, back/forward, extensions, tabs, menu) away with zero page reflow; scrolling back up or reaching the top brings it right back (toggleable in Browser Settings).\n",
@@ -8,18 +25,42 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/kiosk-launcher-v1.3",
     "assets": [
       {
-        "name": "kiosk-launcher-1.3-android-release.apk",
-        "size": 194451360,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.3/kiosk-launcher-1.3-android-release.apk",
-        "download_count": 0,
-        "digest": "sha256:2ba6ebf4fc1921ef1ae16bade9130332b43550aceccb6ade0f23ea603fa84445"
-      },
-      {
         "name": "kiosk-launcher-1.3-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.3/kiosk-launcher-1.3-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:c8d9c98ff0cfb84a6790039a30e1254068b449cd42d97cd9e1ea391e97e9a3d7"
+      },
+      {
+        "name": "kiosk-launcher-1.3-android-release.apk",
+        "size": 194451360,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.3/kiosk-launcher-1.3-android-release.apk",
+        "download_count": 1,
+        "digest": "sha256:2ba6ebf4fc1921ef1ae16bade9130332b43550aceccb6ade0f23ea603fa84445"
+      }
+    ]
+  },
+  {
+    "tag_name": "freeboard-v0.0.0-aab8553",
+    "name": "FreeBoard 0.0.0-aab8553",
+    "body": "Initial FreeBoard build.\n- On-device LiteRT-LM cleanup (Gemma 3 1B .litertlm), GPU with CPU fallback.\n- Cloud cleanup via OpenAI-compatible, Gemini or Anthropic endpoints.\n- Rewrite action with Clean up, Professional, Friendly, Casual, Confident and Concise tones.\n- Shared model folder support (FreeChat-style) in non-Play builds.",
+    "published_at": "2026-12-07T04:39:44Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.0.0-aab8553",
+    "assets": [
+      {
+        "name": "freeboard-0.0.0-aab8553-android.apk",
+        "size": 118298329,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-android.apk",
+        "download_count": 0,
+        "digest": "sha256:840df0d107104a1fed7435dd2eb180a0545ab2a6489deab8ba8fe4453ef5fac7"
+      },
+      {
+        "name": "freeboard-0.0.0-aab8553-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:17182165ef16c83bb9f5435ee57344ccc3eeee50da078863e0b46de6cc30e0c9"
       }
     ]
   },
@@ -56,18 +97,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/kiosk-launcher-v1.1",
     "assets": [
       {
-        "name": "kiosk-launcher-1.1-android-release.apk",
-        "size": 194385760,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.1/kiosk-launcher-1.1-android-release.apk",
-        "download_count": 2,
-        "digest": "sha256:92d213207f4c5553979ad0bc1b2c2d7e9987e215550042745bd9d46360332f98"
-      },
-      {
         "name": "kiosk-launcher-1.1-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.1/kiosk-launcher-1.1-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:5e87bbb38673b51a3f0077b66688a8da611c30bbf258a9375b1f8284e69dc12c"
+      },
+      {
+        "name": "kiosk-launcher-1.1-android-release.apk",
+        "size": 194385760,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.1/kiosk-launcher-1.1-android-release.apk",
+        "download_count": 2,
+        "digest": "sha256:92d213207f4c5553979ad0bc1b2c2d7e9987e215550042745bd9d46360332f98"
       }
     ]
   },
@@ -80,18 +121,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/webpage-parser-v0.0.0-7681c2e",
     "assets": [
       {
-        "name": "webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
-        "size": 112,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:0b48f66b894c9e70726293619fe994d1e7a809e812c97606820b97a9bc2a16c0"
-      },
-      {
         "name": "webpage-parser-0.0.0-7681c2e-windows-main.exe",
         "size": 17999376,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-windows-main.exe",
         "download_count": 1,
         "digest": "sha256:a8c9aaf219d46ee4c4d5a951a291d1ba350fd31384488f4d4999bee8e699ac5d"
+      },
+      {
+        "name": "webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
+        "size": 112,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:0b48f66b894c9e70726293619fe994d1e7a809e812c97606820b97a9bc2a16c0"
       }
     ]
   },
@@ -128,18 +169,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/stremio-switch-v0.5.0",
     "assets": [
       {
-        "name": "stremio-switch-0.5.0-SHA256SUMS.txt",
-        "size": 189,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/stremio-switch-v0.5.0/stremio-switch-0.5.0-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:239fd65c526af0e865f5eda165cba92e0e2bf3800ff667aa5f954bc49a31f640"
-      },
-      {
         "name": "stremio-switch-0.5.0-switch.nro",
         "size": 32548250,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/stremio-switch-v0.5.0/stremio-switch-0.5.0-switch.nro",
         "download_count": 1,
         "digest": "sha256:8bbbe759b6922b297d661ae35ce3bbdaf3e9ae41519e5ec7792211646cfe1f39"
+      },
+      {
+        "name": "stremio-switch-0.5.0-SHA256SUMS.txt",
+        "size": 189,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/stremio-switch-v0.5.0/stremio-switch-0.5.0-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:239fd65c526af0e865f5eda165cba92e0e2bf3800ff667aa5f954bc49a31f640"
       },
       {
         "name": "stremio-switch-0.5.0.zip",
@@ -183,11 +224,11 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v3",
     "assets": [
       {
-        "name": "moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
-        "size": 41352081,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
+        "name": "moonlight-3-android-nonroot_game-universal-debug.apk",
+        "size": 108714079,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-universal-debug.apk",
         "download_count": 1,
-        "digest": "sha256:5667582dfb5685d4fb192ab59662d4a109e6f8708e6bf538e001978a418c9cf6"
+        "digest": "sha256:22d8daad49d6701d86bd84edcf166dbc6023b37c8a09470a74f3afb606c0d05f"
       },
       {
         "name": "moonlight-3-android-nonroot_game-armeabi-v7a-debug.apk",
@@ -197,18 +238,11 @@
         "digest": "sha256:f19e9fcba49509d99fdd087a4d86781caa85786ba9236235eacd5b60503dd7cc"
       },
       {
-        "name": "moonlight-3-android-nonroot_game-universal-debug.apk",
-        "size": 108714079,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-universal-debug.apk",
+        "name": "moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
+        "size": 41352081,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
         "download_count": 1,
-        "digest": "sha256:22d8daad49d6701d86bd84edcf166dbc6023b37c8a09470a74f3afb606c0d05f"
-      },
-      {
-        "name": "moonlight-3-android-nonroot_game-x86-debug.apk",
-        "size": 51021521,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:016952c51e1130f7423a4f39d381b3a36c1f2e70a583d39ffc32ec5de7553712"
+        "digest": "sha256:5667582dfb5685d4fb192ab59662d4a109e6f8708e6bf538e001978a418c9cf6"
       },
       {
         "name": "moonlight-3-android-nonroot_game-x86_64-debug.apk",
@@ -216,6 +250,13 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86_64-debug.apk",
         "download_count": 1,
         "digest": "sha256:8ee9f462de67306014eeeaf520344ac52f23245d673c57df62bd8705129e2ae9"
+      },
+      {
+        "name": "moonlight-3-android-nonroot_game-x86-debug.apk",
+        "size": 51021521,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:016952c51e1130f7423a4f39d381b3a36c1f2e70a583d39ffc32ec5de7553712"
       },
       {
         "name": "moonlight-3-SHA256SUMS.txt",
@@ -235,18 +276,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/kiosk-launcher-v1.0",
     "assets": [
       {
-        "name": "kiosk-launcher-1.0-android-debug.apk",
-        "size": 198494778,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.0/kiosk-launcher-1.0-android-debug.apk",
-        "download_count": 3,
-        "digest": "sha256:a4d180fec0cc5d64b8f20ab26ab4b7c1f661d70cadb6827b8fb9d1db524848e5"
-      },
-      {
         "name": "kiosk-launcher-1.0-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.0/kiosk-launcher-1.0-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:9e57c844c80b8e5c2a7245cc4d297e799df5d5aac184cf98031bcbf1350f8be1"
+      },
+      {
+        "name": "kiosk-launcher-1.0-android-debug.apk",
+        "size": 198494778,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.0/kiosk-launcher-1.0-android-debug.apk",
+        "download_count": 3,
+        "digest": "sha256:a4d180fec0cc5d64b8f20ab26ab4b7c1f661d70cadb6827b8fb9d1db524848e5"
       }
     ]
   },
@@ -259,18 +300,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/integer-scale-v0.0.0-65e9c1e",
     "assets": [
       {
-        "name": "integer-scale-0.0.0-65e9c1e-powershell.ps1",
-        "size": 30586,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-powershell.ps1",
-        "download_count": 1,
-        "digest": "sha256:ec6e9eb252cab483799daeae562618261b5fcad4e6e343f8009a2fc8525aa18a"
-      },
-      {
         "name": "integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:9b917996c43f09efcdcf72800e70a25dc2a30bd30731e7e8d6121393ed1ffbb1"
+      },
+      {
+        "name": "integer-scale-0.0.0-65e9c1e-powershell.ps1",
+        "size": 30586,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-powershell.ps1",
+        "download_count": 1,
+        "digest": "sha256:ec6e9eb252cab483799daeae562618261b5fcad4e6e343f8009a2fc8525aa18a"
       }
     ]
   },
@@ -283,18 +324,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.0.0",
     "assets": [
       {
-        "name": "freechat-1.0.0-android-debug.apk",
-        "size": 138177927,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-android-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:82a30c75d59489bbd652b96768cfd31819ebf447a4340d7bb384557219bc2d2b"
-      },
-      {
         "name": "freechat-1.0.0-SHA256SUMS.txt",
         "size": 99,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:d78944ddff28ef8964350ff20bdded47df07d9057d6142c8643347b56ccd795b"
+      },
+      {
+        "name": "freechat-1.0.0-android-debug.apk",
+        "size": 138177927,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-android-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:82a30c75d59489bbd652b96768cfd31819ebf447a4340d7bb384557219bc2d2b"
       }
     ]
   },
@@ -314,18 +355,18 @@
         "digest": "sha256:66344db5846993aca00c362748a39c51ec3c82ce1eb0f03386445da820ebabea"
       },
       {
-        "name": "couchfront-1.1.111-windows-portable.exe",
-        "size": 20592640,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-portable.exe",
-        "download_count": 1,
-        "digest": "sha256:a4e588dd52c520e31c0d27308be31741ee472658095ce10b0eea1db217672050"
-      },
-      {
         "name": "couchfront-1.1.111-windows-setup.exe",
         "size": 5352702,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-setup.exe",
         "download_count": 1,
         "digest": "sha256:1ebcde7228d5f6ca74970ccb0b2b9fad6996ad6f0264a1bcf169169d2b9ef511"
+      },
+      {
+        "name": "couchfront-1.1.111-windows-portable.exe",
+        "size": 20592640,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-portable.exe",
+        "download_count": 1,
+        "digest": "sha256:a4e588dd52c520e31c0d27308be31741ee472658095ce10b0eea1db217672050"
       }
     ]
   },
@@ -338,18 +379,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.18",
     "assets": [
       {
+        "name": "android-resolution-changer-1.0.18-SHA256SUMS.txt",
+        "size": 350,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:310af10362f6a9badfe6355bc3bfaf240fd559940f98e8c7232abceeb4b9028f"
+      },
+      {
         "name": "android-resolution-changer-1.0.18-android-debug.apk",
         "size": 25877148,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-debug.apk",
         "download_count": 1,
         "digest": "sha256:7f3092ce115069e012d12c509f2bf0f9b3a7f63322da6fe12f41e057d5a7a603"
-      },
-      {
-        "name": "android-resolution-changer-1.0.18-android-release.apk",
-        "size": 21203627,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-release.apk",
-        "download_count": 0,
-        "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       },
       {
         "name": "android-resolution-changer-1.0.18-android.apk",
@@ -359,11 +400,11 @@
         "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       },
       {
-        "name": "android-resolution-changer-1.0.18-SHA256SUMS.txt",
-        "size": 350,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:310af10362f6a9badfe6355bc3bfaf240fd559940f98e8c7232abceeb4b9028f"
+        "name": "android-resolution-changer-1.0.18-android-release.apk",
+        "size": 21203627,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       }
     ]
   }
