@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "kiosk-launcher-v1.3",
+    "name": "Oasis Browser 1.3",
+    "body": "## What's New in Oasis Browser 1.3\n\n- **Oasis Browser Rebrand & New Icon:** Renamed to **Oasis Browser** — a minimal, zero-tracking Android browser with full Firefox extension support and true full-screen web apps instead of clunky PWA views. Upgrades existing installs in place without losing saved sites, tabs, or extensions.\n- **FreeChat-Inspired Theme Engine & Appearance Studio:** Choose from 4 styles (**Tonal**, **Expressive**, **Editorial**, **Cyber Glass**), 8 curated palettes led by **Oasis** emerald-teal (or Android 12+ Wallpaper dynamic color), **AMOLED true black**, and **Sans / Editorial / Mono** typography with a live preview.\n- **Zero-Tracking Privacy Defaults:** Built-in Global Privacy Control (`Sec-GPC`), Firefox Total Cookie Protection (cross-site cookie isolation), fingerprinting/cryptomining/tracker blocking, tracking query-parameter stripping, and browsing history kept off by default.\n- **Scroll-to-Hide Browser Chrome:** Scrolling down on any website smoothly slides the bottom toolbar (search, back/forward, extensions, tabs, menu) away with zero page reflow; scrolling back up or reaching the top brings it right back (toggleable in Browser Settings).\n",
+    "published_at": "2026-12-07T04:26:59Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/kiosk-launcher-v1.3",
+    "assets": [
+      {
+        "name": "kiosk-launcher-1.3-android-release.apk",
+        "size": 194451360,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.3/kiosk-launcher-1.3-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:2ba6ebf4fc1921ef1ae16bade9130332b43550aceccb6ade0f23ea603fa84445"
+      },
+      {
+        "name": "kiosk-launcher-1.3-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.3/kiosk-launcher-1.3-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:c8d9c98ff0cfb84a6790039a30e1254068b449cd42d97cd9e1ea391e97e9a3d7"
+      }
+    ]
+  },
+  {
     "tag_name": "kiosk-launcher-v1.2",
     "name": "Kiosk Launcher 1.2",
     "body": "## What's New in Kiosk Launcher 1.2\n\n- **Custom Browser Home Page:** Set any website as your in-app Browser home page from Browser Settings or by long-pressing the **Browser** tile on the launcher grid (or clear it anytime to return to the built-in Favorites New Tab Page).\n- **Quick Private Window Launch:** Long-press the **Browser** tile on the launcher grid and tap **Open private window** to launch directly into a private tab.\n- **Bottom Search Icon & Full-Screen Reading:** Removed the persistent top address bar (keeping only a thin loading bar while loading) and replaced the bottom Home icon with a **Search** icon that opens a bottom-anchored address bar overlay with pre-selected editable text, Copy, Share, Reload/Stop, and upward autocomplete suggestions.\n",
@@ -11,14 +35,14 @@
         "name": "kiosk-launcher-1.2-android-release.apk",
         "size": 194402148,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.2/kiosk-launcher-1.2-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:764f0603fd74a4aca738d72b40f9229013861477c000b3bc6f3bda6710198519"
       },
       {
         "name": "kiosk-launcher-1.2-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.2/kiosk-launcher-1.2-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:5dd8449807e371bca8a209e22f11b3d587849942d8d42e263c83fd852a20d024"
       }
     ]
