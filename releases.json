@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.6",
+    "name": "Oasis Launcher 1.6",
+    "body": "Home returns to the Oasis launcher, fixed browser menu scrolling, and added a floating download progress bubble with a 15-second dismissible download toast.",
+    "published_at": "2026-12-07T05:13:35Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.6",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.6-android-release.apk",
+        "size": 194484128,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:f98ca9935881e3bb8c899c462302bcf7579322fe0b7a5d50ee7b8c25844cdbbc"
+      },
+      {
+        "name": "oasis-launcher-1.6-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:9c66e08c40e253b1adad32fe60ed2623be8531dab858261f194eb0d4141d92ba"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.5",
     "name": "Oasis Launcher 1.5",
     "body": "Added top-only pull-down-to-refresh across Browser Mode and full-screen web apps (only engages when the gesture starts at the top of the page, with Gecko APZ inner-scroll and preventDefault protection).",
@@ -35,14 +59,14 @@
         "name": "oasis-launcher-1.4-android-release.apk",
         "size": 194467740,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-android-release.apk",
-        "download_count": 0,
+        "download_count": 3,
         "digest": "sha256:b7dd0ef5cb814b52a53ac8156ea3d5fd69b47a7ed2ac5e1ea0d56fe3b81e9c5b"
       },
       {
         "name": "oasis-launcher-1.4-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:463e69034b55c76c9bd8cc6fe19135003165f6e4a006d427fa4bf35c76c2fbdd"
       }
     ]
@@ -59,14 +83,14 @@
         "name": "freeboard-0.0.0-aab8553-android.apk",
         "size": 118298329,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-android.apk",
-        "download_count": 1,
+        "download_count": 4,
         "digest": "sha256:840df0d107104a1fed7435dd2eb180a0545ab2a6489deab8ba8fe4453ef5fac7"
       },
       {
         "name": "freeboard-0.0.0-aab8553-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-SHA256SUMS.txt",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:17182165ef16c83bb9f5435ee57344ccc3eeee50da078863e0b46de6cc30e0c9"
       }
     ]
