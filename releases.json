@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.5",
+    "name": "Oasis Launcher 1.5",
+    "body": "Added top-only pull-down-to-refresh across Browser Mode and full-screen web apps (only engages when the gesture starts at the top of the page, with Gecko APZ inner-scroll and preventDefault protection).",
+    "published_at": "2026-12-07T05:01:19Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.5",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.5-android-release.apk",
+        "size": 194467744,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.5/oasis-launcher-1.5-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:32be82ea2d1945198d40f9351b8295b4e3ff669dced461045f73ef6fa3b534b1"
+      },
+      {
+        "name": "oasis-launcher-1.5-SHA256SUMS.txt",
+        "size": 106,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.5/oasis-launcher-1.5-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:ee5df6cf226416df6d4d4740e95b5a96fdddc066ca98500ac9050069fbf295f2"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.4",
     "name": "Oasis Launcher 1.4",
     "body": "## What's New in Oasis Launcher 1.4\n\n- **Interactive Extensions Fixed:**\n  - Extension popups (uBlock Origin, Dark Reader, Bitwarden, etc.) now render in-window using GeckoView's TextureView backend with proper active/focus handoff, keyboard (`imePadding`) support, link/dashboard opening (`onNewSession`), downloads, and JS/file prompts — working in both Browser Mode and full-screen web apps.\n  - Wired extension `ActionDelegate` and `TabDelegate` on the main thread across install, enable, update, and refresh, and fixed per-tab/default action merging.\n  - The Extensions sheet now lists all enabled extensions with both quick action triggers and direct 1-tap Settings buttons.\n- **Full Oasis Launcher Branding:** Updated app label, release slug (`oasis-launcher`), APK filename (`oasis-launcher-1.4-android-release.apk`), and downloads metadata to **Oasis Launcher**.\n",
@@ -35,14 +59,14 @@
         "name": "freeboard-0.0.0-aab8553-android.apk",
         "size": 118298329,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-android.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:840df0d107104a1fed7435dd2eb180a0545ab2a6489deab8ba8fe4453ef5fac7"
       },
       {
         "name": "freeboard-0.0.0-aab8553-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:17182165ef16c83bb9f5435ee57344ccc3eeee50da078863e0b46de6cc30e0c9"
       }
     ]
