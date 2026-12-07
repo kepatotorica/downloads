@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "kiosk-launcher-v1.2",
+    "name": "Kiosk Launcher 1.2",
+    "body": "## What's New in Kiosk Launcher 1.2\n\n- **Custom Browser Home Page:** Set any website as your in-app Browser home page from Browser Settings or by long-pressing the **Browser** tile on the launcher grid (or clear it anytime to return to the built-in Favorites New Tab Page).\n- **Quick Private Window Launch:** Long-press the **Browser** tile on the launcher grid and tap **Open private window** to launch directly into a private tab.\n- **Bottom Search Icon & Full-Screen Reading:** Removed the persistent top address bar (keeping only a thin loading bar while loading) and replaced the bottom Home icon with a **Search** icon that opens a bottom-anchored address bar overlay with pre-selected editable text, Copy, Share, Reload/Stop, and upward autocomplete suggestions.\n",
+    "published_at": "2026-12-07T03:26:09Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/kiosk-launcher-v1.2",
+    "assets": [
+      {
+        "name": "kiosk-launcher-1.2-android-release.apk",
+        "size": 194402148,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.2/kiosk-launcher-1.2-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:764f0603fd74a4aca738d72b40f9229013861477c000b3bc6f3bda6710198519"
+      },
+      {
+        "name": "kiosk-launcher-1.2-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.2/kiosk-launcher-1.2-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:5dd8449807e371bca8a209e22f11b3d587849942d8d42e263c83fd852a20d024"
+      }
+    ]
+  },
+  {
     "tag_name": "kiosk-launcher-v1.1",
     "name": "Kiosk Launcher 1.1",
     "body": "## What's New in Kiosk Launcher 1.1\n\n- **Permanent Browser Mode:** Always-available **Browser** tile on the launcher grid opening a full tabbed GeckoView browser with persistent tabs, private tabs, favorites + New Tab Page, opt-in browsing history (off by default), desktop site toggle, find-in-page, downloads, and web prompts.\n- **Full WebExtension Support:** Dedicated extension process, AMO web install API (`addons.mozilla.org`), extension toolbar actions & popups (`🧩`), tab APIs (`browser.tabs.*`) and options pages, interactive install/update/optional permission prompts, private browsing toggle, updates, and local `.xpi` / URL sideloading.\n- **Sole-Browser Link Routing:** Set Kiosk Launcher as your default browser and choose **Kiosk Browser (built-in)** as fallback so saved hosts open in full-screen kiosk mode while all other links open in Browser Mode.\n- **Per-App Idle Screen Dim:** Optionally dim the display after 1 minute of inactivity when keep-screen-awake is enabled.\n",
@@ -11,14 +35,14 @@
         "name": "kiosk-launcher-1.1-android-release.apk",
         "size": 194385760,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.1/kiosk-launcher-1.1-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:92d213207f4c5553979ad0bc1b2c2d7e9987e215550042745bd9d46360332f98"
       },
       {
         "name": "kiosk-launcher-1.1-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.1/kiosk-launcher-1.1-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:5e87bbb38673b51a3f0077b66688a8da611c30bbf258a9375b1f8284e69dc12c"
       }
     ]
@@ -190,14 +214,14 @@
         "name": "kiosk-launcher-1.0-android-debug.apk",
         "size": 198494778,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.0/kiosk-launcher-1.0-android-debug.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:a4d180fec0cc5d64b8f20ab26ab4b7c1f661d70cadb6827b8fb9d1db524848e5"
       },
       {
         "name": "kiosk-launcher-1.0-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/kiosk-launcher-v1.0/kiosk-launcher-1.0-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:9e57c844c80b8e5c2a7245cc4d297e799df5d5aac184cf98031bcbf1350f8be1"
       }
     ]
