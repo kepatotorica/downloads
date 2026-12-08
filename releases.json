@@ -11,14 +11,14 @@
         "name": "freeboard-0.1.30-129-gf9cb7cf02-android-release.apk",
         "size": 35375376,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-129-gf9cb7cf02/freeboard-0.1.30-129-gf9cb7cf02-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:1b7f83cfcdc9835e163ab1ca290799520347a6f0241212f78a09620e516a7536"
       },
       {
         "name": "freeboard-0.1.30-129-gf9cb7cf02-SHA256SUMS.txt",
         "size": 118,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-129-gf9cb7cf02/freeboard-0.1.30-129-gf9cb7cf02-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:f493bb015e7134d53bfe640392b6c2dee7631bc92dbe94f4ca72ba6517c3b409"
       }
     ]
@@ -155,7 +155,7 @@
         "name": "freeboard-0.0.0-aab8553-android.apk",
         "size": 118298329,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-android.apk",
-        "download_count": 4,
+        "download_count": 5,
         "digest": "sha256:840df0d107104a1fed7435dd2eb180a0545ab2a6489deab8ba8fe4453ef5fac7"
       },
       {
@@ -179,7 +179,7 @@
         "name": "freeboard-0.0.0-0d179c0-android-publish.apk",
         "size": 35372804,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-0d179c0/freeboard-0.0.0-0d179c0-android-publish.apk",
-        "download_count": 3,
+        "download_count": 4,
         "digest": "sha256:8d987492ebec17d5e22589c56e608786d8c9b0354f4adcd0b6f535f58903710c"
       },
       {
@@ -382,15 +382,22 @@
         "name": "freechat-1.0.0-android-debug.apk",
         "size": 138177927,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-android-debug.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:82a30c75d59489bbd652b96768cfd31819ebf447a4340d7bb384557219bc2d2b"
       },
       {
+        "name": "freechat-1.0.0-android-release.apk",
+        "size": 112847819,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:c15802b2c7d73c74a4fa8aa44fb49f3ebbc36535f80cfbfce4087f75883a44ab"
+      },
+      {
         "name": "freechat-1.0.0-SHA256SUMS.txt",
-        "size": 99,
+        "size": 101,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:d78944ddff28ef8964350ff20bdded47df07d9057d6142c8643347b56ccd795b"
+        "download_count": 0,
+        "digest": "sha256:36aca580b32adddebda71f353d84f768af30f7e63119da96f10a0b43429281e0"
       }
     ]
   },
