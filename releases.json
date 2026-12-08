@@ -8,11 +8,25 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-57b0365f09fb44fb47aa",
     "assets": [
       {
+        "name": "moonlight-10-android-nonroot_game-x86-debug.apk",
+        "size": 51029038,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-57b0365f09fb44fb47aa/moonlight-10-android-nonroot_game-x86-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:80b5e5969ec937cac06a9cabc5cfc02ba90cf33f67d636c44a4e95cc7153d167"
+      },
+      {
         "name": "moonlight-10-android-nonroot_game-armeabi-v7a-debug.apk",
         "size": 38864056,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-57b0365f09fb44fb47aa/moonlight-10-android-nonroot_game-armeabi-v7a-debug.apk",
         "download_count": 0,
         "digest": "sha256:df2481d62c24a54f6f19ca6e21df9f941e02882e1ac091d74f75634661bcd4b2"
+      },
+      {
+        "name": "moonlight-10-android-nonroot_game-x86_64-debug.apk",
+        "size": 57633726,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-57b0365f09fb44fb47aa/moonlight-10-android-nonroot_game-x86_64-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:88004234dff906ff6b5dd9402118e14047f89ddae3e17f32f7771a445e59ae47"
       },
       {
         "name": "moonlight-10-android-nonroot_game-arm64-v8a-debug.apk",
