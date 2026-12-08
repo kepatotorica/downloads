@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "freechat-v1.1.1",
+    "name": "FreeChat 1.1.1",
+    "body": "Built from kepatotorica/FreeChat.",
+    "published_at": "2026-12-08T20:55:47Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.1",
+    "assets": [
+      {
+        "name": "freechat-1.1.1-android-debug.apk",
+        "size": 139008771,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.1/freechat-1.1.1-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:b1bf1c50d8c3688a002df05ebfde5f952d9a0e701fe1dbf2b543531787ae60b1"
+      },
+      {
+        "name": "freechat-1.1.1-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.1/freechat-1.1.1-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:a6754627ffa8ad951593c20e263e8feefc6d09f82a7eb1811444a6cd2513d60a"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.0",
     "name": "FreeChat 1.1.0",
     "body": "Built from kepatotorica/FreeChat.",
