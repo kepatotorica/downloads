@@ -11,14 +11,14 @@
         "name": "readalong-1.0.0-android.apk",
         "size": 100048960,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.0/readalong-1.0.0-android.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a09561f7d50c6a53c46fb45b2c0e06b6bf31f64f296fbbe1ba38287e3930ea24"
       },
       {
         "name": "readalong-1.0.0-SHA256SUMS.txt",
         "size": 94,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.0/readalong-1.0.0-SHA256SUMS.txt",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:8d5e9e9d5ce9b1a4b9b42e36cbb3992b75019bc35edcf3516e8d701462731469"
       }
     ]
@@ -72,6 +72,30 @@
     ]
   },
   {
+    "tag_name": "nextrep-v0.1.2",
+    "name": "NextRep 0.1.2",
+    "body": "Built from kepatotorica/nextRep.",
+    "published_at": "2026-12-08T21:05:12Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.2",
+    "assets": [
+      {
+        "name": "nextrep-0.1.2-android-debug.apk",
+        "size": 9480035,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.2/nextrep-0.1.2-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:87d7a9df932fb026ada18a93b41a0395ebba2d7af898e3cb75e5d9829e93adee"
+      },
+      {
+        "name": "nextrep-0.1.2-SHA256SUMS.txt",
+        "size": 98,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.2/nextrep-0.1.2-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:d82917b75e3c1286401142ad2a76c152be1f82fa5c5e51aa1b7f12c32f85d460"
+      }
+    ]
+  },
+  {
     "tag_name": "moonlight-v2026.12.08",
     "name": "Moonlight+ 2026.12.08",
     "body": "Mirrored from kepatotorica/moonlightPlus build-10.",
@@ -120,30 +144,6 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:91ae38c88aa11d9eb827544c21c7a2fd5087a5b3dd4a367b8aa11250c79df936"
-      }
-    ]
-  },
-  {
-    "tag_name": "freechat-v1.1.1",
-    "name": "FreeChat 1.1.1",
-    "body": "Built from kepatotorica/FreeChat.",
-    "published_at": "2026-12-08T20:55:47Z",
-    "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.1",
-    "assets": [
-      {
-        "name": "freechat-1.1.1-android-debug.apk",
-        "size": 139008771,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.1/freechat-1.1.1-android-debug.apk",
-        "download_count": 0,
-        "digest": "sha256:b1bf1c50d8c3688a002df05ebfde5f952d9a0e701fe1dbf2b543531787ae60b1"
-      },
-      {
-        "name": "freechat-1.1.1-SHA256SUMS.txt",
-        "size": 99,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.1/freechat-1.1.1-SHA256SUMS.txt",
-        "download_count": 0,
-        "digest": "sha256:a6754627ffa8ad951593c20e263e8feefc6d09f82a7eb1811444a6cd2513d60a"
       }
     ]
   },
