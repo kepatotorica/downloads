@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.0",
+    "name": "ReadAlong 1.0.0",
+    "body": "Built from kepatotorica/ReadAlong.",
+    "published_at": "2026-12-08T20:46:31Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.0",
+    "assets": [
+      {
+        "name": "readalong-1.0.0-android-release.apk",
+        "size": 100048960,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.0/readalong-1.0.0-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:a09561f7d50c6a53c46fb45b2c0e06b6bf31f64f296fbbe1ba38287e3930ea24"
+      },
+      {
+        "name": "readalong-1.0.0-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.0/readalong-1.0.0-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:d89a9bafa0c1614aac5baa3b30ec038e495db81a77a7c2b14c9eb20780ee1bee"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.8",
     "name": "Oasis Launcher 1.8",
     "body": "Standardized applicationId to vip.kepatotorica.oasislauncher (includes the v1.7 in-app browser and Custom Tabs fixes).",
@@ -11,14 +35,14 @@
         "name": "oasis-launcher-1.8-android-release.apk",
         "size": 194589515,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:7b650ecafc2c4000cd8bbc8f209bf1715f76e991bf246a163ff9bae679f75d26"
       },
       {
         "name": "oasis-launcher-1.8-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:f0aa6a443f7a9c006faadfb196729470432fcf6d85142dbac3dfb5b409708090"
       }
     ]
@@ -131,14 +155,14 @@
         "name": "couchfront-1.1.3-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a690912ab62820b3caced75aa69f9b6abf258dbb23d57113c0ea0dfc120a5bce"
       },
       {
         "name": "couchfront-1.1.3-windows-portable.exe",
         "size": 21172224,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-windows-portable.exe",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:f3943545bbac340b2ac65877a743a11e205ee943c5a5c962bf331abcd1515c9a"
       }
     ]
