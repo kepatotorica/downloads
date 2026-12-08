@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.30-124-gef83ffdef",
+    "name": "FreeBoard 0.1.30-124-gef83ffdef",
+    "body": "100% Apache-2.0/MIT clean-room rewrite, refreshed build (unstable release flavor).\n\nThis build adds the work from this round:\n- Clipboard history: both sliders gain a top stop that keeps clips forever / unlimited\n- Settings: scroll position is kept when you go back; long values no longer squeeze their labels\n- Keyboard: real backspace arrow and magic-wand AI icon; long-press s=undo, d=redo, y=6, f=@, g=*\n- Suggestions: the stray tilde badge over swipe results is gone\n- Dictation: the silence auto-stop is a user-set slider (default now 1 s, was 1.5 s) and the keyboard shrinks to the dictation panel while it captures\n- Text cleanup: the cleanup instruction is editable in settings, rewrites show \"Loading model…\" / \"Thinking…\" in the suggestion strip, and the no-change notice now reads \"This already looks good.\"\n- Removed the Smart predictions toggle; the dictionary/bigram suggestion strip is the only path (typing is faster)\n- The spacebar no longer names the language when English is the only one\n- Text edit is now a Gboard-style full-size grid of big buttons that replaces the keyboard\n\nInstall over the previous build; same signing key.",
+    "published_at": "2026-12-08T05:39:02Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-124-gef83ffdef",
+    "assets": [
+      {
+        "name": "freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
+        "size": 35302073,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
+        "download_count": 0,
+        "digest": "sha256:0fe978fe842bd54f38c7ab046f852931dab252d9ea1edb7973b4b7d9d48fbfe5"
+      },
+      {
+        "name": "freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
+        "size": 127,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:7df1fa087cc372879dec85f0318a3d9352cee15db76c0f240673b0b455caaf75"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.7",
     "name": "Oasis Launcher 1.7",
     "body": "Fixed empty app selector sheet for in-app browser links, added built-in Custom Tabs in-app browser and CustomTabsService, and updated applicationId to com.oasislauncher.app.",
@@ -131,14 +155,14 @@
         "name": "freeboard-0.0.0-0d179c0-android-publish.apk",
         "size": 35372804,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-0d179c0/freeboard-0.0.0-0d179c0-android-publish.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:8d987492ebec17d5e22589c56e608786d8c9b0354f4adcd0b6f535f58903710c"
       },
       {
         "name": "freeboard-0.0.0-0d179c0-SHA256SUMS.txt",
         "size": 110,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-0d179c0/freeboard-0.0.0-0d179c0-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:87c90a26cd6933453cec123a339a021219b2beb06921bab9a2f9dbe61e0d52c1"
       }
     ]
