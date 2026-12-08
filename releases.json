@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.30-129-gf9cb7cf02",
+    "name": "FreeBoard 0.1.30-129-gf9cb7cf02",
+    "body": "100% Apache-2.0/MIT clean-room rewrite — stable flavor of the current master.\n\nSame package and signing key as the previous downloads (com.freeboard.app), so it installs straight over the mounted build; the unstable flavor is a separate package (com.freeboard.app.unstable) if you want the dev channel instead.\n\nThis round's work:\n- Clipboard history: both sliders gain a top stop that keeps clips forever / unlimited\n- Settings: scroll position is kept when you go back; long values no longer squeeze their labels\n- Keyboard: real backspace arrow and magic-wand AI icon; long-press s=undo, d=redo, y=6, f=@, g=*\n- Suggestions: the stray tilde badge over swipe results is gone\n- Dictation: the silence auto-stop is a user-set slider (default now 1 s, was 1.5 s), the keyboard shrinks to the dictation panel while it captures, and the cleanup instruction is editable in settings\n- Rewrites show \"Loading model…\" / \"Thinking…\" in the suggestion strip, and the no-change notice reads \"This already looks good.\"\n- Removed the Smart predictions toggle; the dictionary/bigram strip is the only suggestion path\n- The spacebar no longer names the language when English is the only one\n- Text edit is a Gboard-style full-size grid of big buttons that replaces the keyboard\n- Every FreeBoard model now lives under models/<type>, and shared or imported cleanup models are selectable in settings",
+    "published_at": "2026-12-08T13:20:56Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-129-gf9cb7cf02",
+    "assets": [
+      {
+        "name": "freeboard-0.1.30-129-gf9cb7cf02-android-release.apk",
+        "size": 35375376,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-129-gf9cb7cf02/freeboard-0.1.30-129-gf9cb7cf02-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:1b7f83cfcdc9835e163ab1ca290799520347a6f0241212f78a09620e516a7536"
+      },
+      {
+        "name": "freeboard-0.1.30-129-gf9cb7cf02-SHA256SUMS.txt",
+        "size": 118,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-129-gf9cb7cf02/freeboard-0.1.30-129-gf9cb7cf02-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:f493bb015e7134d53bfe640392b6c2dee7631bc92dbe94f4ca72ba6517c3b409"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.30-124-gef83ffdef",
     "name": "FreeBoard 0.1.30-124-gef83ffdef",
     "body": "100% Apache-2.0/MIT clean-room rewrite, refreshed build (unstable release flavor).\n\nThis build adds the work from this round:\n- Clipboard history: both sliders gain a top stop that keeps clips forever / unlimited\n- Settings: scroll position is kept when you go back; long values no longer squeeze their labels\n- Keyboard: real backspace arrow and magic-wand AI icon; long-press s=undo, d=redo, y=6, f=@, g=*\n- Suggestions: the stray tilde badge over swipe results is gone\n- Dictation: the silence auto-stop is a user-set slider (default now 1 s, was 1.5 s) and the keyboard shrinks to the dictation panel while it captures\n- Text cleanup: the cleanup instruction is editable in settings, rewrites show \"Loading model…\" / \"Thinking…\" in the suggestion strip, and the no-change notice now reads \"This already looks good.\"\n- Removed the Smart predictions toggle; the dictionary/bigram suggestion strip is the only path (typing is faster)\n- The spacebar no longer names the language when English is the only one\n- Text edit is now a Gboard-style full-size grid of big buttons that replaces the keyboard\n\nInstall over the previous build; same signing key.",
@@ -11,14 +35,14 @@
         "name": "freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
         "size": 35302073,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:0fe978fe842bd54f38c7ab046f852931dab252d9ea1edb7973b4b7d9d48fbfe5"
       },
       {
         "name": "freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
         "size": 127,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:7df1fa087cc372879dec85f0318a3d9352cee15db76c0f240673b0b455caaf75"
       }
     ]
@@ -155,7 +179,7 @@
         "name": "freeboard-0.0.0-0d179c0-android-publish.apk",
         "size": 35372804,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-0d179c0/freeboard-0.0.0-0d179c0-android-publish.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:8d987492ebec17d5e22589c56e608786d8c9b0354f4adcd0b6f535f58903710c"
       },
       {
