@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.8",
+    "name": "Oasis Launcher 1.8",
+    "body": "Standardized applicationId to vip.kepatotorica.oasislauncher (includes the v1.7 in-app browser and Custom Tabs fixes).",
+    "published_at": "2026-12-08T19:23:22Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.8",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.8-android-release.apk",
+        "size": 194589515,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:7b650ecafc2c4000cd8bbc8f209bf1715f76e991bf246a163ff9bae679f75d26"
+      },
+      {
+        "name": "oasis-launcher-1.8-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:f0aa6a443f7a9c006faadfb196729470432fcf6d85142dbac3dfb5b409708090"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.0",
     "name": "FreeChat 1.1.0",
     "body": "Built from kepatotorica/FreeChat.",
