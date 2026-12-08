@@ -72,6 +72,58 @@
     ]
   },
   {
+    "tag_name": "moonlight-v2026.12.08",
+    "name": "Moonlight+ 2026.12.08",
+    "body": "Mirrored from kepatotorica/moonlightPlus build-10.",
+    "published_at": "2026-12-08T21:00:40Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v2026.12.08",
+    "assets": [
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-arm64-v8a-debug.apk",
+        "size": 41359555,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-arm64-v8a-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:29d423c48e785f158dd7b7cca6ace09f3f9f2d9def82849d1b82410f19fd8abc"
+      },
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
+        "size": 38864056,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:df2481d62c24a54f6f19ca6e21df9f941e02882e1ac091d74f75634661bcd4b2"
+      },
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
+        "size": 108721507,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:914ff45a4affa67c2047751d504e22c2d96500c165cadebbd43c0d83204901be"
+      },
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
+        "size": 51029038,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:80b5e5969ec937cac06a9cabc5cfc02ba90cf33f67d636c44a4e95cc7153d167"
+      },
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
+        "size": 57633726,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:88004234dff906ff6b5dd9402118e14047f89ddae3e17f32f7771a445e59ae47"
+      },
+      {
+        "name": "moonlight-2026.12.08-SHA256SUMS.txt",
+        "size": 633,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:91ae38c88aa11d9eb827544c21c7a2fd5087a5b3dd4a367b8aa11250c79df936"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.1",
     "name": "FreeChat 1.1.1",
     "body": "Built from kepatotorica/FreeChat.",
