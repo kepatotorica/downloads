@@ -172,6 +172,37 @@
     ]
   },
   {
+    "tag_name": "freeboard-v0.1.30-179-gfbd3bb63e",
+    "name": "FreeBoard 0.1.30-179-gfbd3bb63e",
+    "body": "Built from kepatotorica/FreeBoard. Debug-signed stable and unstable builds (upstream release variant fails to compile).",
+    "published_at": "2026-12-08T21:06:20Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-179-gfbd3bb63e",
+    "assets": [
+      {
+        "name": "freeboard-0.1.30-179-gfbd3bb63e-android-stable-debug.apk",
+        "size": 99557183,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-179-gfbd3bb63e/freeboard-0.1.30-179-gfbd3bb63e-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:422a018e34faa8c4ff83169b563f7944e8fb328d2f2e0a92aa6ba829d72a4d1d"
+      },
+      {
+        "name": "freeboard-0.1.30-179-gfbd3bb63e-android-unstable-debug.apk",
+        "size": 99482585,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-179-gfbd3bb63e/freeboard-0.1.30-179-gfbd3bb63e-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:4b3cb01506ea15dc2abb761ddf8083fd83fdf3f72d65101e74642eb5b82b5c46"
+      },
+      {
+        "name": "freeboard-0.1.30-179-gfbd3bb63e-SHA256SUMS.txt",
+        "size": 248,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-179-gfbd3bb63e/freeboard-0.1.30-179-gfbd3bb63e-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:16579f55b0376f81cb320297881fe2cc6e441bb30470b08affd9ccf64f4550a1"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.30-142-g5c72d81be",
     "name": "FreeBoard 0.1.30-142-g5c72d81be",
     "body": "100% Apache-2.0/MIT clean-room rewrite — stable flavor, built from master at 5c72d81b.\n\nSame package and signing key as every previous download (com.freeboard.app), so it installs straight over the installed build.\n\nNew in this build:\n- Settings: usage stats — words dictated, words corrected, sentences polished\n- Dictation: the panel stays open after a transcript with a Done card instead of kicking you back to the keyboard\n- Rewrite: all six tones wrap into two rows instead of hiding behind a sideways scroll\n- Settings: long model names and folder paths render under their label instead of squeezing it\n- Models: every FreeBoard model lives under models/<type>, shared and imported cleanup models are selectable, and the picker closes on tap\n- Keyboard: pinned actions no longer appear twice, and actions can be reordered per slot (pinned order mirrors right to left)\n- Plus everything from the previous build: editable cleanup prompt, rewrite \"Loading model…\" / \"Thinking…\" status, dictation silence slider and panel shrink, clipboard forever/unlimited, Gboard-style text edit grid, the new backspace and magic-wand icons, and the s/d/y/f/g long-press remap",
