@@ -35,14 +35,14 @@
         "name": "freeboard-0.1.30-142-g5c72d81be-android-release.apk",
         "size": 35388828,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:5159c4233fd869f3e1a0589c230c540edef7bd3822278a8e34ffeefd8756256f"
       },
       {
         "name": "freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
         "size": 118,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:0d9173cf06e0a4f50b063903e66398d45ffd77cddc24ce7e96561e07de8f5046"
       }
     ]
@@ -92,6 +92,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:7df1fa087cc372879dec85f0318a3d9352cee15db76c0f240673b0b455caaf75"
+      }
+    ]
+  },
+  {
+    "tag_name": "couchfront-v1.1.3",
+    "name": "Couchfront 1.1.3",
+    "body": "Library filters stay hidden on a connected controller; press X to open them (and X again to close). Mouse users get a sidebar toggle beside the grid title.",
+    "published_at": "2026-12-08T18:53:17Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.3",
+    "assets": [
+      {
+        "name": "couchfront-1.1.3-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:a690912ab62820b3caced75aa69f9b6abf258dbb23d57113c0ea0dfc120a5bce"
+      },
+      {
+        "name": "couchfront-1.1.3-windows-portable.exe",
+        "size": 21172224,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-windows-portable.exe",
+        "download_count": 0,
+        "digest": "sha256:f3943545bbac340b2ac65877a743a11e205ee943c5a5c962bf331abcd1515c9a"
       }
     ]
   },
