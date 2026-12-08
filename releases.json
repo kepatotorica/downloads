@@ -11,15 +11,39 @@
         "name": "freechat-1.1.0-android-debug.apk",
         "size": 138927775,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-android-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:93eda4730031960aa64031474e50f0252d76d926c4d45a0b53dbc8e370f136f8"
       },
       {
         "name": "freechat-1.1.0-SHA256SUMS.txt",
         "size": 99,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:3a407b4af380d3a7769e5d069fc632322e3c72bf00b06e7e86fb32cab7a59bf0"
+      }
+    ]
+  },
+  {
+    "tag_name": "freeboard-v0.1.30-142-g5c72d81be",
+    "name": "FreeBoard 0.1.30-142-g5c72d81be",
+    "body": "100% Apache-2.0/MIT clean-room rewrite — stable flavor, built from master at 5c72d81b.\n\nSame package and signing key as every previous download (com.freeboard.app), so it installs straight over the installed build.\n\nNew in this build:\n- Settings: usage stats — words dictated, words corrected, sentences polished\n- Dictation: the panel stays open after a transcript with a Done card instead of kicking you back to the keyboard\n- Rewrite: all six tones wrap into two rows instead of hiding behind a sideways scroll\n- Settings: long model names and folder paths render under their label instead of squeezing it\n- Models: every FreeBoard model lives under models/<type>, shared and imported cleanup models are selectable, and the picker closes on tap\n- Keyboard: pinned actions no longer appear twice, and actions can be reordered per slot (pinned order mirrors right to left)\n- Plus everything from the previous build: editable cleanup prompt, rewrite \"Loading model…\" / \"Thinking…\" status, dictation silence slider and panel shrink, clipboard forever/unlimited, Gboard-style text edit grid, the new backspace and magic-wand icons, and the s/d/y/f/g long-press remap",
+    "published_at": "2026-12-08T14:57:38Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-142-g5c72d81be",
+    "assets": [
+      {
+        "name": "freeboard-0.1.30-142-g5c72d81be-android-release.apk",
+        "size": 35388828,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:5159c4233fd869f3e1a0589c230c540edef7bd3822278a8e34ffeefd8756256f"
+      },
+      {
+        "name": "freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
+        "size": 118,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:0d9173cf06e0a4f50b063903e66398d45ffd77cddc24ce7e96561e07de8f5046"
       }
     ]
   },
@@ -35,14 +59,14 @@
         "name": "freeboard-0.1.30-129-gf9cb7cf02-android-release.apk",
         "size": 35374780,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-129-gf9cb7cf02/freeboard-0.1.30-129-gf9cb7cf02-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:210037546c2348ef6e6f467213be49a0c5a9999d6be8e3f6608da4eeb63d5c57"
       },
       {
         "name": "freeboard-0.1.30-129-gf9cb7cf02-SHA256SUMS.txt",
         "size": 118,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-129-gf9cb7cf02/freeboard-0.1.30-129-gf9cb7cf02-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:b778d9db475938ac21067fe4711f4725134296f83202cc84142be761ea2530fe"
       }
     ]
@@ -413,14 +437,14 @@
         "name": "freechat-1.0.0-android-release.apk",
         "size": 112847819,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:c15802b2c7d73c74a4fa8aa44fb49f3ebbc36535f80cfbfce4087f75883a44ab"
       },
       {
         "name": "freechat-1.0.0-SHA256SUMS.txt",
         "size": 101,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.0.0/freechat-1.0.0-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:36aca580b32adddebda71f353d84f768af30f7e63119da96f10a0b43429281e0"
       }
     ]
