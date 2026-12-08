@@ -168,6 +168,30 @@
     ]
   },
   {
+    "tag_name": "android-resolution-changer-v1.0.19",
+    "name": "Android Resolution Changer 1.0.19",
+    "body": "Built from kepatotorica/AndroidResolutionChanger.",
+    "published_at": "2026-12-08T20:52:55Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.19",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.19-android-release.apk",
+        "size": 23543278,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.19/android-resolution-changer-1.0.19-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:9655f7e00ba5bb99090fecc49c396ffe1403c5f4910fa4a15914638eb61133e0"
+      },
+      {
+        "name": "android-resolution-changer-1.0.19-SHA256SUMS.txt",
+        "size": 120,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.19/android-resolution-changer-1.0.19-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:7154ab8aed9284a0f937414e41210cbbf422a801587c21a93221f4b87d3c2e5b"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.7",
     "name": "Oasis Launcher 1.7",
     "body": "Fixed empty app selector sheet for in-app browser links, added built-in Custom Tabs in-app browser and CustomTabsService, and updated applicationId to com.oasislauncher.app.",
