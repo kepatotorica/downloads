@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freechat-v1.1.0",
+    "name": "FreeChat 1.1.0",
+    "body": "Built from kepatotorica/FreeChat.",
+    "published_at": "2026-12-08T14:12:54Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.0",
+    "assets": [
+      {
+        "name": "freechat-1.1.0-android-debug.apk",
+        "size": 138927775,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:93eda4730031960aa64031474e50f0252d76d926c4d45a0b53dbc8e370f136f8"
+      },
+      {
+        "name": "freechat-1.1.0-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:3a407b4af380d3a7769e5d069fc632322e3c72bf00b06e7e86fb32cab7a59bf0"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.30-129-gf9cb7cf02",
     "name": "FreeBoard 0.1.30-129-gf9cb7cf02",
     "body": "100% Apache-2.0/MIT clean-room rewrite — stable flavor of the current master.\n\nSame package and signing key as the previous downloads (com.freeboard.app), so it installs straight over the mounted build; the unstable flavor is a separate package (com.freeboard.app.unstable) if you want the dev channel instead.\n\nThis round's work:\n- Clipboard history: both sliders gain a top stop that keeps clips forever / unlimited\n- Settings: scroll position is kept when you go back; long values no longer squeeze their labels\n- Keyboard: real backspace arrow and magic-wand AI icon; long-press s=undo, d=redo, y=6, f=@, g=*\n- Suggestions: the stray tilde badge over swipe results is gone\n- Dictation: the silence auto-stop is a user-set slider (default now 1 s, was 1.5 s), the keyboard shrinks to the dictation panel while it captures, and the cleanup instruction is editable in settings\n- Rewrites show \"Loading model…\" / \"Thinking…\" in the suggestion strip, and the no-change notice reads \"This already looks good.\"\n- Removed the Smart predictions toggle; the dictionary/bigram strip is the only suggestion path\n- The spacebar no longer names the language when English is the only one\n- Text edit is a Gboard-style full-size grid of big buttons that replaces the keyboard\n- Every FreeBoard model now lives under models/<type>, and shared or imported cleanup models are selectable in settings",
