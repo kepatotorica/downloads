@@ -11,14 +11,14 @@
         "name": "oasis-launcher-1.7-android-release.apk",
         "size": 194589483,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.7/oasis-launcher-1.7-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:131b97303601ce8060e11405a389b787b8ee0f214d6d71d189d662588d53a776"
       },
       {
         "name": "oasis-launcher-1.7-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.7/oasis-launcher-1.7-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a350e76307b3e46d4ca39461c116a3cafaa878a7b3f66bd285a093a095a89c5b"
       }
     ]
@@ -116,6 +116,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-aab8553/freeboard-0.0.0-aab8553-SHA256SUMS.txt",
         "download_count": 2,
         "digest": "sha256:17182165ef16c83bb9f5435ee57344ccc3eeee50da078863e0b46de6cc30e0c9"
+      }
+    ]
+  },
+  {
+    "tag_name": "freeboard-v0.0.0-0d179c0",
+    "name": "FreeBoard 0.0.0-0d179c0",
+    "body": "100% Apache-2.0/MIT clean-room rewrite\n\n- SHARK2 offline swipe typing and LiteRT-LM next-word prediction\n- transcribe.cpp offline English voice dictation (vendor Whisper models removed)\n- Redesigned Material 3 settings with downloadable speech models\n- FreeChat-style in-app auto-downloads for on-device text cleanup models\n- New FreeBoard iconography, themes and clipboard/emoji/action bar",
+    "published_at": "2026-12-08T02:00:40Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.0.0-0d179c0",
+    "assets": [
+      {
+        "name": "freeboard-0.0.0-0d179c0-android-publish.apk",
+        "size": 35372804,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-0d179c0/freeboard-0.0.0-0d179c0-android-publish.apk",
+        "download_count": 0,
+        "digest": "sha256:8d987492ebec17d5e22589c56e608786d8c9b0354f4adcd0b6f535f58903710c"
+      },
+      {
+        "name": "freeboard-0.0.0-0d179c0-SHA256SUMS.txt",
+        "size": 110,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.0.0-0d179c0/freeboard-0.0.0-0d179c0-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:87c90a26cd6933453cec123a339a021219b2beb06921bab9a2f9dbe61e0d52c1"
       }
     ]
   },
