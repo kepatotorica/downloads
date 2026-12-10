@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.30-273-g12f04a9ac",
+    "name": "FreeBoard 0.1.30-273-g12f04a9ac",
+    "body": "Built from kepatotorica/FreeBoard main at 12f04a9ac: merged wave6 animations, spacebar line navigation, resize removal, single dictation mic, and blended key-label fades.",
+    "published_at": "2026-12-10T06:16:51Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-273-g12f04a9ac",
+    "assets": [
+      {
+        "name": "freeboard-0.1.30-273-g12f04a9ac-android-stable-debug.apk",
+        "size": 99963824,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-273-g12f04a9ac/freeboard-0.1.30-273-g12f04a9ac-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:d86717387d6bf6597bf6c0ecee3513a52afaacadcd3d1af50b132b5e2ea8ccd4"
+      },
+      {
+        "name": "freeboard-0.1.30-273-g12f04a9ac-android-unstable-debug.apk",
+        "size": 99889182,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-273-g12f04a9ac/freeboard-0.1.30-273-g12f04a9ac-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:ff2ed49d066b4b3a32fcf513327f6d63e99793671e3aa320f48a65e5a6e5371f"
+      },
+      {
+        "name": "freeboard-0.1.30-273-g12f04a9ac-SHA256SUMS.txt",
+        "size": 248,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-273-g12f04a9ac/freeboard-0.1.30-273-g12f04a9ac-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:f982d0cfdf66ddb5a6112494b02137bc56335704f96043e6908540e079d1fec4"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.30-269-g05f440bf8",
     "name": "FreeBoard 0.1.30-269-g05f440bf8",
     "body": "Built from master at 05f440bf8: merged wave6 animations, spacebar line navigation, resize removal and the single dictation mic.",
@@ -11,21 +42,21 @@
         "name": "freeboard-0.1.30-269-g05f440bf8-android-stable-debug.apk",
         "size": 99963448,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-269-g05f440bf8/freeboard-0.1.30-269-g05f440bf8-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 3,
         "digest": "sha256:48e30bf8dad9dd7308faaef5247bb048baccbbf2f55d20d41c00ed202e8f8344"
       },
       {
         "name": "freeboard-0.1.30-269-g05f440bf8-android-unstable-debug.apk",
         "size": 99888846,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-269-g05f440bf8/freeboard-0.1.30-269-g05f440bf8-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:f00229a2004dd9905643d428f278f6510bcd94b45d71140fa0e9cd7bade45de8"
       },
       {
         "name": "freeboard-0.1.30-269-g05f440bf8-SHA256SUMS.txt",
         "size": 248,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-269-g05f440bf8/freeboard-0.1.30-269-g05f440bf8-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:b4d197ef5dbe0d7007d6d67719633aefcd13f0c27c17bf9f60a2e6ecc6fc3861"
       }
     ]
