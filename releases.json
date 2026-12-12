@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.34",
+    "name": "FreeBoard 0.1.34",
+    "body": "- The dictation microphone now sits at the far right of the pinned actions instead of at their left, so the strip reads: suggestions, other pinned actions, microphone",
+    "published_at": "2026-12-12T05:25:14Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.34",
+    "assets": [
+      {
+        "name": "freeboard-0.1.34-android-stable-debug.apk",
+        "size": 110950851,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:9d166943b05e60a1fb7ab89bb3d5e00e6799159c6ef172e8a9f57500753c3540"
+      },
+      {
+        "name": "freeboard-0.1.34-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:8e1d1904c1a90ef1579a8756160e5f170702fe5f2e392e5c2bcb02aab599bbd9"
+      },
+      {
+        "name": "freeboard-0.1.34-android-unstable-debug.apk",
+        "size": 110876257,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:057f4c8185b74a949648adfce69996d042da2cf40c32d9da1700ee2fc0dae0b0"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.33",
     "name": "FreeBoard 0.1.33",
     "body": "- One config folder holds everything: your settings in FreeBoard/ and every model in models/, shared with FreeChat; picking it moves both and the app restarts\n- Onboarding asks for that config folder first, as step 1 of 8\n- Speech and cleanup model lists now share one row layout, with a Recommended pill instead of \"(Recommended)\" baked into a model name\n- Spacebar trackpad mode stays on until you tap the X in the keyboard corners, instead of quitting 250 ms after you lift your finger\n- Dictation is fixed at both edges of the action bar and can no longer be moved or hidden in Quick actions\n- Hold the dictation button to record straight into the long transcribe floating pill",
@@ -18,14 +49,14 @@
         "name": "freeboard-0.1.33-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:3204a3f42081c7d7e223ff994a47d0e95bb3c49e78d37ffdcb847f3cfd99746d"
       },
       {
         "name": "freeboard-0.1.33-android-stable-debug.apk",
         "size": 110950903,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:83146a874009c6e30452c50e221368dab1f4097eed599550bec2161e867e3cfb"
       }
     ]
