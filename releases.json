@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.35",
+    "name": "FreeBoard 0.1.35",
+    "body": "Pinned emoji action, single suggestion, action bar that scales with key text size, animation speed from 5% to 400% in nine stops, several named long-press holds per key (and no more macro crash), Vosk dictation voice fixes, pill-style model lists, settings search that keeps its query, a version and build date at the bottom of settings, a reworked long transcribe pill and title bar, and a new Settings -> Touchpad screen: enter-key coloured corner triangles, a 0.5-2 s auto-close and up/down caret haptics.",
+    "published_at": "2026-12-12T17:32:46Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.35",
+    "assets": [
+      {
+        "name": "freeboard-0.1.35-android-unstable-debug.apk",
+        "size": 110892089,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:7b3cbb86b8acf3fcfd375875ed678f836088eb2e5826fad2c1d1480facdbcf17"
+      },
+      {
+        "name": "freeboard-0.1.35-android-stable-debug.apk",
+        "size": 110966807,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:72fb88285032eb18db8228e7563501aa0b825da634b91fcf1184a1ba3f4149f9"
+      },
+      {
+        "name": "freeboard-0.1.35-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:4d51cc0502e7fa3138d85b0c3dcaf087b7e0aaf694e42b2ec5db0beaf735fcca"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.34",
     "name": "FreeBoard 0.1.34",
     "body": "- The dictation microphone now sits at the far right of the pinned actions instead of at their left, so the strip reads: suggestions, other pinned actions, microphone",
@@ -11,21 +42,21 @@
         "name": "freeboard-0.1.34-android-stable-debug.apk",
         "size": 110950851,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:9d166943b05e60a1fb7ab89bb3d5e00e6799159c6ef172e8a9f57500753c3540"
       },
       {
         "name": "freeboard-0.1.34-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:8e1d1904c1a90ef1579a8756160e5f170702fe5f2e392e5c2bcb02aab599bbd9"
       },
       {
         "name": "freeboard-0.1.34-android-unstable-debug.apk",
         "size": 110876257,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:057f4c8185b74a949648adfce69996d042da2cf40c32d9da1700ee2fc0dae0b0"
       }
     ]
@@ -42,7 +73,7 @@
         "name": "freeboard-0.1.33-android-unstable-debug.apk",
         "size": 110876269,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:ac5a19555d86e6b47def1c6552da5465496806887e87be0ef42c85c68922a3fb"
       },
       {
