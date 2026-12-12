@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.36",
+    "name": "FreeBoard 0.1.36",
+    "body": "Vibration strength as a single slider, a dictionary filter aimed at slurs rather than everyday swearing, one live keyboard preview carried through Appearance and onboarding (with the keyboard no longer collapsing while you type in it), and milestone celebrations that stay inside their chip instead of covering the keyboard.",
+    "published_at": "2026-12-12T19:00:58Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.36",
+    "assets": [
+      {
+        "name": "freeboard-0.1.36-android-unstable-debug.apk",
+        "size": 110896957,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:b760a5dc178a8ea9c988ac5810fd7137ef0b4e16fa6947c5fbd8863cbd6f023a"
+      },
+      {
+        "name": "freeboard-0.1.36-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:c8834b1defebf6781d20ffbcd99b8f43e6abb412faa92f7b1cfb02975ab44ef7"
+      },
+      {
+        "name": "freeboard-0.1.36-android-stable-debug.apk",
+        "size": 110971583,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:4acc86d770e70e6727045cfc37125ad76a356cc6110dab00edb4e08bc5b6b3a5"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.35",
     "name": "FreeBoard 0.1.35",
     "body": "Pinned emoji action, single suggestion, action bar that scales with key text size, animation speed from 5% to 400% in nine stops, several named long-press holds per key (and no more macro crash), Vosk dictation voice fixes, pill-style model lists, settings search that keeps its query, a version and build date at the bottom of settings, a reworked long transcribe pill and title bar, and a new Settings -> Touchpad screen: enter-key coloured corner triangles, a 0.5-2 s auto-close and up/down caret haptics.",
@@ -11,21 +42,21 @@
         "name": "freeboard-0.1.35-android-unstable-debug.apk",
         "size": 110892089,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:7b3cbb86b8acf3fcfd375875ed678f836088eb2e5826fad2c1d1480facdbcf17"
       },
       {
         "name": "freeboard-0.1.35-android-stable-debug.apk",
         "size": 110966807,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 3,
         "digest": "sha256:72fb88285032eb18db8228e7563501aa0b825da634b91fcf1184a1ba3f4149f9"
       },
       {
         "name": "freeboard-0.1.35-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:4d51cc0502e7fa3138d85b0c3dcaf087b7e0aaf694e42b2ec5db0beaf735fcca"
       }
     ]
