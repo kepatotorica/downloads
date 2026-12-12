@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.39",
+    "name": "FreeBoard 0.1.39",
+    "body": "FreeBoard 0.1.39: action bar shows only the dictation mic while dictating, favorites edits appear at once, first and last icons sit at the edges, and the icon tiles float on the bar.",
+    "published_at": "2026-12-12T23:26:21Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.39",
+    "assets": [
+      {
+        "name": "freeboard-0.1.39-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.39/freeboard-0.1.39-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:ac313bd594916b102218bf638a4644ef7eb76e11c3cfc7f09970937c708bc48a"
+      },
+      {
+        "name": "freeboard-0.1.39-android-stable-debug.apk",
+        "size": 110987987,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.39/freeboard-0.1.39-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:877dcbfa0160a35c48c6e4eab558be2a17cbd9b5b9e4d9f5f4564ea2fa6a4749"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.38",
     "name": "FreeBoard 0.1.38",
     "body": "FreeBoard 0.1.38: the floating long-transcribe pill stays compact when minimized and now animates open into its control bar, and keyboard settings deep links land on their own section instead of the settings home.",
@@ -11,7 +35,7 @@
         "name": "freeboard-0.1.38-android-stable-debug.apk",
         "size": 110987095,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-android-stable-debug.apk",
-        "download_count": 3,
+        "download_count": 4,
         "digest": "sha256:2d7ff0e9b374dfecda998eeb885c387d89173f5188acda7ab6b2ca70183758b4"
       },
       {
