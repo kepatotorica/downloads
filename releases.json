@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.32",
+    "name": "FreeBoard 0.1.32",
+    "body": "- Key long-press: any key's hold can type text, run an action, or run a macro of steps (Settings -> Typing & gestures -> Key long-press)\n- Long transcribe: floating pill overlay, fullscreen notepad, session history and AI summary\n- App Data screen replaces Backup & restore, and model storage lives there\n- Onboarding: one skippable walkthrough that resumes, re-openable from Setup guide\n- Dictation: the mic is reachable from either edge, keys stay collapsed for editing, and the QWERTY rows come back when done\n- Settings search shows only matching settings\n- Caps lock: hold Shift to toggle it, painted like the enter key; holding Space no longer opens the language switcher\n- Action bar: icons or text labels, every action can live in favorites, expand chevron while the keys are collapsed\n- Animations: Ripple style with mixed colors, stacked style pills, calm 100% default on a 25-400% slider\n- Theme Studio key character size, pinned test-typing field\n- QWERTY: moved the secondary symbols on F and G",
+    "published_at": "2026-12-12T03:04:41Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.32",
+    "assets": [
+      {
+        "name": "freeboard-0.1.32-android-stable-debug.apk",
+        "size": 110957947,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:6a051f3d0bdddb02fb457c5c1ad44ee3ddc1478c4c412387b459eed5bec7c409"
+      },
+      {
+        "name": "freeboard-0.1.32-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:933bc1611b2fcba77a6dfae9590ad5ce039c4fc3521505731938f8e4e49fcf9b"
+      },
+      {
+        "name": "freeboard-0.1.32-android-unstable-debug.apk",
+        "size": 110883389,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:7ea5a56447bce05b2cbb6efbd56311c8c5c74d4d298bdbdab2d2a0dbc7c37ca3"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.31",
     "name": "FreeBoard 0.1.31",
     "body": "FreeBoard 0.1.31\n\n- Secret masking for hosted cleanup: emails, names, ids and phone numbers are tagged before they leave the device and restored after\n- Offline cloud cleanup falls back to the local model\n- Cleanup settings: tone rows show names only, local model rows show size only\n- Red 'no custom dictionary' pill on voice models that lack support\n- Type out dictation: write dictated text key by key\n- Onboarding: activate an on-disk dictation model, RAM-recommended downloads\n- Model selector rework: cloud models in one list, hide action, local fallback, stacked rows",
@@ -11,21 +42,21 @@
         "name": "freeboard-0.1.31-android-stable-debug.apk",
         "size": 99979952,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.31/freeboard-0.1.31-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:f7f37191a1777458a11c65836f5b12a4187c03c5500c11d40c190b8f9bdc875e"
       },
       {
         "name": "freeboard-0.1.31-android-unstable-debug.apk",
         "size": 99905218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.31/freeboard-0.1.31-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:d93d2b3287443c551dc20019bad86d1ec8a46d8c9c9e6dc67e6e24c88805501d"
       },
       {
         "name": "freeboard-0.1.31-SHA256SUMS.txt",
         "size": 220,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.31/freeboard-0.1.31-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:29ad04cb1a3356ccfbacfe077cb11c9f5b4e7e82634f3053433e966e284b9f35"
       }
     ]
