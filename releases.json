@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.38",
+    "name": "FreeBoard 0.1.38",
+    "body": "FreeBoard 0.1.38: the floating long-transcribe pill stays compact when minimized and now animates open into its control bar, and keyboard settings deep links land on their own section instead of the settings home.",
+    "published_at": "2026-12-12T21:23:56Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.38",
+    "assets": [
+      {
+        "name": "freeboard-0.1.38-android-stable-debug.apk",
+        "size": 110987095,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:2d7ff0e9b374dfecda998eeb885c387d89173f5188acda7ab6b2ca70183758b4"
+      },
+      {
+        "name": "freeboard-0.1.38-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:af08b45ecd4f1bbc488e8817197837cdd569b73b1f0c6aa080b885ab958db348"
+      },
+      {
+        "name": "freeboard-0.1.38-android-unstable-debug.apk",
+        "size": 110912301,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:c4283f841d9db46937789ecd5b500b6034f53eab8206e889abdb645055e56473"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.37",
     "name": "FreeBoard 0.1.37",
     "body": "Floating pill: the expanded bar is now wide and horizontal with drawn pause/resume, stop and notepad glyphs, plus a live elapsed timer that freezes on pause and resumes where it stopped. Key long-press: every key lists its built-in holds (Y shows 6 and Redo) alongside your own, so any of them can be removed one by one or restored with Reset this key.",
@@ -11,21 +42,21 @@
         "name": "freeboard-0.1.37-android-stable-debug.apk",
         "size": 110985011,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.37/freeboard-0.1.37-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:bbadf502e2745c26f5ebdbb341f11ae03e5fd576fef0819fc33204455217b94a"
       },
       {
         "name": "freeboard-0.1.37-android-unstable-debug.apk",
         "size": 110910457,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.37/freeboard-0.1.37-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:8e52ad41ed0304352990ee2273f0a4f652a63e808a6f533e02915e9d79cf963a"
       },
       {
         "name": "freeboard-0.1.37-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.37/freeboard-0.1.37-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:027e32d3e9e9785e1c34249391da26d9f3aff674628b8a2f429d6e0e3d72d3f4"
       }
     ]
