@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.33",
+    "name": "FreeBoard 0.1.33",
+    "body": "- One config folder holds everything: your settings in FreeBoard/ and every model in models/, shared with FreeChat; picking it moves both and the app restarts\n- Onboarding asks for that config folder first, as step 1 of 8\n- Speech and cleanup model lists now share one row layout, with a Recommended pill instead of \"(Recommended)\" baked into a model name\n- Spacebar trackpad mode stays on until you tap the X in the keyboard corners, instead of quitting 250 ms after you lift your finger\n- Dictation is fixed at both edges of the action bar and can no longer be moved or hidden in Quick actions\n- Hold the dictation button to record straight into the long transcribe floating pill",
+    "published_at": "2026-12-12T05:10:43Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.33",
+    "assets": [
+      {
+        "name": "freeboard-0.1.33-android-unstable-debug.apk",
+        "size": 110876269,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:ac5a19555d86e6b47def1c6552da5465496806887e87be0ef42c85c68922a3fb"
+      },
+      {
+        "name": "freeboard-0.1.33-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:3204a3f42081c7d7e223ff994a47d0e95bb3c49e78d37ffdcb847f3cfd99746d"
+      },
+      {
+        "name": "freeboard-0.1.33-android-stable-debug.apk",
+        "size": 110950903,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:83146a874009c6e30452c50e221368dab1f4097eed599550bec2161e867e3cfb"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.32",
     "name": "FreeBoard 0.1.32",
     "body": "- Key long-press: any key's hold can type text, run an action, or run a macro of steps (Settings -> Typing & gestures -> Key long-press)\n- Long transcribe: floating pill overlay, fullscreen notepad, session history and AI summary\n- App Data screen replaces Backup & restore, and model storage lives there\n- Onboarding: one skippable walkthrough that resumes, re-openable from Setup guide\n- Dictation: the mic is reachable from either edge, keys stay collapsed for editing, and the QWERTY rows come back when done\n- Settings search shows only matching settings\n- Caps lock: hold Shift to toggle it, painted like the enter key; holding Space no longer opens the language switcher\n- Action bar: icons or text labels, every action can live in favorites, expand chevron while the keys are collapsed\n- Animations: Ripple style with mixed colors, stacked style pills, calm 100% default on a 25-400% slider\n- Theme Studio key character size, pinned test-typing field\n- QWERTY: moved the secondary symbols on F and G",
@@ -11,21 +42,21 @@
         "name": "freeboard-0.1.32-android-stable-debug.apk",
         "size": 110957947,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 3,
         "digest": "sha256:6a051f3d0bdddb02fb457c5c1ad44ee3ddc1478c4c412387b459eed5bec7c409"
       },
       {
         "name": "freeboard-0.1.32-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:933bc1611b2fcba77a6dfae9590ad5ce039c4fc3521505731938f8e4e49fcf9b"
       },
       {
         "name": "freeboard-0.1.32-android-unstable-debug.apk",
         "size": 110883389,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:7ea5a56447bce05b2cbb6efbd56311c8c5c74d4d298bdbdab2d2a0dbc7c37ca3"
       }
     ]
@@ -42,7 +73,7 @@
         "name": "freeboard-0.1.31-android-stable-debug.apk",
         "size": 99979952,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.31/freeboard-0.1.31-android-stable-debug.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:f7f37191a1777458a11c65836f5b12a4187c03c5500c11d40c190b8f9bdc875e"
       },
       {
