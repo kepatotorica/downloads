@@ -11,21 +11,21 @@
         "name": "freeboard-0.1.38-android-stable-debug.apk",
         "size": 110987095,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 3,
         "digest": "sha256:2d7ff0e9b374dfecda998eeb885c387d89173f5188acda7ab6b2ca70183758b4"
       },
       {
         "name": "freeboard-0.1.38-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:af08b45ecd4f1bbc488e8817197837cdd569b73b1f0c6aa080b885ab958db348"
       },
       {
         "name": "freeboard-0.1.38-android-unstable-debug.apk",
         "size": 110912301,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:c4283f841d9db46937789ecd5b500b6034f53eab8206e889abdb645055e56473"
       }
     ]
