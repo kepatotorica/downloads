@@ -1,5 +1,36 @@
 [
   {
+    "tag_name": "freeboard-v0.1.37",
+    "name": "FreeBoard 0.1.37",
+    "body": "Floating pill: the expanded bar is now wide and horizontal with drawn pause/resume, stop and notepad glyphs, plus a live elapsed timer that freezes on pause and resumes where it stopped. Key long-press: every key lists its built-in holds (Y shows 6 and Redo) alongside your own, so any of them can be removed one by one or restored with Reset this key.",
+    "published_at": "2026-12-12T20:07:22Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.37",
+    "assets": [
+      {
+        "name": "freeboard-0.1.37-android-stable-debug.apk",
+        "size": 110985011,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.37/freeboard-0.1.37-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:bbadf502e2745c26f5ebdbb341f11ae03e5fd576fef0819fc33204455217b94a"
+      },
+      {
+        "name": "freeboard-0.1.37-android-unstable-debug.apk",
+        "size": 110910457,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.37/freeboard-0.1.37-android-unstable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:8e52ad41ed0304352990ee2273f0a4f652a63e808a6f533e02915e9d79cf963a"
+      },
+      {
+        "name": "freeboard-0.1.37-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.37/freeboard-0.1.37-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:027e32d3e9e9785e1c34249391da26d9f3aff674628b8a2f429d6e0e3d72d3f4"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.36",
     "name": "FreeBoard 0.1.36",
     "body": "Vibration strength as a single slider, a dictionary filter aimed at slurs rather than everyday swearing, one live keyboard preview carried through Appearance and onboarding (with the keyboard no longer collapsing while you type in it), and milestone celebrations that stay inside their chip instead of covering the keyboard.",
@@ -11,21 +42,21 @@
         "name": "freeboard-0.1.36-android-unstable-debug.apk",
         "size": 110896957,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-unstable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:b760a5dc178a8ea9c988ac5810fd7137ef0b4e16fa6947c5fbd8863cbd6f023a"
       },
       {
         "name": "freeboard-0.1.36-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:c8834b1defebf6781d20ffbcd99b8f43e6abb412faa92f7b1cfb02975ab44ef7"
       },
       {
         "name": "freeboard-0.1.36-android-stable-debug.apk",
         "size": 110971583,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:4acc86d770e70e6727045cfc37125ad76a356cc6110dab00edb4e08bc5b6b3a5"
       }
     ]
