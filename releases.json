@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.46",
+    "name": "FreeBoard 0.1.46",
+    "body": "The Update button at the bottom now downloads the new build and starts the install. It shows download progress.",
+    "published_at": "2026-12-13T18:49:44Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.46",
+    "assets": [
+      {
+        "name": "freeboard-0.1.46-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.46/freeboard-0.1.46-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:1f390912975fea8fa071593b69aec68c199c0881ab75d710a1161092506a4902"
+      },
+      {
+        "name": "freeboard-0.1.46-android-stable-debug.apk",
+        "size": 111036434,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.46/freeboard-0.1.46-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:c762011c3689b41f09e0a91326cbc6f24c3031cf69582c9f04ff4e38424371f9"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.45",
     "name": "FreeBoard 0.1.45",
     "body": "Touchpad mode now paints the enter key like the other keys. New smaller Zipformer speech models that keep the personal dictionary: Zipformer English and Zipformer Small English. Parakeet 110M removed. The update check says when no update is found.",
@@ -11,14 +35,14 @@
         "name": "freeboard-0.1.45-android-stable-debug.apk",
         "size": 111036058,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.45/freeboard-0.1.45-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:9a1fe2335efb996b3b2ab9c6cfcdeeb7fe052f72d53b33085c1dc932a03f9649"
       },
       {
         "name": "freeboard-0.1.45-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.45/freeboard-0.1.45-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:7be9feaab3e945e3c760595acd0ecb79567eae1bc3a61b7da33c8dc39db108f3"
       }
     ]
