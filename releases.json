@@ -3,16 +3,23 @@
     "tag_name": "readalong-v1.0.1",
     "name": "ReadAlong 1.0.1",
     "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
-    "published_at": null,
+    "published_at": "2026-12-13T23:09:33Z",
     "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-f17504896a0cfc6662b2",
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.1",
     "assets": [
       {
         "name": "readalong-1.0.1-SHA256SUMS.txt",
         "size": 102,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-f17504896a0cfc6662b2/readalong-1.0.1-SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.1/readalong-1.0.1-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:6140a4ea2013536ced57603d8f23c160c987ed15077c001d1855c02b4895e748"
+      },
+      {
+        "name": "readalong-1.0.1-android-release.apk",
+        "size": 100082336,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.1/readalong-1.0.1-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:fdcef0883aaa38d4c01d2758e2738c28818f74d1c0fda16e35d05872036caa30"
       }
     ]
   },
