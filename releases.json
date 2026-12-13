@@ -1,5 +1,39 @@
 [
   {
+    "tag_name": "readalong-v1.0.1",
+    "name": "ReadAlong 1.0.1",
+    "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-f17504896a0cfc6662b2",
+    "assets": [
+      {
+        "name": "readalong-1.0.1-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-f17504896a0cfc6662b2/readalong-1.0.1-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:6140a4ea2013536ced57603d8f23c160c987ed15077c001d1855c02b4895e748"
+      }
+    ]
+  },
+  {
+    "tag_name": "android-resolution-changer-v1.0.20",
+    "name": "Android Resolution Changer 1.0.20",
+    "body": "Check for the newest version in the app, then download and install it without leaving the app.",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-50c3a6cdbc38c8d1ebb8",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.20-SHA256SUMS.txt",
+        "size": 120,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-50c3a6cdbc38c8d1ebb8/android-resolution-changer-1.0.20-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:b73923e2a40e54316a038a88ee32a35b5b6547a409b4e50b3ce457aa6c76af75"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.10",
     "name": "Oasis Launcher 1.10",
     "body": "Download fixes: Open now starts the viewer or installer, and the download chip moved to the bottom right with a dark, high-contrast style. The finished toast is dark too.",
@@ -24,6 +58,30 @@
     ]
   },
   {
+    "tag_name": "nextrep-v0.1.3",
+    "name": "NextRep 0.1.3",
+    "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
+    "published_at": "2026-12-13T23:09:03Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.3",
+    "assets": [
+      {
+        "name": "nextrep-0.1.3-android-debug.apk",
+        "size": 9490909,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.3/nextrep-0.1.3-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:12c92715e8319867f231b134eae459df2e6a41b25a5ed5748f5dd8ceeef23478"
+      },
+      {
+        "name": "nextrep-0.1.3-SHA256SUMS.txt",
+        "size": 98,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.3/nextrep-0.1.3-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:7e5f06b49aa2f535b3a416baee70f60f268740d463a0b45e61b6c6e961973113"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.48",
     "name": "FreeBoard 0.1.48",
     "body": "The floating pill now shows by itself when you leave the app during a long transcribe session, and closes when you come back. Its button is gone from the notepad. Also: a search field on the Key long-press screen.",
@@ -42,7 +100,7 @@
         "name": "freeboard-0.1.48-android-stable-debug.apk",
         "size": 111041474,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.48/freeboard-0.1.48-android-stable-debug.apk",
-        "download_count": 1,
+        "download_count": 3,
         "digest": "sha256:18ce332bece1d0afd3e23bae6805fd37db75798e59fb532654d827d3801ca09b"
       }
     ]
