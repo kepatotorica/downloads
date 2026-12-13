@@ -96,6 +96,58 @@
     ]
   },
   {
+    "tag_name": "moonlight-v2026.12.9",
+    "name": "Moonlight+ 2026.12.9",
+    "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
+    "published_at": "2026-12-13T23:16:15Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v2026.12.9",
+    "assets": [
+      {
+        "name": "moonlight-2026.12.9-android-nonroot_game-x86-debug.apk",
+        "size": 51041707,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-x86-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:80f43b3a559c25bf0fcc318104fd56cab4b6526eff5eeec3ae5bb3555c3d6c30"
+      },
+      {
+        "name": "moonlight-2026.12.9-android-nonroot_game-universal-debug.apk",
+        "size": 108734183,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-universal-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:d13e77937d51141231b18bce025be5fdb6f7b40110a43fcbcd9bb351e2683cd9"
+      },
+      {
+        "name": "moonlight-2026.12.9-android-nonroot_game-arm64-v8a-debug.apk",
+        "size": 41372214,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-arm64-v8a-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:c864d288c44660c8d85e60a8ba453489eb1cb9c8b61fb93f10bfa458c43b3154"
+      },
+      {
+        "name": "moonlight-2026.12.9-android-nonroot_game-armeabi-v7a-debug.apk",
+        "size": 38876518,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-armeabi-v7a-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:f3127e28b3f66e1bf0b6850921ba0f8c6738ba7ad1a4e5844d62b91ab517678d"
+      },
+      {
+        "name": "moonlight-2026.12.9-android-nonroot_game-x86_64-debug.apk",
+        "size": 57646194,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-x86_64-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:7854880981a4674f7bbdc401ccfb22f6c7beb1ac604a9e9355d308bce74e52ed"
+      },
+      {
+        "name": "moonlight-2026.12.9-SHA256SUMS.txt",
+        "size": 628,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:6b81532178f18318a970ddb2b325f80009d689ee0fd603041a746f3572ced270"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.2",
     "name": "FreeChat 1.1.2",
     "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
