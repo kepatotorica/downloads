@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.47",
+    "name": "FreeBoard 0.1.47",
+    "body": "Long transcribe: New transcript button at the bottom of the history list, the Transcribe tab opens on history unless a session is live, and the Mic only chip explains what it does before it changes the mode.",
+    "published_at": "2026-12-13T19:07:19Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.47",
+    "assets": [
+      {
+        "name": "freeboard-0.1.47-android-stable-debug.apk",
+        "size": 111040622,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.47/freeboard-0.1.47-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:f11982adfb6618a4e5a28cc01db8ebf23b23e9727ba59d5900b8d3d4dd10cd18"
+      },
+      {
+        "name": "freeboard-0.1.47-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.47/freeboard-0.1.47-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:1dcdbf46937a707b8aa8c674e4b28cab2da93906b24c7f3e0296b520518f9c59"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.46",
     "name": "FreeBoard 0.1.46",
     "body": "The Update button at the bottom now downloads the new build and starts the install. It shows download progress.",
@@ -18,7 +42,7 @@
         "name": "freeboard-0.1.46-android-stable-debug.apk",
         "size": 111036434,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.46/freeboard-0.1.46-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:c762011c3689b41f09e0a91326cbc6f24c3031cf69582c9f04ff4e38424371f9"
       }
     ]
