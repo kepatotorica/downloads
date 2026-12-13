@@ -1,22 +1,5 @@
 [
   {
-    "tag_name": "freechat-v1.1.2",
-    "name": "FreeChat 1.1.2",
-    "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
-    "published_at": null,
-    "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-38cdf4e33e7c17008c2c",
-    "assets": [
-      {
-        "name": "freechat-1.1.2-SHA256SUMS.txt",
-        "size": 101,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-38cdf4e33e7c17008c2c/freechat-1.1.2-SHA256SUMS.txt",
-        "download_count": 0,
-        "digest": "sha256:463738ac11b4b670817d249c0303ddbe996dc2aa2867b21125449ffcd71a0ef1"
-      }
-    ]
-  },
-  {
     "tag_name": "readalong-v1.0.1",
     "name": "ReadAlong 1.0.1",
     "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
@@ -109,6 +92,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.3/nextrep-0.1.3-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:7e5f06b49aa2f535b3a416baee70f60f268740d463a0b45e61b6c6e961973113"
+      }
+    ]
+  },
+  {
+    "tag_name": "freechat-v1.1.2",
+    "name": "FreeChat 1.1.2",
+    "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
+    "published_at": "2026-12-13T23:12:18Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.2",
+    "assets": [
+      {
+        "name": "freechat-1.1.2-android-release.apk",
+        "size": 113762864,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.2/freechat-1.1.2-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:dad8290e5ea4973404427d15461f62ed88a7217eaed8ba514bc508972d66b92f"
+      },
+      {
+        "name": "freechat-1.1.2-SHA256SUMS.txt",
+        "size": 101,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.2/freechat-1.1.2-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:463738ac11b4b670817d249c0303ddbe996dc2aa2867b21125449ffcd71a0ef1"
       }
     ]
   },
