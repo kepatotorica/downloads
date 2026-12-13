@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.41",
+    "name": "FreeBoard 0.1.41",
+    "body": "Suggestion strip shows two recommendations instead of one",
+    "published_at": "2026-12-13T17:05:44Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.41",
+    "assets": [
+      {
+        "name": "freeboard-0.1.41-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:033970197ae39bc89a83ce622e4282853567136aa2c77bfe1141e32515d90a87"
+      },
+      {
+        "name": "freeboard-0.1.41-android-stable-debug.apk",
+        "size": 110988659,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:a884d92010c0350ab5a6f6367071931fcb595eeb12c4566f7aa884b39c30ae02"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.40",
     "name": "FreeBoard 0.1.40",
     "body": "FreeBoard 0.1.40",
