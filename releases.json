@@ -17,23 +17,6 @@
     ]
   },
   {
-    "tag_name": "android-resolution-changer-v1.0.20",
-    "name": "Android Resolution Changer 1.0.20",
-    "body": "Check for the newest version in the app, then download and install it without leaving the app.",
-    "published_at": null,
-    "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-50c3a6cdbc38c8d1ebb8",
-    "assets": [
-      {
-        "name": "android-resolution-changer-1.0.20-SHA256SUMS.txt",
-        "size": 120,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-50c3a6cdbc38c8d1ebb8/android-resolution-changer-1.0.20-SHA256SUMS.txt",
-        "download_count": 0,
-        "digest": "sha256:b73923e2a40e54316a038a88ee32a35b5b6547a409b4e50b3ce457aa6c76af75"
-      }
-    ]
-  },
-  {
     "tag_name": "oasis-launcher-v1.10",
     "name": "Oasis Launcher 1.10",
     "body": "Download fixes: Open now starts the viewer or installer, and the download chip moved to the bottom right with a dark, high-contrast style. The finished toast is dark too.",
@@ -270,6 +253,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-android-stable-debug.apk",
         "download_count": 3,
         "digest": "sha256:a884d92010c0350ab5a6f6367071931fcb595eeb12c4566f7aa884b39c30ae02"
+      }
+    ]
+  },
+  {
+    "tag_name": "android-resolution-changer-v1.0.20",
+    "name": "Android Resolution Changer 1.0.20",
+    "body": "Check for the newest version in the app, then download and install it without leaving the app.",
+    "published_at": "2026-12-13T23:09:16Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.20",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.20-android-release.apk",
+        "size": 23560270,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.20/android-resolution-changer-1.0.20-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:ffb0e66030042193b01a234c91bb3c75effac6c7063656973f7336b71b89d119"
+      },
+      {
+        "name": "android-resolution-changer-1.0.20-SHA256SUMS.txt",
+        "size": 120,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.20/android-resolution-changer-1.0.20-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:b73923e2a40e54316a038a88ee32a35b5b6547a409b4e50b3ce457aa6c76af75"
       }
     ]
   },
