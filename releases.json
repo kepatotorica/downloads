@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.44",
+    "name": "FreeBoard 0.1.44",
+    "body": "A Check for updates button now sits under the version number at the bottom of Settings.",
+    "published_at": "2026-12-13T18:05:20Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.44",
+    "assets": [
+      {
+        "name": "freeboard-0.1.44-android-stable-debug.apk",
+        "size": 111033882,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.44/freeboard-0.1.44-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:ec7a721ba08b9137441559431829ac023800cc1a6379016ea132ba8755e1c22e"
+      },
+      {
+        "name": "freeboard-0.1.44-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.44/freeboard-0.1.44-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:70aaf565f3f6011d716a26d2e58a566edb53067072bf0aba31dc3fa70576b428"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.43",
     "name": "FreeBoard 0.1.43",
     "body": "Bottom tabs for Settings, Models and Transcribe. New Parakeet 110M English model: small and fast, but it does not use the personal dictionary.",
