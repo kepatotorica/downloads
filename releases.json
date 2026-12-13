@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "freechat-v1.1.2",
+    "name": "FreeChat 1.1.2",
+    "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-38cdf4e33e7c17008c2c",
+    "assets": [
+      {
+        "name": "freechat-1.1.2-SHA256SUMS.txt",
+        "size": 101,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-38cdf4e33e7c17008c2c/freechat-1.1.2-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:463738ac11b4b670817d249c0303ddbe996dc2aa2867b21125449ffcd71a0ef1"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.1",
     "name": "ReadAlong 1.0.1",
     "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
@@ -20,6 +37,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.1/readalong-1.0.1-android-release.apk",
         "download_count": 0,
         "digest": "sha256:fdcef0883aaa38d4c01d2758e2738c28818f74d1c0fda16e35d05872036caa30"
+      }
+    ]
+  },
+  {
+    "tag_name": "oasis-launcher-v1.11.0",
+    "name": "Oasis Launcher 1.11.0",
+    "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
+    "published_at": "2026-12-13T23:11:55Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.0",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.11.0-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.0/oasis-launcher-1.11.0-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:8101aa03ed697086f9e44155f2f32ed3ee6e05f8be41db1032add1e117a1fe10"
+      },
+      {
+        "name": "oasis-launcher-1.11.0-android-release.apk",
+        "size": 194623107,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.0/oasis-launcher-1.11.0-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:d00e1b935a095c817cbc7e2378bb976202d54640435a7b8be38dbb8225bff50c"
       }
     ]
   },
