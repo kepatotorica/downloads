@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.45",
+    "name": "FreeBoard 0.1.45",
+    "body": "Touchpad mode now paints the enter key like the other keys. New smaller Zipformer speech models that keep the personal dictionary: Zipformer English and Zipformer Small English. Parakeet 110M removed. The update check says when no update is found.",
+    "published_at": "2026-12-13T18:33:53Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.45",
+    "assets": [
+      {
+        "name": "freeboard-0.1.45-android-stable-debug.apk",
+        "size": 111036058,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.45/freeboard-0.1.45-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:9a1fe2335efb996b3b2ab9c6cfcdeeb7fe052f72d53b33085c1dc932a03f9649"
+      },
+      {
+        "name": "freeboard-0.1.45-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.45/freeboard-0.1.45-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:7be9feaab3e945e3c760595acd0ecb79567eae1bc3a61b7da33c8dc39db108f3"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.44",
     "name": "FreeBoard 0.1.44",
     "body": "A Check for updates button now sits under the version number at the bottom of Settings.",
@@ -11,14 +35,14 @@
         "name": "freeboard-0.1.44-android-stable-debug.apk",
         "size": 111033882,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.44/freeboard-0.1.44-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:ec7a721ba08b9137441559431829ac023800cc1a6379016ea132ba8755e1c22e"
       },
       {
         "name": "freeboard-0.1.44-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.44/freeboard-0.1.44-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:70aaf565f3f6011d716a26d2e58a566edb53067072bf0aba31dc3fa70576b428"
       }
     ]
@@ -35,14 +59,14 @@
         "name": "freeboard-0.1.43-android-stable-debug.apk",
         "size": 111032654,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.43/freeboard-0.1.43-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:b754d480a3c5a20ed66d4ece5a7bcd0359ad0ab4c4dbfc45b2d6e080fb0281ae"
       },
       {
         "name": "freeboard-0.1.43-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.43/freeboard-0.1.43-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:393f2d4e4bd5e19ad9b3cb6af4bc1cd79eaaf053e7d701cab0db6fe352ff342a"
       }
     ]
