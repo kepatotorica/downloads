@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.42",
+    "name": "FreeBoard 0.1.42",
+    "body": "Key long-press holds are one list per key, with reorder, add, remove and reset. The app now offers new published builds and installs them.",
+    "published_at": "2026-12-13T17:41:31Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.42",
+    "assets": [
+      {
+        "name": "freeboard-0.1.42-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.42/freeboard-0.1.42-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:0d8b5cb135a88ae8fcf430fcc991e21491679fb29f181b5195f6435b2380655d"
+      },
+      {
+        "name": "freeboard-0.1.42-android-stable-debug.apk",
+        "size": 111022810,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.42/freeboard-0.1.42-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:29d9843525ff03d65481ddbb6be8a080e4bdbd28c40165f1562780eaabbb7866"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.41",
     "name": "FreeBoard 0.1.41",
     "body": "Suggestion strip shows two recommendations instead of one",
@@ -11,14 +35,14 @@
         "name": "freeboard-0.1.41-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:033970197ae39bc89a83ce622e4282853567136aa2c77bfe1141e32515d90a87"
       },
       {
         "name": "freeboard-0.1.41-android-stable-debug.apk",
         "size": 110988659,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:a884d92010c0350ab5a6f6367071931fcb595eeb12c4566f7aa884b39c30ae02"
       }
     ]
@@ -35,14 +59,14 @@
         "name": "freeboard-0.1.40-android-stable-debug.apk",
         "size": 110987987,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.40/freeboard-0.1.40-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:dc851cdabf0ca38d627a37ed606b35f757207461c9bf563e48bac412543df6cc"
       },
       {
         "name": "freeboard-0.1.40-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.40/freeboard-0.1.40-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:39b00a0ca730c9269f8fb3857e72d0e50ba10da7498aad215099658296e78d25"
       }
     ]
