@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.40",
+    "name": "FreeBoard 0.1.40",
+    "body": "FreeBoard 0.1.40",
+    "published_at": "2026-12-13T16:52:26Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.40",
+    "assets": [
+      {
+        "name": "freeboard-0.1.40-android-stable-debug.apk",
+        "size": 110987987,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.40/freeboard-0.1.40-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:dc851cdabf0ca38d627a37ed606b35f757207461c9bf563e48bac412543df6cc"
+      },
+      {
+        "name": "freeboard-0.1.40-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.40/freeboard-0.1.40-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:39b00a0ca730c9269f8fb3857e72d0e50ba10da7498aad215099658296e78d25"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.39",
     "name": "FreeBoard 0.1.39",
     "body": "FreeBoard 0.1.39: action bar shows only the dictation mic while dictating, favorites edits appear at once, first and last icons sit at the edges, and the icon tiles float on the bar.",
@@ -11,14 +35,14 @@
         "name": "freeboard-0.1.39-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.39/freeboard-0.1.39-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:ac313bd594916b102218bf638a4644ef7eb76e11c3cfc7f09970937c708bc48a"
       },
       {
         "name": "freeboard-0.1.39-android-stable-debug.apk",
         "size": 110987987,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.39/freeboard-0.1.39-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:877dcbfa0160a35c48c6e4eab558be2a17cbd9b5b9e4d9f5f4564ea2fa6a4749"
       }
     ]
