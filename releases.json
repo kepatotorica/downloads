@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.10",
+    "name": "Oasis Launcher 1.10",
+    "body": "Download fixes: Open now starts the viewer or installer, and the download chip moved to the bottom right with a dark, high-contrast style. The finished toast is dark too.",
+    "published_at": "2026-12-13T20:09:25Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.10",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.10-android-release.apk",
+        "size": 194606379,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.10/oasis-launcher-1.10-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:4f8777cf7f69736b78d428ffdea7cf5e37d8d27bf0bad0aa2ab384790eed78de"
+      },
+      {
+        "name": "oasis-launcher-1.10-SHA256SUMS.txt",
+        "size": 106,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.10/oasis-launcher-1.10-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:ff7d0a695ad29417d0dcfdbd9875a9bb347dc316c02285dd639f94dcdc744fa1"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.48",
     "name": "FreeBoard 0.1.48",
     "body": "The floating pill now shows by itself when you leave the app during a long transcribe session, and closes when you come back. Its button is gone from the notepad. Also: a search field on the Key long-press screen.",
@@ -11,14 +35,14 @@
         "name": "freeboard-0.1.48-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.48/freeboard-0.1.48-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:42bee63a18d4dccabc9a8b398dc8b313eb8a3e1f2384be8be8e50e0f96eb0a7d"
       },
       {
         "name": "freeboard-0.1.48-android-stable-debug.apk",
         "size": 111041474,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.48/freeboard-0.1.48-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:18ce332bece1d0afd3e23bae6805fd37db75798e59fb532654d827d3801ca09b"
       }
     ]
@@ -35,14 +59,14 @@
         "name": "freeboard-0.1.47-android-stable-debug.apk",
         "size": 111040622,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.47/freeboard-0.1.47-android-stable-debug.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:f11982adfb6618a4e5a28cc01db8ebf23b23e9727ba59d5900b8d3d4dd10cd18"
       },
       {
         "name": "freeboard-0.1.47-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.47/freeboard-0.1.47-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:1dcdbf46937a707b8aa8c674e4b28cab2da93906b24c7f3e0296b520518f9c59"
       }
     ]
