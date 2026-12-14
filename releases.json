@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "oasis-launcher-v1.11.1",
+    "name": "Oasis Launcher 1.11.1",
+    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
+    "published_at": "2026-12-14T17:50:01Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.1",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.11.1-android-release.apk",
+        "size": 194623107,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.1/oasis-launcher-1.11.1-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:9d1b8e4f90cbd7e554250c4c4690c1499866aa7673dc4ef2c07979c5cc6f26b6"
+      },
+      {
+        "name": "oasis-launcher-1.11.1-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.1/oasis-launcher-1.11.1-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:b79653352c7425a0951eded438f747f1df768f1bd6182a9294cfc8c48ebd1242"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.5",
     "name": "FreeChat 1.1.5",
     "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
