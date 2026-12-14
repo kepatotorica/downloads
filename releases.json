@@ -11,15 +11,39 @@
         "name": "readalong-1.0.3-android-release.apk",
         "size": 98002560,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.3/readalong-1.0.3-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:3b3085edf1ef442a61ea251cfb2b2af878d806f9d8562208714073c311caca51"
       },
       {
         "name": "readalong-1.0.3-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.3/readalong-1.0.3-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:bb5d8814fdc8e6f3d4e22f7638a4f8c250ea43a2e29f490763f603c00e91755d"
+      }
+    ]
+  },
+  {
+    "tag_name": "freechat-v1.1.3",
+    "name": "FreeChat 1.1.3",
+    "body": "Kokoro 82M is now the default voice engine. It downloads on first launch.",
+    "published_at": "2026-12-14T17:23:21Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.3",
+    "assets": [
+      {
+        "name": "freechat-1.1.3-android-release.apk",
+        "size": 113766384,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.3/freechat-1.1.3-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:cd1edfe917556e4016d053aada2dcc30e0c130ed34c6221b3c909b415c77268b"
+      },
+      {
+        "name": "freechat-1.1.3-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.3/freechat-1.1.3-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:a3045e1757c907b0963059d3b7785b23e3bfc8760130550eea38fcb8a59bd7c2"
       }
     ]
   },
