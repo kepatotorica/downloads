@@ -168,6 +168,30 @@
     ]
   },
   {
+    "tag_name": "android-resolution-changer-v1.0.21",
+    "name": "Android Resolution Changer 1.0.21",
+    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
+    "published_at": "2026-12-14T17:50:56Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.21",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.21-SHA256SUMS.txt",
+        "size": 120,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.21/android-resolution-changer-1.0.21-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:262a25e63d4ca040ae2d9123870beb164ed1711e861c443a927f5864f65655ab"
+      },
+      {
+        "name": "android-resolution-changer-1.0.21-android-release.apk",
+        "size": 23560270,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.21/android-resolution-changer-1.0.21-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:e68f2f2155eb7091fc0bb7881f8e5943d26b47f6c130528c5880fca163e1dbce"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.1",
     "name": "ReadAlong 1.0.1",
     "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
