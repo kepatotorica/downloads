@@ -24,6 +24,30 @@
     ]
   },
   {
+    "tag_name": "freechat-v1.1.4",
+    "name": "FreeChat 1.1.4",
+    "body": "Kokoro speech no longer pauses at every line: lines are spoken as one block, and the start of the audio is buffered.",
+    "published_at": "2026-12-14T17:41:25Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.4",
+    "assets": [
+      {
+        "name": "freechat-1.1.4-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.4/freechat-1.1.4-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:1018cd08e66157644571257d34ef39577d1af8dcdb6c20e83ddb0be213d0515e"
+      },
+      {
+        "name": "freechat-1.1.4-android-release.apk",
+        "size": 113770048,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.4/freechat-1.1.4-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:607ab5a26699b1253eafbe550cc4ca917a9d1fb2ce519f0d4edf4e2faf111b8b"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.3",
     "name": "FreeChat 1.1.3",
     "body": "Kokoro 82M is now the default voice engine. It downloads on first launch.",
@@ -35,7 +59,7 @@
         "name": "freechat-1.1.3-android-release.apk",
         "size": 113766384,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.3/freechat-1.1.3-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:cd1edfe917556e4016d053aada2dcc30e0c130ed34c6221b3c909b415c77268b"
       },
       {
