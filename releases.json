@@ -72,6 +72,30 @@
     ]
   },
   {
+    "tag_name": "freeboard-v0.1.50",
+    "name": "FreeBoard 0.1.50",
+    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
+    "published_at": "2026-12-14T17:45:39Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.50",
+    "assets": [
+      {
+        "name": "freeboard-0.1.50-android-stable-debug.apk",
+        "size": 111061294,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:faf27df1b8e82ba1ee678603577061c709c0723ee3f927bf58196a6ee09b9555"
+      },
+      {
+        "name": "freeboard-0.1.50-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:86539c27ea5b17226df0c72878a93700cffac365d945acdbffa6054337a81cd2"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.1",
     "name": "ReadAlong 1.0.1",
     "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
