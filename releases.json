@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.3",
+    "name": "ReadAlong 1.0.3",
+    "body": "New voice: Kokoro 82M in nine languages, with a much better sound.\nThe reader no longer stops at every comma and period.\nThe page theme colours the whole app now, so Night mode is dark everywhere.\nThe speed button in the reader steps 0.5, 0.75, 1, 1.25, 1.5 and 1.75.\nPick a folder and ReadAlong adds every book in it, plus new files on its own.\nThe PocketTTS voice downloads 600 MB less.",
+    "published_at": "2026-12-14T17:05:46Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.3",
+    "assets": [
+      {
+        "name": "readalong-1.0.3-android-release.apk",
+        "size": 98002560,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.3/readalong-1.0.3-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:3b3085edf1ef442a61ea251cfb2b2af878d806f9d8562208714073c311caca51"
+      },
+      {
+        "name": "readalong-1.0.3-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.3/readalong-1.0.3-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:bb5d8814fdc8e6f3d4e22f7638a4f8c250ea43a2e29f490763f603c00e91755d"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.1",
     "name": "ReadAlong 1.0.1",
     "body": "Check for the newest version in Settings, then download and install it without leaving the app.",
@@ -183,14 +207,14 @@
         "name": "freeboard-0.1.49-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.49/freeboard-0.1.49-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:3fa35f3bd864a5947c5ea969f90bd9346cdf9eed6dd9380a21ee023c7231b14f"
       },
       {
         "name": "freeboard-0.1.49-android-stable-debug.apk",
         "size": 111059626,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.49/freeboard-0.1.49-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a772c43a7cbbb75a4213988f820d9e266c56b668187d95c7d7319b2592e7350a"
       }
     ]
