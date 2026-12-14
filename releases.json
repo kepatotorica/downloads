@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.5",
+    "name": "ReadAlong 1.0.5",
+    "body": "Add Piper TTS voices: Amy, Lessac, Ryan. Longer audio buffer for more natural speech.",
+    "published_at": "2026-12-14T21:27:00Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.5",
+    "assets": [
+      {
+        "name": "readalong-1.0.5-android-release.apk",
+        "size": 133756670,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.5/readalong-1.0.5-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:df8c6b421873f71bfa123f206c4f696ec4818ec47854cd72028f628be89e1f62"
+      },
+      {
+        "name": "readalong-1.0.5-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.5/readalong-1.0.5-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:0eb50d18227da09a5ac371530c7b330f2fe763585263562de977e3ca20bf8738"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.4",
     "name": "ReadAlong 1.0.4",
     "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
