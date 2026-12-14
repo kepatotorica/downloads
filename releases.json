@@ -148,6 +148,30 @@
     ]
   },
   {
+    "tag_name": "freechat-v1.1.7",
+    "name": "FreeChat 1.1.7",
+    "body": "Add Piper TTS voices: Amy, Lessac, Ryan. New configurable audio buffer and fixed voice previews.",
+    "published_at": "2026-12-14T21:25:26Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.7",
+    "assets": [
+      {
+        "name": "freechat-1.1.7-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.7/freechat-1.1.7-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:9f1dce55c93a58d1d5ef4ad198385d5022287374acd2e2a72cdee9e8a0b75336"
+      },
+      {
+        "name": "freechat-1.1.7-android-release.apk",
+        "size": 113791296,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.7/freechat-1.1.7-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:7c541453d93fc51a34f1eb9b9fb6aad4ffd9468c826a6fe6e6c2ab087e745ab8"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.6",
     "name": "FreeChat 1.1.6",
     "body": "Kokoro: the several seconds of dead air after each sentence are cut to a short pause.",
@@ -166,7 +190,7 @@
         "name": "freechat-1.1.6-android-release.apk",
         "size": 113770648,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.6/freechat-1.1.6-android-release.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:07112bb4087505450286d90b75db71e0d934390919c7bfc58dc8dea96b249eed"
       }
     ]
@@ -255,7 +279,7 @@
         "name": "freeboard-0.1.50-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a376dd1ccdd67e6d465e9d07019ddc684ecbdf3b874c4fc75f7ae94b62ae1844"
       },
       {
@@ -1650,7 +1674,7 @@
         "name": "unscope-0.14.0-android.apk",
         "size": 9371834,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/unscope-v0.14.0/unscope-0.14.0-android.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:d363f6ae8ff04c38940e95425dfcca91058a12344f88599a9a52466a54abf364"
       },
       {
