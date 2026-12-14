@@ -1,22 +1,5 @@
 [
   {
-    "tag_name": "nextrep-v0.1.4",
-    "name": "NextRep 0.1.4",
-    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
-    "published_at": null,
-    "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-35287ea5d81bc921cc10",
-    "assets": [
-      {
-        "name": "nextrep-0.1.4-SHA256SUMS.txt",
-        "size": 98,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-35287ea5d81bc921cc10/nextrep-0.1.4-SHA256SUMS.txt",
-        "download_count": 0,
-        "digest": "sha256:ddfe4b4f81a4449f046494da2f1f6172b0aeb189f0aed47e34f44350740d2de2"
-      }
-    ]
-  },
-  {
     "tag_name": "readalong-v1.0.4",
     "name": "ReadAlong 1.0.4",
     "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
@@ -85,6 +68,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.1/oasis-launcher-1.11.1-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:b79653352c7425a0951eded438f747f1df768f1bd6182a9294cfc8c48ebd1242"
+      }
+    ]
+  },
+  {
+    "tag_name": "nextrep-v0.1.4",
+    "name": "NextRep 0.1.4",
+    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
+    "published_at": "2026-12-14T17:51:27Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.4",
+    "assets": [
+      {
+        "name": "nextrep-0.1.4-SHA256SUMS.txt",
+        "size": 98,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.4/nextrep-0.1.4-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:ddfe4b4f81a4449f046494da2f1f6172b0aeb189f0aed47e34f44350740d2de2"
+      },
+      {
+        "name": "nextrep-0.1.4-android-debug.apk",
+        "size": 9492341,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.4/nextrep-0.1.4-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:06187aa8787c0a1af4a36b09510e62e04e29895278059dbf9f0318a0b36c070a"
       }
     ]
   },
