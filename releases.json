@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.7",
+    "name": "ReadAlong 1.0.7",
+    "body": "ReadAlong 1.0.7",
+    "published_at": "2026-12-14T22:38:26Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.7",
+    "assets": [
+      {
+        "name": "readalong-1.0.7-android-release.apk",
+        "size": 138067186,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.7/readalong-1.0.7-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:6fbac16191c13d7ba8f5abc70aeefbe75bed65fb02f3dc1e60a4e557108547c0"
+      },
+      {
+        "name": "readalong-1.0.7-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.7/readalong-1.0.7-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:d8009cf405f1b31e7eda0fb069a15c95c34606fb5acbbe78751bd2b3934dc770"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.6",
     "name": "ReadAlong 1.0.6",
     "body": "A goodFeels pass: Legal terms and privacy in Settings, notification permission asked at play, a labelled loading screen, haptic feedback, a Clear search button, a named speed control, a short voice list and clearer speech errors.",
@@ -11,14 +35,14 @@
         "name": "readalong-1.0.6-android-release.apk",
         "size": 133773058,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.6/readalong-1.0.6-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:04e96f5536bfc356541145c52f1a806d2987bd19bcc59ea97d85b1a76d8489ac"
       },
       {
         "name": "readalong-1.0.6-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.6/readalong-1.0.6-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:93ed19d111ddb785453dc4d08562abe193d93db46f98f3b7f69d5052d9fd4fbc"
       }
     ]
@@ -196,6 +220,30 @@
     ]
   },
   {
+    "tag_name": "freechat-v1.1.8",
+    "name": "FreeChat 1.1.8",
+    "body": "FreeChat 1.1.8",
+    "published_at": "2026-12-14T22:38:34Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.8",
+    "assets": [
+      {
+        "name": "freechat-1.1.8-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.8/freechat-1.1.8-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:67e6d192a3c0fc5b1f0b4900d8601193d7c253739174004dec3fd1f830c27cc1"
+      },
+      {
+        "name": "freechat-1.1.8-android-release.apk",
+        "size": 115228416,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.8/freechat-1.1.8-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:33d0e1ccc9fa54c034d94647a3de028ac12b22eca632496c3cf7f38cf8cc2f05"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.7",
     "name": "FreeChat 1.1.7",
     "body": "Add Piper TTS voices: Amy, Lessac, Ryan. New configurable audio buffer and fixed voice previews.",
@@ -214,7 +262,7 @@
         "name": "freechat-1.1.7-android-release.apk",
         "size": 113791296,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.7/freechat-1.1.7-android-release.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:7c541453d93fc51a34f1eb9b9fb6aad4ffd9468c826a6fe6e6c2ab087e745ab8"
       }
     ]
