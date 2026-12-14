@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "freechat-v1.1.5",
+    "name": "FreeChat 1.1.5",
+    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
+    "published_at": "2026-12-14T17:48:21Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.5",
+    "assets": [
+      {
+        "name": "freechat-1.1.5-android-release.apk",
+        "size": 113770044,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.5/freechat-1.1.5-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:3d4957b9e1725a1c7313601eb89287498bdeae2134d36cec1d0ebab9f04ebd5e"
+      },
+      {
+        "name": "freechat-1.1.5-SHA256SUMS.txt",
+        "size": 101,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.5/freechat-1.1.5-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:a2b8b3f7d429fe28f161493c88f56b21feb35ac9848bd5d2327c87d0389cd865"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.4",
     "name": "FreeChat 1.1.4",
     "body": "Kokoro speech no longer pauses at every line: lines are spoken as one block, and the start of the audio is buffered.",
