@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.4",
+    "name": "ReadAlong 1.0.4",
+    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
+    "published_at": "2026-12-14T17:46:50Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.4",
+    "assets": [
+      {
+        "name": "readalong-1.0.4-android-release.apk",
+        "size": 98002560,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.4/readalong-1.0.4-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:65872b5b56d166fa5b2f58b6259d9b43a4f47f9e77465f4bfd0c68ddf28c5936"
+      },
+      {
+        "name": "readalong-1.0.4-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.4/readalong-1.0.4-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:1703c4ad2c1c06f79618bcfb684071d03caa5f31b18c18233c531063df3dd575"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.3",
     "name": "ReadAlong 1.0.3",
     "body": "New voice: Kokoro 82M in nine languages, with a much better sound.\nThe reader no longer stops at every comma and period.\nThe page theme colours the whole app now, so Night mode is dark everywhere.\nThe speed button in the reader steps 0.5, 0.75, 1, 1.25, 1.5 and 1.75.\nPick a folder and ReadAlong adds every book in it, plus new files on its own.\nThe PocketTTS voice downloads 600 MB less.",
@@ -59,14 +83,14 @@
         "name": "freechat-1.1.3-android-release.apk",
         "size": 113766384,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.3/freechat-1.1.3-android-release.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:cd1edfe917556e4016d053aada2dcc30e0c130ed34c6221b3c909b415c77268b"
       },
       {
         "name": "freechat-1.1.3-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.3/freechat-1.1.3-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a3045e1757c907b0963059d3b7785b23e3bfc8760130550eea38fcb8a59bd7c2"
       }
     ]
