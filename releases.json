@@ -257,6 +257,13 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:a376dd1ccdd67e6d465e9d07019ddc684ecbdf3b874c4fc75f7ae94b62ae1844"
+      },
+      {
+        "name": "freeboard-0.1.50-android-stable-debug.apk",
+        "size": 111925134,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:5cf7496d99cbcf3361dbcc2c5b455bbaf240f1bd8fef4f9cca3ffb8084976163"
       }
     ]
   },
