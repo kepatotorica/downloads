@@ -96,6 +96,58 @@
     ]
   },
   {
+    "tag_name": "moonlight-v2026.12.10",
+    "name": "Moonlight+ 2026.12.10",
+    "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
+    "published_at": "2026-12-14T17:53:25Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v2026.12.10",
+    "assets": [
+      {
+        "name": "moonlight-2026.12.10-android-x86-debug.apk",
+        "size": 51042113,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-x86-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:d6b8f0631cd7b472fcfd06abd927473a7ac942c654272c216237ff838a405fe9"
+      },
+      {
+        "name": "moonlight-2026.12.10-android-x86_64-debug.apk",
+        "size": 57646596,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-x86_64-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:c12acddf8bf16dec902177f5fac449a2b29450b9f2cbba1f8a659e395eebe5eb"
+      },
+      {
+        "name": "moonlight-2026.12.10-android-arm64-v8a-debug.apk",
+        "size": 41372622,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-arm64-v8a-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:4d9557685c751a14254e2d9da328beae531334baff59ee2e3ca62fe1880bf7e0"
+      },
+      {
+        "name": "moonlight-2026.12.10-android-armeabi-v7a-debug.apk",
+        "size": 38876929,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-armeabi-v7a-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:328833d79c58b7f34e28f5c8892fad3e272da8a25af2b0c2dc0e7904ad55c514"
+      },
+      {
+        "name": "moonlight-2026.12.10-android-universal-debug.apk",
+        "size": 108734595,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-universal-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:06b82859977f209cf27946a3f1c9f13b5246a2d499cba8847f12894dd9b68ea9"
+      },
+      {
+        "name": "moonlight-2026.12.10-SHA256SUMS.txt",
+        "size": 568,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:9ad9be937556b7012745f91f6316e6007926d94e58b0aed21bc6617589100647"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.5",
     "name": "FreeChat 1.1.5",
     "body": "The update is saved when you allow installs, and the install starts by itself when you come back.",
