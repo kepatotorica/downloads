@@ -3,14 +3,21 @@
     "tag_name": "freeboard-v0.1.51",
     "name": "FreeBoard 0.1.51",
     "body": "Two suggestion chips in the strip, a tighter live voice equalizer and dictation status strip polish.",
-    "published_at": null,
+    "published_at": "2026-12-15T00:16:57Z",
     "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-b02e6bb9ac9b77f99b79",
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.51",
     "assets": [
+      {
+        "name": "freeboard-0.1.51-android-stable-debug.apk",
+        "size": 111058202,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.51/freeboard-0.1.51-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:3df5e7c85beaeb17d1265329a1da5868cc94dfe0bf9b197e22fba521e4d926e3"
+      },
       {
         "name": "freeboard-0.1.51-SHA256SUMS.txt",
         "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-b02e6bb9ac9b77f99b79/freeboard-0.1.51-SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.51/freeboard-0.1.51-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:e4b863dd6433ddfe19ed8b273222637110a457859c653ca05fa379b1a37dc3ac"
       }
