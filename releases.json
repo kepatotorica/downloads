@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.9",
+    "name": "ReadAlong 1.0.9",
+    "body": "ReadAlong 1.0.9",
+    "published_at": "2026-12-15T02:21:49Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.9",
+    "assets": [
+      {
+        "name": "readalong-1.0.9-android-release.apk",
+        "size": 138083570,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.9/readalong-1.0.9-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:f4d7e19961eab4395a654c3daca350ba51806cb4ab9942d9e3c99730c13cf78d"
+      },
+      {
+        "name": "readalong-1.0.9-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.9/readalong-1.0.9-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:4a4b09b289a8b546c82a8a78f2cea6dc5deb682d7cf987ca93e549ef2aafb737"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.8",
     "name": "ReadAlong 1.0.8",
     "body": "Voice previews now read a full paragraph. Piper downloads install again, and the neural voices no longer cut in and out between sentences.",
@@ -11,14 +35,14 @@
         "name": "readalong-1.0.8-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.8/readalong-1.0.8-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:2a2a9bbcc8e2845168c45e9968b7864de466de7ba2a8484d411b1a48cf51c623"
       },
       {
         "name": "readalong-1.0.8-android-release.apk",
         "size": 138067186,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.8/readalong-1.0.8-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:5bc7ee8241c662b2c22bd237ef446d3df25d7bdea297bc8fd82929a917fb9e76"
       }
     ]
@@ -35,14 +59,14 @@
         "name": "freechat-1.1.9-android-release.apk",
         "size": 115228668,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.9/freechat-1.1.9-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:a0b86b76ff22ea4679518b7d9888a41703a716791a034415cd6080f3c864c49d"
       },
       {
         "name": "freechat-1.1.9-SHA256SUMS.txt",
         "size": 101,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.9/freechat-1.1.9-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:da8d26b6fc80add75f4b4daa86da6963d6b202b282ec0d3e709b871833a8c8ee"
       }
     ]
