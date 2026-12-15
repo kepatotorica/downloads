@@ -216,6 +216,30 @@
     ]
   },
   {
+    "tag_name": "freeboard-v0.1.53",
+    "name": "FreeBoard 0.1.53",
+    "body": "Removed the Zipformer voice models and improved key popup contrast and selection visibility.",
+    "published_at": "2026-12-15T06:33:07Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.53",
+    "assets": [
+      {
+        "name": "freeboard-0.1.53-android-stable-debug.apk",
+        "size": 111054930,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.53/freeboard-0.1.53-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:8e55fabd6756fd04776b8d85dd60c7809b0ae03525318288bd6ebefb562d30f2"
+      },
+      {
+        "name": "freeboard-0.1.53-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.53/freeboard-0.1.53-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:2b6f5ca1e17eae90624e21ac464e745b0425f1d01c87f8e9c693911bfa64db60"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.52",
     "name": "FreeBoard 0.1.52",
     "body": "Dictation equalizer bars span the full width of the action bar, sit low, and react faster to speech. The listening strip shows only the live bars.",
