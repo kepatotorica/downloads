@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "freeboard-v0.1.51",
+    "name": "FreeBoard 0.1.51",
+    "body": "Two suggestion chips in the strip, a tighter live voice equalizer and dictation status strip polish.",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-b02e6bb9ac9b77f99b79",
+    "assets": [
+      {
+        "name": "freeboard-0.1.51-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-b02e6bb9ac9b77f99b79/freeboard-0.1.51-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:e4b863dd6433ddfe19ed8b273222637110a457859c653ca05fa379b1a37dc3ac"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.7",
     "name": "ReadAlong 1.0.7",
     "body": "ReadAlong 1.0.7",
@@ -11,14 +28,14 @@
         "name": "readalong-1.0.7-android-release.apk",
         "size": 138067186,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.7/readalong-1.0.7-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:6fbac16191c13d7ba8f5abc70aeefbe75bed65fb02f3dc1e60a4e557108547c0"
       },
       {
         "name": "readalong-1.0.7-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.7/readalong-1.0.7-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:d8009cf405f1b31e7eda0fb069a15c95c34606fb5acbbe78751bd2b3934dc770"
       }
     ]
@@ -231,14 +248,14 @@
         "name": "freechat-1.1.8-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.8/freechat-1.1.8-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:67e6d192a3c0fc5b1f0b4900d8601193d7c253739174004dec3fd1f830c27cc1"
       },
       {
         "name": "freechat-1.1.8-android-release.apk",
         "size": 115228416,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.8/freechat-1.1.8-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:33d0e1ccc9fa54c034d94647a3de028ac12b22eca632496c3cf7f38cf8cc2f05"
       }
     ]
@@ -384,6 +401,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:5cf7496d99cbcf3361dbcc2c5b455bbaf240f1bd8fef4f9cca3ffb8084976163"
+      }
+    ]
+  },
+  {
+    "tag_name": "couchfront-v1.1.11",
+    "name": "Couchfront 1.1.11",
+    "body": "Library cards drop the size and exe line, power options are colour coded, Steam Resume waits for focus, cloud sync is per library, and the version matches the site.",
+    "published_at": "2026-12-15T00:16:30Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.11",
+    "assets": [
+      {
+        "name": "couchfront-1.1.11-windows-portable.exe",
+        "size": 20780032,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.11/couchfront-1.1.11-windows-portable.exe",
+        "download_count": 0,
+        "digest": "sha256:efccc7ce3a6ec8c6c59004f9438726e3902d95719b300806dd62be0c33aab3e8"
+      },
+      {
+        "name": "couchfront-1.1.11-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.11/couchfront-1.1.11-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:e94754e38026d07baa6cf13eaac419a0788c277f39e0c9d5ee470b5445518478"
       }
     ]
   },
