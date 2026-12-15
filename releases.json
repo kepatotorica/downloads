@@ -192,6 +192,30 @@
     ]
   },
   {
+    "tag_name": "freeboard-v0.1.52",
+    "name": "FreeBoard 0.1.52",
+    "body": "Dictation equalizer bars span the full width of the action bar, sit low, and react faster to speech. The listening strip shows only the live bars.",
+    "published_at": "2026-12-15T05:29:55Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.52",
+    "assets": [
+      {
+        "name": "freeboard-0.1.52-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.52/freeboard-0.1.52-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:4bfa996ad3d3b94372ba3e97dc77db2b62020a65b89d93cad7c7de5bf5b2520d"
+      },
+      {
+        "name": "freeboard-0.1.52-android-stable-debug.apk",
+        "size": 111058450,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.52/freeboard-0.1.52-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:f7ba13cc1dde6a8a5c68c38027f2403c7175dfd817e5b2339c98150d29134301"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.51",
     "name": "FreeBoard 0.1.51",
     "body": "Two suggestion chips in the strip, a tighter live voice equalizer and dictation status strip polish.",
