@@ -11,14 +11,14 @@
         "name": "readalong-1.0.9-android-release.apk",
         "size": 138083570,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.9/readalong-1.0.9-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:f4d7e19961eab4395a654c3daca350ba51806cb4ab9942d9e3c99730c13cf78d"
       },
       {
         "name": "readalong-1.0.9-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.9/readalong-1.0.9-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:4a4b09b289a8b546c82a8a78f2cea6dc5deb682d7cf987ca93e549ef2aafb737"
       }
     ]
@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "readalong-v1.0.11",
+    "name": "ReadAlong 1.0.11",
+    "body": "Piper voices: wait for speech to stop before freeing the Piper engine, so Piper voices play and do not crash the app.",
+    "published_at": "2026-12-15T03:13:04Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.11",
+    "assets": [
+      {
+        "name": "readalong-1.0.11-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.11/readalong-1.0.11-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:593c84158c3099fd06f5a52621c67a99bd50a94e8be13562f5eaffa61fca2704"
+      },
+      {
+        "name": "readalong-1.0.11-android-release.apk",
+        "size": 138083570,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.11/readalong-1.0.11-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:33cf17108dad98068be05bcf081d7fe03835b1504688f77e2001f1d37836b3b2"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.10",
     "name": "ReadAlong 1.0.10",
     "body": "Import fixes\n- The Import dialog buttons are larger, with bigger Folder and Book icons.\n- Folder import now adds the books that are already in the picked folder, and keeps watching for new ones.\n- Books without a title in their file now take the file name instead of a temporary ID.",
@@ -59,14 +83,14 @@
         "name": "readalong-1.0.10-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:966d959867183d36635d96373b222a6801210d8b4fe85cdeeb63a173451a7c34"
       },
       {
         "name": "readalong-1.0.10-android-release.apk",
         "size": 138083570,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:875a2ae6ee033af21bc053eb259c2cc303b7b43fc9d754d092639e69ef0df027"
       }
     ]
