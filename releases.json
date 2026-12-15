@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "readalong-v1.0.14",
+    "name": "ReadAlong 1.0.14",
+    "body": "Voice fixes: Supertonic 3 and Tiny Voca speak more reliably, with a safer audio callback, a smaller audio buffer and safer engine cleanup.",
+    "published_at": "2026-12-15T05:28:00Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.14",
+    "assets": [
+      {
+        "name": "readalong-1.0.14-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.14/readalong-1.0.14-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:75da8e39e70a6395ed6de8ffd5e6a039bb368f16edc673dc992f88733c87a148"
+      },
+      {
+        "name": "readalong-1.0.14-android-release.apk",
+        "size": 142399146,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.14/readalong-1.0.14-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:5b75f4369f5c323bf0b8fd7b1e77e6586d7f7044d561fe636b311e5d9901856f"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.13",
     "name": "ReadAlong 1.0.13",
     "body": "Fixed Supertonic 3 playback start and Tiny Voca loading. Both voices now work on the device.",
