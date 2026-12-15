@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "readalong-v1.0.13",
+    "name": "ReadAlong 1.0.13",
+    "body": "Fixed Supertonic 3 playback start and Tiny Voca loading. Both voices now work on the device.",
+    "published_at": "2026-12-15T05:26:07Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.13",
+    "assets": [
+      {
+        "name": "readalong-1.0.13-android-release.apk",
+        "size": 142399146,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.13/readalong-1.0.13-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:282d0bf445813c702fed50c0f3e5756d59485783a8c9f7d4aa3e222b4673c258"
+      },
+      {
+        "name": "readalong-1.0.13-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.13/readalong-1.0.13-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:43099884c6412f199390fdde24ab3c3a52b06f50f9c6cf5eb3b5c6f2e2ca8e3f"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.12",
     "name": "ReadAlong 1.0.12",
     "body": "New voices: Supertonic 3 with ten voices, and Tiny Voca English with eight voices. Both run on the device.",
@@ -59,7 +83,7 @@
         "name": "readalong-1.0.12-android-release.apk",
         "size": 142399106,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.12/readalong-1.0.12-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:553d68583b68790241308e82707e02f15024697419ff34cfedc1d43729649756"
       },
       {
