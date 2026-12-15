@@ -59,14 +59,14 @@
         "name": "readalong-1.0.15-android-debug.apk",
         "size": 163292196,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.15/readalong-1.0.15-android-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:b3ab050d4d5c0fbc6980cee490b471367be3e1d6ae064d727a6e9a2a310a93f2"
       },
       {
         "name": "readalong-1.0.15-SHA256SUMS.txt",
         "size": 102,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.15/readalong-1.0.15-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:294634df11a65ed64889df687be493da97f5bca6b265634e363fbb265115ed3f"
       }
     ]
