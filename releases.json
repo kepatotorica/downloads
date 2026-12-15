@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "readalong-v1.0.10",
+    "name": "ReadAlong 1.0.10",
+    "body": "Import fixes\n- The Import dialog buttons are larger, with bigger Folder and Book icons.\n- Folder import now adds the books that are already in the picked folder, and keeps watching for new ones.\n- Books without a title in their file now take the file name instead of a temporary ID.",
+    "published_at": "2026-12-15T02:35:03Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.10",
+    "assets": [
+      {
+        "name": "readalong-1.0.10-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:966d959867183d36635d96373b222a6801210d8b4fe85cdeeb63a173451a7c34"
+      },
+      {
+        "name": "readalong-1.0.10-android-release.apk",
+        "size": 138083570,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:875a2ae6ee033af21bc053eb259c2cc303b7b43fc9d754d092639e69ef0df027"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.9",
     "name": "FreeChat 1.1.9",
     "body": "Voice previews now read a full paragraph. Includes the latest text-to-speech, storage and update work.",
