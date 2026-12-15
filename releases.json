@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "readalong-v1.0.15",
+    "name": "ReadAlong 1.0.15",
+    "body": "Playful reading quests with XP, levels, streaks, benchmarks and 10 achievement badges. Adds Tiny Voca English, the 4.5M-parameter on-device voice with eight voices, plus the latest folder import and reader improvements.",
+    "published_at": "2026-12-15T06:17:58Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.15",
+    "assets": [
+      {
+        "name": "readalong-1.0.15-android-debug.apk",
+        "size": 163292196,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.15/readalong-1.0.15-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:b3ab050d4d5c0fbc6980cee490b471367be3e1d6ae064d727a6e9a2a310a93f2"
+      },
+      {
+        "name": "readalong-1.0.15-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.15/readalong-1.0.15-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:294634df11a65ed64889df687be493da97f5bca6b265634e363fbb265115ed3f"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.14",
     "name": "ReadAlong 1.0.14",
     "body": "Voice fixes: Supertonic 3 and Tiny Voca speak more reliably, with a safer audio callback, a smaller audio buffer and safer engine cleanup.",
@@ -59,14 +83,14 @@
         "name": "readalong-1.0.14-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.14/readalong-1.0.14-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:75da8e39e70a6395ed6de8ffd5e6a039bb368f16edc673dc992f88733c87a148"
       },
       {
         "name": "readalong-1.0.14-android-release.apk",
         "size": 142399146,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.14/readalong-1.0.14-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:5b75f4369f5c323bf0b8fd7b1e77e6586d7f7044d561fe636b311e5d9901856f"
       }
     ]
@@ -83,14 +107,14 @@
         "name": "readalong-1.0.13-android-release.apk",
         "size": 142399146,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.13/readalong-1.0.13-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:282d0bf445813c702fed50c0f3e5756d59485783a8c9f7d4aa3e222b4673c258"
       },
       {
         "name": "readalong-1.0.13-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.13/readalong-1.0.13-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:43099884c6412f199390fdde24ab3c3a52b06f50f9c6cf5eb3b5c6f2e2ca8e3f"
       }
     ]
@@ -107,14 +131,14 @@
         "name": "readalong-1.0.12-android-release.apk",
         "size": 142399106,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.12/readalong-1.0.12-android-release.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:553d68583b68790241308e82707e02f15024697419ff34cfedc1d43729649756"
       },
       {
         "name": "readalong-1.0.12-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.12/readalong-1.0.12-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:46fb017002639d9e56a95abcf37f23a65921cffd0627ae04931295f386ead417"
       }
     ]
@@ -203,14 +227,14 @@
         "name": "freeboard-0.1.52-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.52/freeboard-0.1.52-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:4bfa996ad3d3b94372ba3e97dc77db2b62020a65b89d93cad7c7de5bf5b2520d"
       },
       {
         "name": "freeboard-0.1.52-android-stable-debug.apk",
         "size": 111058450,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.52/freeboard-0.1.52-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:f7ba13cc1dde6a8a5c68c38027f2403c7175dfd817e5b2339c98150d29134301"
       }
     ]
