@@ -24,6 +24,30 @@
     ]
   },
   {
+    "tag_name": "freechat-v1.1.9",
+    "name": "FreeChat 1.1.9",
+    "body": "Voice previews now read a full paragraph. Includes the latest text-to-speech, storage and update work.",
+    "published_at": "2026-12-15T00:33:49Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.9",
+    "assets": [
+      {
+        "name": "freechat-1.1.9-android-release.apk",
+        "size": 115228668,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.9/freechat-1.1.9-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:a0b86b76ff22ea4679518b7d9888a41703a716791a034415cd6080f3c864c49d"
+      },
+      {
+        "name": "freechat-1.1.9-SHA256SUMS.txt",
+        "size": 101,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.9/freechat-1.1.9-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:da8d26b6fc80add75f4b4daa86da6963d6b202b282ec0d3e709b871833a8c8ee"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.51",
     "name": "FreeBoard 0.1.51",
     "body": "Two suggestion chips in the strip, a tighter live voice equalizer and dictation status strip polish.",
