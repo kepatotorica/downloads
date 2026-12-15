@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "readalong-v1.0.12",
+    "name": "ReadAlong 1.0.12",
+    "body": "New voices: Supertonic 3 with ten voices, and Tiny Voca English with eight voices. Both run on the device.",
+    "published_at": "2026-12-15T03:59:37Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.12",
+    "assets": [
+      {
+        "name": "readalong-1.0.12-android-release.apk",
+        "size": 142399106,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.12/readalong-1.0.12-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:553d68583b68790241308e82707e02f15024697419ff34cfedc1d43729649756"
+      },
+      {
+        "name": "readalong-1.0.12-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.12/readalong-1.0.12-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:46fb017002639d9e56a95abcf37f23a65921cffd0627ae04931295f386ead417"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.11",
     "name": "ReadAlong 1.0.11",
     "body": "Piper voices: wait for speech to stop before freeing the Piper engine, so Piper voices play and do not crash the app.",
@@ -59,14 +83,14 @@
         "name": "readalong-1.0.11-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.11/readalong-1.0.11-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:593c84158c3099fd06f5a52621c67a99bd50a94e8be13562f5eaffa61fca2704"
       },
       {
         "name": "readalong-1.0.11-android-release.apk",
         "size": 138083570,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.11/readalong-1.0.11-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:33cf17108dad98068be05bcf081d7fe03835b1504688f77e2001f1d37836b3b2"
       }
     ]
@@ -90,7 +114,7 @@
         "name": "readalong-1.0.10-android-release.apk",
         "size": 138083570,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-android-release.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:875a2ae6ee033af21bc053eb259c2cc303b7b43fc9d754d092639e69ef0df027"
       }
     ]
