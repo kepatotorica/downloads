@@ -24,6 +24,30 @@
     ]
   },
   {
+    "tag_name": "nextrep-v0.1.5",
+    "name": "NextRep 0.1.5",
+    "body": "NextRep 0.1.5",
+    "published_at": "2026-12-16T00:37:40Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.5",
+    "assets": [
+      {
+        "name": "nextrep-0.1.5-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.5/nextrep-0.1.5-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:a3e8e267a323f164fa51dcd3b8b3f7c88a5fb8542460b6c86e10adf331824f4c"
+      },
+      {
+        "name": "nextrep-0.1.5-android-debug.apk",
+        "size": 9492341,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.5/nextrep-0.1.5-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:3cfbb85441f26385b94d8ac381014e018c98894d55308baf3508f3870d796e34"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.54",
     "name": "FreeBoard 0.1.54",
     "body": "FreeBoard 0.1.54",
