@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "android-resolution-changer-v1.0.22",
+    "name": "Android Resolution Changer 1.0.22",
+    "body": "Android Resolution Changer 1.0.22",
+    "published_at": "2026-12-16T00:37:15Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.22",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.22-SHA256SUMS.txt",
+        "size": 121,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.22/android-resolution-changer-1.0.22-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:484161d901bacd25306dcd5ebd3e4defd57bc012b58c4acd6c511e3499f34594"
+      },
+      {
+        "name": "android-resolution-changer-1.0.22-android-release.apk",
+        "size": 23560274,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.22/android-resolution-changer-1.0.22-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:265468e6cbb9bb0d35bb4572581b7a6a46ec4c6e357c1264bdd60e68b45674cf"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.9",
     "name": "ReadAlong 1.0.9",
     "body": "ReadAlong 1.0.9",
