@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.16",
+    "name": "ReadAlong 1.0.16",
+    "body": "ReadAlong 1.0.16",
+    "published_at": "2026-12-16T00:36:02Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.16",
+    "assets": [
+      {
+        "name": "readalong-1.0.16-android-release.apk",
+        "size": 142399150,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.16/readalong-1.0.16-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:8406b6b83f9d3f32a40f86ec6480bb6cf3400098645e7207d6b11bd454276791"
+      },
+      {
+        "name": "readalong-1.0.16-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.16/readalong-1.0.16-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:7e6f260cc282df511b940bd896573dd1534a53ed1e60e71a3e2474e9e21ee0b9"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.54",
     "name": "FreeBoard 0.1.54",
     "body": "FreeBoard 0.1.54",
