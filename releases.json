@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.54",
+    "name": "FreeBoard 0.1.54",
+    "body": "FreeBoard 0.1.54",
+    "published_at": "2026-12-16T00:34:34Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.54",
+    "assets": [
+      {
+        "name": "freeboard-0.1.54-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.54/freeboard-0.1.54-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:b98e44e98eebed40b0983dbfda78b616eccfd2e32086ae454e2beb3531fdbcf4"
+      },
+      {
+        "name": "freeboard-0.1.54-android-stable-debug.apk",
+        "size": 111117553,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.54/freeboard-0.1.54-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:53bcc6b7d7138bfbaac0615a4d7678d113dcd64114297b261d57e580c0ec8641"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.9",
     "name": "ReadAlong 1.0.9",
     "body": "ReadAlong 1.0.9",
