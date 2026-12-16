@@ -11,14 +11,14 @@
         "name": "readalong-1.0.16-android-release.apk",
         "size": 142399150,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.16/readalong-1.0.16-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:8406b6b83f9d3f32a40f86ec6480bb6cf3400098645e7207d6b11bd454276791"
       },
       {
         "name": "readalong-1.0.16-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.16/readalong-1.0.16-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:7e6f260cc282df511b940bd896573dd1534a53ed1e60e71a3e2474e9e21ee0b9"
       }
     ]
@@ -35,15 +35,39 @@
         "name": "nextrep-0.1.5-SHA256SUMS.txt",
         "size": 99,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.5/nextrep-0.1.5-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a3e8e267a323f164fa51dcd3b8b3f7c88a5fb8542460b6c86e10adf331824f4c"
       },
       {
         "name": "nextrep-0.1.5-android-debug.apk",
         "size": 9492341,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.5/nextrep-0.1.5-android-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:3cfbb85441f26385b94d8ac381014e018c98894d55308baf3508f3870d796e34"
+      }
+    ]
+  },
+  {
+    "tag_name": "freeboard-v0.1.55",
+    "name": "FreeBoard 0.1.55",
+    "body": "FreeBoard 0.1.55",
+    "published_at": "2026-12-16T04:09:36Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.55",
+    "assets": [
+      {
+        "name": "freeboard-0.1.55-android-stable-debug.apk",
+        "size": 110993895,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.55/freeboard-0.1.55-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:cbb050668b9bd4f1504e38addb6c687446afb0e917cc0d21ca68847723bdb53c"
+      },
+      {
+        "name": "freeboard-0.1.55-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.55/freeboard-0.1.55-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:fbc43b218bc3f25c038d48e9bb3903b9a22fda7df6f6f9ab84fcb42876919331"
       }
     ]
   },
@@ -59,14 +83,14 @@
         "name": "freeboard-0.1.54-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.54/freeboard-0.1.54-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:b98e44e98eebed40b0983dbfda78b616eccfd2e32086ae454e2beb3531fdbcf4"
       },
       {
         "name": "freeboard-0.1.54-android-stable-debug.apk",
         "size": 111117553,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.54/freeboard-0.1.54-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:53bcc6b7d7138bfbaac0615a4d7678d113dcd64114297b261d57e580c0ec8641"
       }
     ]
@@ -83,14 +107,14 @@
         "name": "android-resolution-changer-1.0.22-SHA256SUMS.txt",
         "size": 121,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.22/android-resolution-changer-1.0.22-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:484161d901bacd25306dcd5ebd3e4defd57bc012b58c4acd6c511e3499f34594"
       },
       {
         "name": "android-resolution-changer-1.0.22-android-release.apk",
         "size": 23560274,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.22/android-resolution-changer-1.0.22-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:265468e6cbb9bb0d35bb4572581b7a6a46ec4c6e357c1264bdd60e68b45674cf"
       }
     ]
@@ -323,14 +347,14 @@
         "name": "freechat-1.1.10-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.10/freechat-1.1.10-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:64f072b5289e45f1e20d6bc940f210108c5cec14502e679d65730398f16bb30a"
       },
       {
         "name": "freechat-1.1.10-android-release.apk",
         "size": 115228680,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.10/freechat-1.1.10-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:b9f2324655f4f93c77382d9787e77255d9de64e23d410d7d2ea5b96c6eb1d1d4"
       }
     ]
