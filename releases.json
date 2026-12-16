@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "freeboard-v0.1.56",
+    "name": "FreeBoard 0.1.56",
+    "body": "FreeBoard 0.1.56: recovered latest settings and UI work, trackpad Select toggle, and portable config storage for settings, usage stats, emoji recents, long-transcribe sessions and learned dictionaries.",
+    "published_at": "2026-12-16T06:45:27Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.56",
+    "assets": [
+      {
+        "name": "freeboard-0.1.56-android-stable-debug.apk",
+        "size": 112849151,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.56/freeboard-0.1.56-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:f3e032c3c23e970585c789de551ae1d90c9ae68777d4e713b10c0e87e5522199"
+      },
+      {
+        "name": "freeboard-0.1.56-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.56/freeboard-0.1.56-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:a5e485b6f63278603401740468f17827530a52e54ba82043cd5f1c00c1a9f0ba"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.55",
     "name": "FreeBoard 0.1.55",
     "body": "FreeBoard 0.1.55",
@@ -59,14 +83,14 @@
         "name": "freeboard-0.1.55-android-stable-debug.apk",
         "size": 110993895,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.55/freeboard-0.1.55-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:cbb050668b9bd4f1504e38addb6c687446afb0e917cc0d21ca68847723bdb53c"
       },
       {
         "name": "freeboard-0.1.55-SHA256SUMS.txt",
         "size": 108,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.55/freeboard-0.1.55-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:fbc43b218bc3f25c038d48e9bb3903b9a22fda7df6f6f9ab84fcb42876919331"
       }
     ]
