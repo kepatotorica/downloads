@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.11.4",
+    "name": "Oasis Launcher 1.11.4",
+    "body": "Oasis Launcher 1.11.4",
+    "published_at": "2026-12-20T17:36:07Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.4",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.11.4-android-release.apk",
+        "size": 196385554,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.4/oasis-launcher-1.11.4-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:6a08c78a6a3ca4c0864661dac19a70c87c95aa481d0132883ba16a66d7821261"
+      },
+      {
+        "name": "oasis-launcher-1.11.4-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.4/oasis-launcher-1.11.4-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:8567b393653dce0db573464b6e686c8ac22c9b4cc461ae283d524cfb3a4d29b6"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.11.3",
     "name": "Oasis Launcher 1.11.3",
     "body": "Oasis Launcher 1.11.3",
@@ -2608,18 +2632,18 @@
         "digest": "sha256:66344db5846993aca00c362748a39c51ec3c82ce1eb0f03386445da820ebabea"
       },
       {
-        "name": "couchfront-1.1.111-windows-setup.exe",
-        "size": 5352702,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-setup.exe",
-        "download_count": 1,
-        "digest": "sha256:1ebcde7228d5f6ca74970ccb0b2b9fad6996ad6f0264a1bcf169169d2b9ef511"
-      },
-      {
         "name": "couchfront-1.1.111-windows-portable.exe",
         "size": 20592640,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-portable.exe",
         "download_count": 1,
         "digest": "sha256:a4e588dd52c520e31c0d27308be31741ee472658095ce10b0eea1db217672050"
+      },
+      {
+        "name": "couchfront-1.1.111-windows-setup.exe",
+        "size": 5352702,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-setup.exe",
+        "download_count": 1,
+        "digest": "sha256:1ebcde7228d5f6ca74970ccb0b2b9fad6996ad6f0264a1bcf169169d2b9ef511"
       }
     ]
   },
