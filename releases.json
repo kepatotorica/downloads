@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.17",
+    "name": "ReadAlong 1.0.17",
+    "body": "ReadAlong 1.0.17",
+    "published_at": "2026-12-20T17:41:31Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.17",
+    "assets": [
+      {
+        "name": "readalong-1.0.17-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.17/readalong-1.0.17-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:7cc925ea58ad0e921960fee791d10fed8dfdff0e4df25cf27fd533ae2ae5daec"
+      },
+      {
+        "name": "readalong-1.0.17-android-release.apk",
+        "size": 142602242,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.17/readalong-1.0.17-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:57ce9ec0694b5c48690badd67b5847d1e4732d83115f9b139bdfb4c3e5e06deb"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.11.4",
     "name": "Oasis Launcher 1.11.4",
     "body": "Oasis Launcher 1.11.4",
@@ -2594,11 +2618,11 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v3",
     "assets": [
       {
-        "name": "moonlight-3-android-nonroot_game-universal-debug.apk",
-        "size": 108714079,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-universal-debug.apk",
+        "name": "moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
+        "size": 41352081,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
         "download_count": 1,
-        "digest": "sha256:22d8daad49d6701d86bd84edcf166dbc6023b37c8a09470a74f3afb606c0d05f"
+        "digest": "sha256:5667582dfb5685d4fb192ab59662d4a109e6f8708e6bf538e001978a418c9cf6"
       },
       {
         "name": "moonlight-3-android-nonroot_game-armeabi-v7a-debug.apk",
@@ -2608,18 +2632,11 @@
         "digest": "sha256:f19e9fcba49509d99fdd087a4d86781caa85786ba9236235eacd5b60503dd7cc"
       },
       {
-        "name": "moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
-        "size": 41352081,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
+        "name": "moonlight-3-android-nonroot_game-universal-debug.apk",
+        "size": 108714079,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-universal-debug.apk",
         "download_count": 1,
-        "digest": "sha256:5667582dfb5685d4fb192ab59662d4a109e6f8708e6bf538e001978a418c9cf6"
-      },
-      {
-        "name": "moonlight-3-android-nonroot_game-x86_64-debug.apk",
-        "size": 57626141,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86_64-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:8ee9f462de67306014eeeaf520344ac52f23245d673c57df62bd8705129e2ae9"
+        "digest": "sha256:22d8daad49d6701d86bd84edcf166dbc6023b37c8a09470a74f3afb606c0d05f"
       },
       {
         "name": "moonlight-3-android-nonroot_game-x86-debug.apk",
@@ -2627,6 +2644,13 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86-debug.apk",
         "download_count": 1,
         "digest": "sha256:016952c51e1130f7423a4f39d381b3a36c1f2e70a583d39ffc32ec5de7553712"
+      },
+      {
+        "name": "moonlight-3-android-nonroot_game-x86_64-debug.apk",
+        "size": 57626141,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86_64-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:8ee9f462de67306014eeeaf520344ac52f23245d673c57df62bd8705129e2ae9"
       },
       {
         "name": "moonlight-3-SHA256SUMS.txt",
