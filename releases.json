@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.57",
+    "name": "FreeBoard 0.1.57",
+    "body": "FreeBoard 0.1.57",
+    "published_at": "2026-12-20T00:01:21Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.57",
+    "assets": [
+      {
+        "name": "freeboard-0.1.57-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.57/freeboard-0.1.57-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:15a672012ade597e3576993904e706ae1acb0a4f1da409e1d786c516efa8876f"
+      },
+      {
+        "name": "freeboard-0.1.57-android-stable-debug.apk",
+        "size": 111260724,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.57/freeboard-0.1.57-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:b1f03377f98868a9480d9e2d97a9abaf257b9b484af110af83bffa65f2057e51"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.16",
     "name": "ReadAlong 1.0.16",
     "body": "ReadAlong 1.0.16",
@@ -35,14 +59,14 @@
         "name": "oasis-launcher-1.11.2-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.2/oasis-launcher-1.11.2-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:22210c17f4d78c940b1bcc49789bd0d5810b50191bc704f78f3ffc3b9c9ae459"
       },
       {
         "name": "oasis-launcher-1.11.2-android-release.apk",
         "size": 196385554,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.2/oasis-launcher-1.11.2-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:248e578170f31ce5c0b60b4d52c14b0a5be3b186e174726a3410087cb53405e2"
       }
     ]
