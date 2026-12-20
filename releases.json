@@ -24,6 +24,30 @@
     ]
   },
   {
+    "tag_name": "freeboard-v0.1.59",
+    "name": "FreeBoard 0.1.59",
+    "body": "FreeBoard 0.1.59",
+    "published_at": "2026-12-20T17:32:56Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.59",
+    "assets": [
+      {
+        "name": "freeboard-0.1.59-android-stable-debug.apk",
+        "size": 111263244,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.59/freeboard-0.1.59-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:0936b9d8a9801e932bcb7ce5cc9b142219d8eb3e2e27062dea1eb366c40c4e32"
+      },
+      {
+        "name": "freeboard-0.1.59-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.59/freeboard-0.1.59-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:c0fe267efa2c48e1ed9d2a6f5e538cfaa8d968ca919f093d5d8d24e8fcba6376"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.58",
     "name": "FreeBoard 0.1.58",
     "body": "FreeBoard 0.1.58",
