@@ -48,6 +48,58 @@
     ]
   },
   {
+    "tag_name": "moonlight-v2026.12.11",
+    "name": "Moonlight+ 2026.12.11",
+    "body": "Moonlight+ 2026.12.11",
+    "published_at": "2026-12-20T17:38:30Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v2026.12.11",
+    "assets": [
+      {
+        "name": "moonlight-2026.12.11-android-x86-release.apk",
+        "size": 47719866,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-x86-release.apk",
+        "download_count": 0,
+        "digest": "sha256:03488c12251841210250fe3edbe3e4089110bc92e40099384483ebc624025242"
+      },
+      {
+        "name": "moonlight-2026.12.11-android-universal-release.apk",
+        "size": 101382626,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-universal-release.apk",
+        "download_count": 0,
+        "digest": "sha256:a4b5a8d92a16bc4866bd8b481b2fe782dd8b1b5bbb55d8ad83775f8251a87f61"
+      },
+      {
+        "name": "moonlight-2026.12.11-android-armeabi-v7a-release.apk",
+        "size": 37250742,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-armeabi-v7a-release.apk",
+        "download_count": 0,
+        "digest": "sha256:a34b778f4c050b14bc1693c8659d81593ac280f049140148f7dd1dad4b404452"
+      },
+      {
+        "name": "moonlight-2026.12.11-android-arm64-v8a-release.apk",
+        "size": 39387540,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-arm64-v8a-release.apk",
+        "download_count": 0,
+        "digest": "sha256:def5382f4b9ec28bc29070e9b343b80f88da634c61caa112e3827cd2113fa235"
+      },
+      {
+        "name": "moonlight-2026.12.11-android-x86_64-release.apk",
+        "size": 54107152,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-x86_64-release.apk",
+        "download_count": 0,
+        "digest": "sha256:f0b74efec04eb4996cc66e4bfdd23b3d71a1cb77a06166a621b9e6d5ff2c5cd8"
+      },
+      {
+        "name": "moonlight-2026.12.11-SHA256SUMS.txt",
+        "size": 583,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:912689fddb55d100e03042d5ecd16f8d38dcbc9b12140e4e3f5931a1a0d1adf7"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.11",
     "name": "FreeChat 1.1.11",
     "body": "FreeChat 1.1.11",
