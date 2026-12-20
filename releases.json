@@ -35,15 +35,39 @@
         "name": "freeboard-0.1.58-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.58/freeboard-0.1.58-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:130f32559df3794420185390a1cdf4e16b9c7d315d4591177a6270ec90b28a9c"
       },
       {
         "name": "freeboard-0.1.58-android-stable-debug.apk",
         "size": 111260712,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.58/freeboard-0.1.58-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:1cc403ea3cba9d2356dda616f0d043edfd094fc528416b871a4bb6e2c5537f82"
+      }
+    ]
+  },
+  {
+    "tag_name": "android-resolution-changer-v1.0.23",
+    "name": "Android Resolution Changer 1.0.23",
+    "body": "Android Resolution Changer 1.0.23",
+    "published_at": "2026-12-20T17:29:40Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.23",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.23-android-release.apk",
+        "size": 23560274,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.23/android-resolution-changer-1.0.23-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:7a0198f76bf9fd2689b64ffd8d3724ae641f7cae8a81bf6d2f0265e94c90bd5a"
+      },
+      {
+        "name": "android-resolution-changer-1.0.23-SHA256SUMS.txt",
+        "size": 121,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.23/android-resolution-changer-1.0.23-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:f53e9fc9cec46dd7de46ef9e2468b474d4bcfc6745d92d0f939fbb1861d30dbd"
       }
     ]
   },
