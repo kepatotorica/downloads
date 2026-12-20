@@ -11,15 +11,39 @@
         "name": "oasis-launcher-1.11.3-android-release.apk",
         "size": 196385554,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.3/oasis-launcher-1.11.3-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:45968da9b91478d96fecbd8ef9c3b192b13842d99801439e53a7bc662028df0b"
       },
       {
         "name": "oasis-launcher-1.11.3-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.3/oasis-launcher-1.11.3-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:67f317e415aa149a813cc06559e9e0c7847f790d5cdac92e4c76c3a673ca9976"
+      }
+    ]
+  },
+  {
+    "tag_name": "freeboard-v0.1.58",
+    "name": "FreeBoard 0.1.58",
+    "body": "FreeBoard 0.1.58",
+    "published_at": "2026-12-20T03:32:59Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.58",
+    "assets": [
+      {
+        "name": "freeboard-0.1.58-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.58/freeboard-0.1.58-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:130f32559df3794420185390a1cdf4e16b9c7d315d4591177a6270ec90b28a9c"
+      },
+      {
+        "name": "freeboard-0.1.58-android-stable-debug.apk",
+        "size": 111260712,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.58/freeboard-0.1.58-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:1cc403ea3cba9d2356dda616f0d043edfd094fc528416b871a4bb6e2c5537f82"
       }
     ]
   },
