@@ -24,6 +24,30 @@
     ]
   },
   {
+    "tag_name": "freechat-v1.1.11",
+    "name": "FreeChat 1.1.11",
+    "body": "FreeChat 1.1.11",
+    "published_at": "2026-12-20T17:34:39Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.11",
+    "assets": [
+      {
+        "name": "freechat-1.1.11-android-release.apk",
+        "size": 111816639,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.11/freechat-1.1.11-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:10954aafeeb06d006b7adc8c5094eb8f8ba0c9896dc2d6e9ff19ba9fa8f5a49a"
+      },
+      {
+        "name": "freechat-1.1.11-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.11/freechat-1.1.11-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:c9073ed2ca8a6f9ad9e82cfa3ad8a3f0aac74122f6163c2e004d590a17c2c046"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.59",
     "name": "FreeBoard 0.1.59",
     "body": "FreeBoard 0.1.59",
@@ -2608,18 +2632,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.18",
     "assets": [
       {
-        "name": "android-resolution-changer-1.0.18-SHA256SUMS.txt",
-        "size": 350,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:310af10362f6a9badfe6355bc3bfaf240fd559940f98e8c7232abceeb4b9028f"
-      },
-      {
         "name": "android-resolution-changer-1.0.18-android-debug.apk",
         "size": 25877148,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-debug.apk",
         "download_count": 2,
         "digest": "sha256:7f3092ce115069e012d12c509f2bf0f9b3a7f63322da6fe12f41e057d5a7a603"
+      },
+      {
+        "name": "android-resolution-changer-1.0.18-android-release.apk",
+        "size": 21203627,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       },
       {
         "name": "android-resolution-changer-1.0.18-android.apk",
@@ -2629,11 +2653,11 @@
         "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       },
       {
-        "name": "android-resolution-changer-1.0.18-android-release.apk",
-        "size": 21203627,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-release.apk",
-        "download_count": 0,
-        "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
+        "name": "android-resolution-changer-1.0.18-SHA256SUMS.txt",
+        "size": 350,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:310af10362f6a9badfe6355bc3bfaf240fd559940f98e8c7232abceeb4b9028f"
       }
     ]
   }
