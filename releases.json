@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "nextrep-v0.1.6",
+    "name": "NextRep 0.1.6",
+    "body": "NextRep 0.1.6",
+    "published_at": "2026-12-20T17:39:13Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.6",
+    "assets": [
+      {
+        "name": "nextrep-0.1.6-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.6/nextrep-0.1.6-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:463e7ca2c599756b9899ed9160f1ebd9d07f3bafcce93536e31f28de37db26c6"
+      },
+      {
+        "name": "nextrep-0.1.6-android-debug.apk",
+        "size": 9494161,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.6/nextrep-0.1.6-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:5709f8caf9ae785e96de95d039ea1a4dca44af61fd60f5ed8f49f3d760140894"
+      }
+    ]
+  },
+  {
     "tag_name": "moonlight-v2026.12.11",
     "name": "Moonlight+ 2026.12.11",
     "body": "Moonlight+ 2026.12.11",
@@ -2622,18 +2646,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/integer-scale-v0.0.0-65e9c1e",
     "assets": [
       {
-        "name": "integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
-        "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:9b917996c43f09efcdcf72800e70a25dc2a30bd30731e7e8d6121393ed1ffbb1"
-      },
-      {
         "name": "integer-scale-0.0.0-65e9c1e-powershell.ps1",
         "size": 30586,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-powershell.ps1",
         "download_count": 2,
         "digest": "sha256:ec6e9eb252cab483799daeae562618261b5fcad4e6e343f8009a2fc8525aa18a"
+      },
+      {
+        "name": "integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:9b917996c43f09efcdcf72800e70a25dc2a30bd30731e7e8d6121393ed1ffbb1"
       }
     ]
   },
