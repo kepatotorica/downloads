@@ -220,6 +220,30 @@
     ]
   },
   {
+    "tag_name": "couchfront-v1.1.13",
+    "name": "Couchfront 1.1.13",
+    "body": "Couchfront 1.1.13",
+    "published_at": "2026-12-20T17:44:00Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.13",
+    "assets": [
+      {
+        "name": "couchfront-1.1.13-windows-portable.exe",
+        "size": 20780032,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.13/couchfront-1.1.13-windows-portable.exe",
+        "download_count": 0,
+        "digest": "sha256:4ec08f26a1357bb087a2a619c04d396877bde6e41b226a4a21c6cca1576fecbc"
+      },
+      {
+        "name": "couchfront-1.1.13-SHA256SUMS.txt",
+        "size": 106,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.13/couchfront-1.1.13-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:7d6ab78b40cc71a4e668034f57920a9c1baac84a96ebf871fde6034a0324f428"
+      }
+    ]
+  },
+  {
     "tag_name": "android-resolution-changer-v1.0.23",
     "name": "Android Resolution Changer 1.0.23",
     "body": "Android Resolution Changer 1.0.23",
