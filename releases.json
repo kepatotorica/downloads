@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "couchfront-v1.1.14",
+    "name": "Couchfront 1.1.14",
+    "body": "Couchfront 1.1.14",
+    "published_at": "2026-12-22T17:21:42Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.14",
+    "assets": [
+      {
+        "name": "couchfront-1.1.14-SHA256SUMS.txt",
+        "size": 106,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.14/couchfront-1.1.14-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:b1acbf43e755d629b8da9240684f222f2c6d1e24b1e2143ae3735bbf5ebfd564"
+      },
+      {
+        "name": "couchfront-1.1.14-windows-portable.exe",
+        "size": 20790272,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.14/couchfront-1.1.14-windows-portable.exe",
+        "download_count": 0,
+        "digest": "sha256:0a0ee5e6fd8b2646900675b3492ae220e58d993b3009f296561f4f973ee50645"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.17",
     "name": "ReadAlong 1.0.17",
     "body": "ReadAlong 1.0.17",
@@ -159,14 +183,14 @@
         "name": "liars-dice-0.1.0-android-debug.apk",
         "size": 6058307,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/liars-dice-v0.1.0/liars-dice-0.1.0-android-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:73ab90401534ae31f7a1191ab5d1c41d398624a8584adcbe705b9849edfc95ab"
       },
       {
         "name": "liars-dice-0.1.0-SHA256SUMS.txt",
         "size": 101,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/liars-dice-v0.1.0/liars-dice-0.1.0-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:26cf107c2c5d0a65d26e531d79a2380067b09ad2f906d451f846902ee7851dfd"
       }
     ]
