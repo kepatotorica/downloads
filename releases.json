@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.60",
+    "name": "FreeBoard 0.1.60",
+    "body": "FreeBoard 0.1.60",
+    "published_at": "2026-12-25T22:49:35Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.60",
+    "assets": [
+      {
+        "name": "freeboard-0.1.60-android-stable-debug.apk",
+        "size": 111257856,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.60/freeboard-0.1.60-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:0587fdca6f76b0575c09bb478a05334b30e8c29b84fc01860b70ed6f61cdb6da"
+      },
+      {
+        "name": "freeboard-0.1.60-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.60/freeboard-0.1.60-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:cd1625a8a841a7b6654cf0731d3f4e1bc3bf37b7cb9accde20077d68e2fe6b24"
+      }
+    ]
+  },
+  {
     "tag_name": "couchfront-v1.1.14",
     "name": "Couchfront 1.1.14",
     "body": "Couchfront 1.1.14",
@@ -11,14 +35,14 @@
         "name": "couchfront-1.1.14-SHA256SUMS.txt",
         "size": 106,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.14/couchfront-1.1.14-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:b1acbf43e755d629b8da9240684f222f2c6d1e24b1e2143ae3735bbf5ebfd564"
       },
       {
         "name": "couchfront-1.1.14-windows-portable.exe",
         "size": 20790272,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.14/couchfront-1.1.14-windows-portable.exe",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:0a0ee5e6fd8b2646900675b3492ae220e58d993b3009f296561f4f973ee50645"
       }
     ]
@@ -2587,18 +2611,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/webpage-parser-v0.0.0-7681c2e",
     "assets": [
       {
-        "name": "webpage-parser-0.0.0-7681c2e-windows-main.exe",
-        "size": 17999376,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-windows-main.exe",
-        "download_count": 1,
-        "digest": "sha256:a8c9aaf219d46ee4c4d5a951a291d1ba350fd31384488f4d4999bee8e699ac5d"
-      },
-      {
         "name": "webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
         "size": 112,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:0b48f66b894c9e70726293619fe994d1e7a809e812c97606820b97a9bc2a16c0"
+      },
+      {
+        "name": "webpage-parser-0.0.0-7681c2e-windows-main.exe",
+        "size": 17999376,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-windows-main.exe",
+        "download_count": 1,
+        "digest": "sha256:a8c9aaf219d46ee4c4d5a951a291d1ba350fd31384488f4d4999bee8e699ac5d"
       }
     ]
   },
