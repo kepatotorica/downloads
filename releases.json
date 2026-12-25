@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "mroctopus-v0.1.0",
+    "name": "MrOctopus 0.1.0",
+    "body": "First release: MrOctopus 0.1.0 portable Windows app (local-first coding agent hub).",
+    "published_at": "2026-12-25T22:59:38Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/mroctopus-v0.1.0",
+    "assets": [
+      {
+        "name": "mroctopus-0.1.0-windows-portable.exe",
+        "size": 113168116,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-windows-portable.exe",
+        "download_count": 0,
+        "digest": "sha256:5bd19bea1021701bc17940d6fa2672f29b35ca92712818c4b266d90259d593f1"
+      },
+      {
+        "name": "mroctopus-0.1.0-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:0ddd9c808df9e089292d68a5fe6e363b4d63421af928e0f911075deac237eb4e"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.61",
     "name": "FreeBoard 0.1.61",
     "body": "FreeBoard 0.1.61",
