@@ -8,6 +8,13 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/mroctopus-v0.1.0",
     "assets": [
       {
+        "name": "mroctopus-0.1.0-android-debug.apk",
+        "size": 8932547,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:9d0657bfee4f71a50baa30a1244f6e450f0a6942d25c8b32a01282ff04eaf3df"
+      },
+      {
         "name": "mroctopus-0.1.0-SHA256SUMS.txt",
         "size": 203,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-SHA256SUMS.txt",
