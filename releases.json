@@ -8,18 +8,11 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/mroctopus-v0.1.0",
     "assets": [
       {
-        "name": "mroctopus-0.1.0-windows-portable.exe",
-        "size": 113168116,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-windows-portable.exe",
-        "download_count": 0,
-        "digest": "sha256:5bd19bea1021701bc17940d6fa2672f29b35ca92712818c4b266d90259d593f1"
-      },
-      {
         "name": "mroctopus-0.1.0-SHA256SUMS.txt",
-        "size": 103,
+        "size": 203,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-SHA256SUMS.txt",
         "download_count": 0,
-        "digest": "sha256:0ddd9c808df9e089292d68a5fe6e363b4d63421af928e0f911075deac237eb4e"
+        "digest": "sha256:d313b0cf9564e65c11ec8dccf5d5929b971199302a261b806ca4971f460ec83d"
       }
     ]
   },
@@ -35,14 +28,14 @@
         "name": "freeboard-0.1.61-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.61/freeboard-0.1.61-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:f71ca3ec486061eb6752e51990c0de785db54dbcda7fe94930f57db91e9bc8da"
       },
       {
         "name": "freeboard-0.1.61-android-stable-debug.apk",
         "size": 111257860,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.61/freeboard-0.1.61-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:0b42b835bef7cf791a7ff2c40c660ee16ac50436674cb3eb22b46389ecbfb923"
       }
     ]
@@ -59,14 +52,14 @@
         "name": "freeboard-0.1.60-android-stable-debug.apk",
         "size": 111257856,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.60/freeboard-0.1.60-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:0587fdca6f76b0575c09bb478a05334b30e8c29b84fc01860b70ed6f61cdb6da"
       },
       {
         "name": "freeboard-0.1.60-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.60/freeboard-0.1.60-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:cd1625a8a841a7b6654cf0731d3f4e1bc3bf37b7cb9accde20077d68e2fe6b24"
       }
     ]
