@@ -31,6 +31,30 @@
     ]
   },
   {
+    "tag_name": "freeboard-v0.1.62",
+    "name": "FreeBoard 0.1.62",
+    "body": "FreeBoard 0.1.62 (commit 342de935f32e)",
+    "published_at": "2026-12-25T23:54:00Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.62",
+    "assets": [
+      {
+        "name": "freeboard-0.1.62-android-stable-debug.apk",
+        "size": 111257864,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.62/freeboard-0.1.62-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:99e7791ce7349d09a3550d63ab922f3f1155a3c7117a005878515d200573c7e8"
+      },
+      {
+        "name": "freeboard-0.1.62-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.62/freeboard-0.1.62-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:76a7671f37544ef8b20bef1f4d4d0bd630efe17a2a2c80c3da8625e9672b445d"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.61",
     "name": "FreeBoard 0.1.61",
     "body": "FreeBoard 0.1.61",
@@ -49,7 +73,7 @@
         "name": "freeboard-0.1.61-android-stable-debug.apk",
         "size": 111257860,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.61/freeboard-0.1.61-android-stable-debug.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:0b42b835bef7cf791a7ff2c40c660ee16ac50436674cb3eb22b46389ecbfb923"
       }
     ]
@@ -310,7 +334,7 @@
         "name": "freeboard-0.1.59-android-stable-debug.apk",
         "size": 111263244,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.59/freeboard-0.1.59-android-stable-debug.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:0936b9d8a9801e932bcb7ce5cc9b142219d8eb3e2e27062dea1eb366c40c4e32"
       },
       {
@@ -2594,18 +2618,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.4",
     "assets": [
       {
-        "name": "oasis-launcher-1.4-SHA256SUMS.txt",
-        "size": 105,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:463e69034b55c76c9bd8cc6fe19135003165f6e4a006d427fa4bf35c76c2fbdd"
-      },
-      {
         "name": "oasis-launcher-1.4-android-release.apk",
         "size": 194467740,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-android-release.apk",
         "download_count": 3,
         "digest": "sha256:b7dd0ef5cb814b52a53ac8156ea3d5fd69b47a7ed2ac5e1ea0d56fe3b81e9c5b"
+      },
+      {
+        "name": "oasis-launcher-1.4-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:463e69034b55c76c9bd8cc6fe19135003165f6e4a006d427fa4bf35c76c2fbdd"
       }
     ]
   },
