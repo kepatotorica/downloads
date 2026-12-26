@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.11.5",
+    "name": "Oasis Launcher 1.11.5",
+    "body": "Oasis Launcher 1.11.5",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-2f04bf6ab48bf36fcabb",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.11.5-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-2f04bf6ab48bf36fcabb/oasis-launcher-1.11.5-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:8619bf5ac57c280fcec8d0a4a0c4b8a20da3ba12cebefd1cfaf7cc7b81b742dd"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.63",
     "name": "FreeBoard 0.1.63",
     "body": "FreeBoard 0.1.63 (commit f29bceb91125)",
@@ -2582,30 +2599,6 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.19/android-resolution-changer-1.0.19-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:7154ab8aed9284a0f937414e41210cbbf422a801587c21a93221f4b87d3c2e5b"
-      }
-    ]
-  },
-  {
-    "tag_name": "oasis-launcher-v1.7",
-    "name": "Oasis Launcher 1.7",
-    "body": "Fixed empty app selector sheet for in-app browser links, added built-in Custom Tabs in-app browser and CustomTabsService, and updated applicationId to com.oasislauncher.app.",
-    "published_at": "2026-12-07T17:27:50Z",
-    "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.7",
-    "assets": [
-      {
-        "name": "oasis-launcher-1.7-android-release.apk",
-        "size": 194589483,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.7/oasis-launcher-1.7-android-release.apk",
-        "download_count": 1,
-        "digest": "sha256:131b97303601ce8060e11405a389b787b8ee0f214d6d71d189d662588d53a776"
-      },
-      {
-        "name": "oasis-launcher-1.7-SHA256SUMS.txt",
-        "size": 105,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.7/oasis-launcher-1.7-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:a350e76307b3e46d4ca39461c116a3cafaa878a7b3f66bd285a093a095a89c5b"
       }
     ]
   },
