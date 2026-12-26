@@ -3,14 +3,21 @@
     "tag_name": "readalong-v1.0.18",
     "name": "ReadAlong 1.0.18",
     "body": "ReadAlong 1.0.18",
-    "published_at": null,
+    "published_at": "2026-12-26T04:55:36Z",
     "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-e49663cd8d56f719cae3",
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.18",
     "assets": [
+      {
+        "name": "readalong-1.0.18-android-release.apk",
+        "size": 149779585,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.18/readalong-1.0.18-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:24e54777ebe88ac8686f0721442619fc6627ac67414475e6d37cfd0d15935e91"
+      },
       {
         "name": "readalong-1.0.18-SHA256SUMS.txt",
         "size": 104,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-e49663cd8d56f719cae3/readalong-1.0.18-SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.18/readalong-1.0.18-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:7e2195cafa46e95dcfd3f655de86f4809afa0a1bd9a0991cf1af2b4577463b2a"
       }
