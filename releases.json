@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.19",
+    "name": "ReadAlong 1.0.19",
+    "body": "ReadAlong 1.0.19",
+    "published_at": "2026-12-26T07:06:45Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.19",
+    "assets": [
+      {
+        "name": "readalong-1.0.19-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.19/readalong-1.0.19-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:abda4677495a8772f81594e6aa8fbec7373a5c1c33dfc0ed3c38abdda5ff45c4"
+      },
+      {
+        "name": "readalong-1.0.19-android-release.apk",
+        "size": 149779581,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.19/readalong-1.0.19-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:6a038b5102bc2404bd2207143a6b5a7085b0c497acf3f9dcdce9dcff594d9002"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.18",
     "name": "ReadAlong 1.0.18",
     "body": "ReadAlong 1.0.18",
@@ -11,14 +35,14 @@
         "name": "readalong-1.0.18-android-release.apk",
         "size": 149779585,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.18/readalong-1.0.18-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:24e54777ebe88ac8686f0721442619fc6627ac67414475e6d37cfd0d15935e91"
       },
       {
         "name": "readalong-1.0.18-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.18/readalong-1.0.18-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:7e2195cafa46e95dcfd3f655de86f4809afa0a1bd9a0991cf1af2b4577463b2a"
       }
     ]
@@ -35,14 +59,14 @@
         "name": "oasis-launcher-1.11.5-android-release.apk",
         "size": 196385554,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.5/oasis-launcher-1.11.5-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:fb561dacf7b492d8f919dcfae4c8dcdc2230d99dcdcc7e876d5100fe3d5d6290"
       },
       {
         "name": "oasis-launcher-1.11.5-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.5/oasis-launcher-1.11.5-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:8619bf5ac57c280fcec8d0a4a0c4b8a20da3ba12cebefd1cfaf7cc7b81b742dd"
       }
     ]
@@ -59,14 +83,14 @@
         "name": "freechat-1.1.12-android-release.apk",
         "size": 111816639,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.12/freechat-1.1.12-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:c23bf0758ddce4ecec4da041febb33ead852de031c1f4fa88e3228946a33b508"
       },
       {
         "name": "freechat-1.1.12-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.12/freechat-1.1.12-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:04d575851f87f44c3ec89840ef483ffb86682b746119d6662231ef5103a690aa"
       }
     ]
@@ -83,14 +107,14 @@
         "name": "freebod-0.1.2-android-debug.apk",
         "size": 9498780,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freebod-v0.1.2/freebod-0.1.2-android-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:5b4ec97bd33a4b5b6079d613d227bcc5ba39eda3673109b8401f124d04fc3e01"
       },
       {
         "name": "freebod-0.1.2-SHA256SUMS.txt",
         "size": 99,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freebod-v0.1.2/freebod-0.1.2-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:71fc90340a136e7785b7d7caefa99c59c3e2701f813a9269974ba51bf8938d65"
       }
     ]
@@ -131,14 +155,14 @@
         "name": "android-resolution-changer-1.0.24-android-release.apk",
         "size": 23560306,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.24/android-resolution-changer-1.0.24-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:945bfaefed9d5eaea3ee7b9f7420669f87cecd94b82d4b61de890f5eb02e9e29"
       },
       {
         "name": "android-resolution-changer-1.0.24-SHA256SUMS.txt",
         "size": 121,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.24/android-resolution-changer-1.0.24-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:192af659bb9fe63d6f682053e26d43d5c24ed42a667e74d5d73a5ad8f84a24a8"
       }
     ]
@@ -289,7 +313,7 @@
         "name": "readalong-1.0.17-android-release.apk",
         "size": 142602242,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.17/readalong-1.0.17-android-release.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:57ce9ec0694b5c48690badd67b5847d1e4732d83115f9b139bdfb4c3e5e06deb"
       }
     ]
@@ -550,7 +574,7 @@
         "name": "android-resolution-changer-1.0.23-android-release.apk",
         "size": 23560274,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.23/android-resolution-changer-1.0.23-android-release.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:7a0198f76bf9fd2689b64ffd8d3724ae641f7cae8a81bf6d2f0265e94c90bd5a"
       },
       {
