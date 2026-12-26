@@ -11,14 +11,14 @@
         "name": "readalong-1.0.19-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.19/readalong-1.0.19-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:abda4677495a8772f81594e6aa8fbec7373a5c1c33dfc0ed3c38abdda5ff45c4"
       },
       {
         "name": "readalong-1.0.19-android-release.apk",
         "size": 149779581,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.19/readalong-1.0.19-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:6a038b5102bc2404bd2207143a6b5a7085b0c497acf3f9dcdce9dcff594d9002"
       }
     ]
@@ -116,6 +116,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freebod-v0.1.2/freebod-0.1.2-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:71fc90340a136e7785b7d7caefa99c59c3e2701f813a9269974ba51bf8938d65"
+      }
+    ]
+  },
+  {
+    "tag_name": "freeboard-v0.1.64",
+    "name": "FreeBoard 0.1.64",
+    "body": "FreeBoard 0.1.64 (commit 02f1f8d2a880)",
+    "published_at": "2026-12-26T19:49:56Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.64",
+    "assets": [
+      {
+        "name": "freeboard-0.1.64-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.64/freeboard-0.1.64-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:79a4ab59605d6f9fa33192b37651e95fd7e2ffb29612b78307ef7e3e6db1e16a"
+      },
+      {
+        "name": "freeboard-0.1.64-android-stable-debug.apk",
+        "size": 111262484,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.64/freeboard-0.1.64-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:22e153fb768496e894f4d6f29531b74dddd4f36b62d48c664546c01c7c54eb63"
       }
     ]
   },
@@ -2594,18 +2618,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-142-g5c72d81be",
     "assets": [
       {
-        "name": "freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
-        "size": 118,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:0d9173cf06e0a4f50b063903e66398d45ffd77cddc24ce7e96561e07de8f5046"
-      },
-      {
         "name": "freeboard-0.1.30-142-g5c72d81be-android-release.apk",
         "size": 35388828,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-android-release.apk",
         "download_count": 1,
         "digest": "sha256:5159c4233fd869f3e1a0589c230c540edef7bd3822278a8e34ffeefd8756256f"
+      },
+      {
+        "name": "freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
+        "size": 118,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:0d9173cf06e0a4f50b063903e66398d45ffd77cddc24ce7e96561e07de8f5046"
       }
     ]
   },
