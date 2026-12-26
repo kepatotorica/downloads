@@ -1,16 +1,40 @@
 [
   {
+    "tag_name": "freechat-v1.1.12",
+    "name": "FreeChat 1.1.12",
+    "body": "FreeChat 1.1.12",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-e0ac6233658b5665ae9c",
+    "assets": [
+      {
+        "name": "freechat-1.1.12-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-e0ac6233658b5665ae9c/freechat-1.1.12-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:04d575851f87f44c3ec89840ef483ffb86682b746119d6662231ef5103a690aa"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.11.5",
     "name": "Oasis Launcher 1.11.5",
     "body": "Oasis Launcher 1.11.5",
-    "published_at": null,
+    "published_at": "2026-12-26T04:54:08Z",
     "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-2f04bf6ab48bf36fcabb",
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.5",
     "assets": [
+      {
+        "name": "oasis-launcher-1.11.5-android-release.apk",
+        "size": 196385554,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.5/oasis-launcher-1.11.5-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:fb561dacf7b492d8f919dcfae4c8dcdc2230d99dcdcc7e876d5100fe3d5d6290"
+      },
       {
         "name": "oasis-launcher-1.11.5-SHA256SUMS.txt",
         "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-2f04bf6ab48bf36fcabb/oasis-launcher-1.11.5-SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.5/oasis-launcher-1.11.5-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:8619bf5ac57c280fcec8d0a4a0c4b8a20da3ba12cebefd1cfaf7cc7b81b742dd"
       }
