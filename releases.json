@@ -2,7 +2,7 @@
   {
     "tag_name": "mroctopus-v0.1.0",
     "name": "MrOctopus 0.1.0",
-    "body": "First release: MrOctopus 0.1.0 portable Windows app (local-first coding agent hub).",
+    "body": "MrOctopus 0.1.0 portable Windows app and Android APK (local-first coding agent hub). The Android app prefills a MrOctopus server URL discovered on your tailnet; a token or password is still required.",
     "published_at": "2026-12-25T22:59:38Z",
     "prerelease": false,
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/mroctopus-v0.1.0",
@@ -20,6 +20,13 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:50ffafcc51cdfe398b18e17c34fa73c199b6cc85073a5308a2078a7eaaad40dd"
+      },
+      {
+        "name": "mroctopus-0.1.0-android-debug.apk",
+        "size": 8586338,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:b26f11f0c46e49d1a2a8a079408a557d41ccca220b362e3f62a988fac45bd1d5"
       }
     ]
   },
