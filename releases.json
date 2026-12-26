@@ -17,6 +17,23 @@
     ]
   },
   {
+    "tag_name": "freebod-v0.1.2",
+    "name": "FreeBod 0.1.2",
+    "body": "FreeBod 0.1.2",
+    "published_at": null,
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-cddc4e24545f1f3e757a",
+    "assets": [
+      {
+        "name": "freebod-0.1.2-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-cddc4e24545f1f3e757a/freebod-0.1.2-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:71fc90340a136e7785b7d7caefa99c59c3e2701f813a9269974ba51bf8938d65"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.11.5",
     "name": "Oasis Launcher 1.11.5",
     "body": "Oasis Launcher 1.11.5",
@@ -2587,18 +2604,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.3",
     "assets": [
       {
-        "name": "couchfront-1.1.3-windows-portable.exe",
-        "size": 21172224,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-windows-portable.exe",
-        "download_count": 1,
-        "digest": "sha256:f3943545bbac340b2ac65877a743a11e205ee943c5a5c962bf331abcd1515c9a"
-      },
-      {
         "name": "couchfront-1.1.3-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:a690912ab62820b3caced75aa69f9b6abf258dbb23d57113c0ea0dfc120a5bce"
+      },
+      {
+        "name": "couchfront-1.1.3-windows-portable.exe",
+        "size": 21172224,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-windows-portable.exe",
+        "download_count": 1,
+        "digest": "sha256:f3943545bbac340b2ac65877a743a11e205ee943c5a5c962bf331abcd1515c9a"
       }
     ]
   },
