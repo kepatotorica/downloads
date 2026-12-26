@@ -1,35 +1,18 @@
 [
   {
-    "tag_name": "freechat-v1.1.12",
-    "name": "FreeChat 1.1.12",
-    "body": "FreeChat 1.1.12",
+    "tag_name": "readalong-v1.0.18",
+    "name": "ReadAlong 1.0.18",
+    "body": "ReadAlong 1.0.18",
     "published_at": null,
     "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-e0ac6233658b5665ae9c",
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-e49663cd8d56f719cae3",
     "assets": [
       {
-        "name": "freechat-1.1.12-SHA256SUMS.txt",
-        "size": 103,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-e0ac6233658b5665ae9c/freechat-1.1.12-SHA256SUMS.txt",
+        "name": "readalong-1.0.18-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-e49663cd8d56f719cae3/readalong-1.0.18-SHA256SUMS.txt",
         "download_count": 0,
-        "digest": "sha256:04d575851f87f44c3ec89840ef483ffb86682b746119d6662231ef5103a690aa"
-      }
-    ]
-  },
-  {
-    "tag_name": "freebod-v0.1.2",
-    "name": "FreeBod 0.1.2",
-    "body": "FreeBod 0.1.2",
-    "published_at": null,
-    "prerelease": false,
-    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/untagged-cddc4e24545f1f3e757a",
-    "assets": [
-      {
-        "name": "freebod-0.1.2-SHA256SUMS.txt",
-        "size": 99,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/untagged-cddc4e24545f1f3e757a/freebod-0.1.2-SHA256SUMS.txt",
-        "download_count": 0,
-        "digest": "sha256:71fc90340a136e7785b7d7caefa99c59c3e2701f813a9269974ba51bf8938d65"
+        "digest": "sha256:7e2195cafa46e95dcfd3f655de86f4809afa0a1bd9a0991cf1af2b4577463b2a"
       }
     ]
   },
@@ -54,6 +37,54 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.5/oasis-launcher-1.11.5-SHA256SUMS.txt",
         "download_count": 0,
         "digest": "sha256:8619bf5ac57c280fcec8d0a4a0c4b8a20da3ba12cebefd1cfaf7cc7b81b742dd"
+      }
+    ]
+  },
+  {
+    "tag_name": "freechat-v1.1.12",
+    "name": "FreeChat 1.1.12",
+    "body": "FreeChat 1.1.12",
+    "published_at": "2026-12-26T04:54:45Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.12",
+    "assets": [
+      {
+        "name": "freechat-1.1.12-android-release.apk",
+        "size": 111816639,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.12/freechat-1.1.12-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:c23bf0758ddce4ecec4da041febb33ead852de031c1f4fa88e3228946a33b508"
+      },
+      {
+        "name": "freechat-1.1.12-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.12/freechat-1.1.12-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:04d575851f87f44c3ec89840ef483ffb86682b746119d6662231ef5103a690aa"
+      }
+    ]
+  },
+  {
+    "tag_name": "freebod-v0.1.2",
+    "name": "FreeBod 0.1.2",
+    "body": "FreeBod 0.1.2",
+    "published_at": "2026-12-26T04:54:41Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freebod-v0.1.2",
+    "assets": [
+      {
+        "name": "freebod-0.1.2-android-debug.apk",
+        "size": 9498780,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freebod-v0.1.2/freebod-0.1.2-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:5b4ec97bd33a4b5b6079d613d227bcc5ba39eda3673109b8401f124d04fc3e01"
+      },
+      {
+        "name": "freebod-0.1.2-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freebod-v0.1.2/freebod-0.1.2-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:71fc90340a136e7785b7d7caefa99c59c3e2701f813a9269974ba51bf8938d65"
       }
     ]
   },
@@ -2580,18 +2611,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-124-gef83ffdef",
     "assets": [
       {
-        "name": "freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
-        "size": 127,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:7df1fa087cc372879dec85f0318a3d9352cee15db76c0f240673b0b455caaf75"
-      },
-      {
         "name": "freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
         "size": 35302073,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
         "download_count": 2,
         "digest": "sha256:0fe978fe842bd54f38c7ab046f852931dab252d9ea1edb7973b4b7d9d48fbfe5"
+      },
+      {
+        "name": "freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
+        "size": 127,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:7df1fa087cc372879dec85f0318a3d9352cee15db76c0f240673b0b455caaf75"
       }
     ]
   },
