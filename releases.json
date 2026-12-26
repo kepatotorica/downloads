@@ -11,15 +11,39 @@
         "name": "freeboard-0.1.63-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.63/freeboard-0.1.63-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:8b6b71470cb6880775ba55e2ba6273dbb32e39df072de9c2e193a98bcbf9b907"
       },
       {
         "name": "freeboard-0.1.63-android-stable-debug.apk",
         "size": 111260516,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.63/freeboard-0.1.63-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:0a890f9d6b42764d05be3b8193e86b56b76dc9849e26f8681b7bfdef0bc0f79e"
+      }
+    ]
+  },
+  {
+    "tag_name": "android-resolution-changer-v1.0.24",
+    "name": "Android Resolution Changer 1.0.24",
+    "body": "Android Resolution Changer 1.0.24",
+    "published_at": "2026-12-26T04:52:56Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.24",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.24-android-release.apk",
+        "size": 23560306,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.24/android-resolution-changer-1.0.24-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:945bfaefed9d5eaea3ee7b9f7420669f87cecd94b82d4b61de890f5eb02e9e29"
+      },
+      {
+        "name": "android-resolution-changer-1.0.24-SHA256SUMS.txt",
+        "size": 121,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.24/android-resolution-changer-1.0.24-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:192af659bb9fe63d6f682053e26d43d5c24ed42a667e74d5d73a5ad8f84a24a8"
       }
     ]
   },
@@ -42,14 +66,14 @@
         "name": "mroctopus-0.1.0-SHA256SUMS.txt",
         "size": 203,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-SHA256SUMS.txt",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:50ffafcc51cdfe398b18e17c34fa73c199b6cc85073a5308a2078a7eaaad40dd"
       },
       {
         "name": "mroctopus-0.1.0-android-debug.apk",
         "size": 8586338,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-android-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:b26f11f0c46e49d1a2a8a079408a557d41ccca220b362e3f62a988fac45bd1d5"
       }
     ]
@@ -97,7 +121,7 @@
         "name": "freeboard-0.1.61-android-stable-debug.apk",
         "size": 111257860,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.61/freeboard-0.1.61-android-stable-debug.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:0b42b835bef7cf791a7ff2c40c660ee16ac50436674cb3eb22b46389ecbfb923"
       }
     ]
@@ -2586,6 +2610,30 @@
     ]
   },
   {
+    "tag_name": "oasis-launcher-v1.7",
+    "name": "Oasis Launcher 1.7",
+    "body": "Fixed empty app selector sheet for in-app browser links, added built-in Custom Tabs in-app browser and CustomTabsService, and updated applicationId to com.oasislauncher.app.",
+    "published_at": "2026-12-07T17:27:50Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.7",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.7-android-release.apk",
+        "size": 194589483,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.7/oasis-launcher-1.7-android-release.apk",
+        "download_count": 1,
+        "digest": "sha256:131b97303601ce8060e11405a389b787b8ee0f214d6d71d189d662588d53a776"
+      },
+      {
+        "name": "oasis-launcher-1.7-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.7/oasis-launcher-1.7-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:a350e76307b3e46d4ca39461c116a3cafaa878a7b3f66bd285a093a095a89c5b"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.6",
     "name": "Oasis Launcher 1.6",
     "body": "Home returns to the Oasis launcher, fixed browser menu scrolling, and added a floating download progress bubble with a 15-second dismissible download toast.",
@@ -2594,18 +2642,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.6",
     "assets": [
       {
-        "name": "oasis-launcher-1.6-SHA256SUMS.txt",
-        "size": 105,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:9c66e08c40e253b1adad32fe60ed2623be8531dab858261f194eb0d4141d92ba"
-      },
-      {
         "name": "oasis-launcher-1.6-android-release.apk",
         "size": 194484128,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-android-release.apk",
         "download_count": 1,
         "digest": "sha256:f98ca9935881e3bb8c899c462302bcf7579322fe0b7a5d50ee7b8c25844cdbbc"
+      },
+      {
+        "name": "oasis-launcher-1.6-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:9c66e08c40e253b1adad32fe60ed2623be8531dab858261f194eb0d4141d92ba"
       }
     ]
   },
