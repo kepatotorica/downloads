@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "android-resolution-changer-v1.0.25",
+    "name": "Android Resolution Changer 1.0.25",
+    "body": "Android Resolution Changer 1.0.25",
+    "published_at": "2026-12-27T16:12:22Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.25",
+    "assets": [
+      {
+        "name": "android-resolution-changer-1.0.25-android-release.apk",
+        "size": 23560342,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.25/android-resolution-changer-1.0.25-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:e76814c023a3a2a02620cbcd0a6a245972765df04eb98533e2439dc3318ec46d"
+      },
+      {
+        "name": "android-resolution-changer-1.0.25-SHA256SUMS.txt",
+        "size": 121,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.25/android-resolution-changer-1.0.25-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:1a7550410ae31f138aa168fea7f319ac518ffcddd5432fcd261c9761b8b605bf"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.20",
     "name": "ReadAlong 1.0.20",
     "body": "ReadAlong 1.0.20",
@@ -11,14 +35,14 @@
         "name": "readalong-1.0.20-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.20/readalong-1.0.20-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:977bb7b54d798162e8aec3063b370023ddb49d20160f173cac34a30658c647d4"
       },
       {
         "name": "readalong-1.0.20-android-release.apk",
         "size": 106209510,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.20/readalong-1.0.20-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:8b57a7e7021b819d137c03e070e78247fd716531be69f2e908faf956494077fa"
       }
     ]
@@ -2587,18 +2611,18 @@
         "digest": "sha256:8ffa1497df48fb8f2aa12d08afa9379e465adb91423b85ebeaa83095073282b3"
       },
       {
-        "name": "freeboard-0.1.30-187-g9940f4fdc-SHA256SUMS.txt",
-        "size": 248,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-187-g9940f4fdc/freeboard-0.1.30-187-g9940f4fdc-SHA256SUMS.txt",
-        "download_count": 2,
-        "digest": "sha256:c0d730dd448731786d45745d92b6de30cf89abc1b7dd21c59db55854675d5fe4"
-      },
-      {
         "name": "freeboard-0.1.30-187-g9940f4fdc-android-unstable-debug.apk",
         "size": 99527925,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-187-g9940f4fdc/freeboard-0.1.30-187-g9940f4fdc-android-unstable-debug.apk",
         "download_count": 1,
         "digest": "sha256:0a2338ef631d2ba9b23d72871f8f16c8a9efa79c5462ab35dcabbd6b24f3e9e8"
+      },
+      {
+        "name": "freeboard-0.1.30-187-g9940f4fdc-SHA256SUMS.txt",
+        "size": 248,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-187-g9940f4fdc/freeboard-0.1.30-187-g9940f4fdc-SHA256SUMS.txt",
+        "download_count": 2,
+        "digest": "sha256:c0d730dd448731786d45745d92b6de30cf89abc1b7dd21c59db55854675d5fe4"
       }
     ]
   },
