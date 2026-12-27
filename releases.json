@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.22",
+    "name": "ReadAlong 1.0.22",
+    "body": "ReadAlong 1.0.22",
+    "published_at": "2026-12-27T21:05:53Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.22",
+    "assets": [
+      {
+        "name": "readalong-1.0.22-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.22/readalong-1.0.22-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:63709775805830c367d8f71403b2c55f7f79b4cf14831602aa51dd936e13fa69"
+      },
+      {
+        "name": "readalong-1.0.22-android-release.apk",
+        "size": 106209510,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.22/readalong-1.0.22-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:8b57a7e7021b819d137c03e070e78247fd716531be69f2e908faf956494077fa"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.21",
     "name": "ReadAlong 1.0.21",
     "body": "ReadAlong 1.0.21",
@@ -18,7 +42,7 @@
         "name": "readalong-1.0.21-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.21/readalong-1.0.21-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:9fb5c2abaae4579d8a4414dad98cc0f2a7683e338613792ff6075abb5bf1ff38"
       }
     ]
@@ -2573,18 +2597,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.0",
     "assets": [
       {
-        "name": "freechat-1.1.0-SHA256SUMS.txt",
-        "size": 99,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:3a407b4af380d3a7769e5d069fc632322e3c72bf00b06e7e86fb32cab7a59bf0"
-      },
-      {
         "name": "freechat-1.1.0-android-debug.apk",
         "size": 138927775,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-android-debug.apk",
         "download_count": 1,
         "digest": "sha256:93eda4730031960aa64031474e50f0252d76d926c4d45a0b53dbc8e370f136f8"
+      },
+      {
+        "name": "freechat-1.1.0-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:3a407b4af380d3a7769e5d069fc632322e3c72bf00b06e7e86fb32cab7a59bf0"
       }
     ]
   },
