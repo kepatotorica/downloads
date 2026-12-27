@@ -8,18 +8,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.22",
     "assets": [
       {
-        "name": "readalong-1.0.22-SHA256SUMS.txt",
-        "size": 104,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.22/readalong-1.0.22-SHA256SUMS.txt",
-        "download_count": 0,
-        "digest": "sha256:63709775805830c367d8f71403b2c55f7f79b4cf14831602aa51dd936e13fa69"
-      },
-      {
         "name": "readalong-1.0.22-android-release.apk",
         "size": 106209510,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.22/readalong-1.0.22-android-release.apk",
         "download_count": 0,
         "digest": "sha256:8b57a7e7021b819d137c03e070e78247fd716531be69f2e908faf956494077fa"
+      },
+      {
+        "name": "readalong-1.0.22-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.22/readalong-1.0.22-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:63709775805830c367d8f71403b2c55f7f79b4cf14831602aa51dd936e13fa69"
       }
     ]
   },
@@ -44,6 +44,30 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.21/readalong-1.0.21-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:9fb5c2abaae4579d8a4414dad98cc0f2a7683e338613792ff6075abb5bf1ff38"
+      }
+    ]
+  },
+  {
+    "tag_name": "freeboard-v0.1.65",
+    "name": "FreeBoard 0.1.65",
+    "body": "FreeBoard 0.1.65 (commit 74e138a71bd1)",
+    "published_at": "2026-12-27T23:13:02Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.65",
+    "assets": [
+      {
+        "name": "freeboard-0.1.65-android-stable-debug.apk",
+        "size": 111263552,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.65/freeboard-0.1.65-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:d89ecde79eadac21487262880c25c4044eaf6aeb1ec4f5ff4bef39a459dee3e2"
+      },
+      {
+        "name": "freeboard-0.1.65-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.65/freeboard-0.1.65-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:8b674695916d31b15a6223e12874c77ab2f6a10e6c6e5d04714a744eae324b21"
       }
     ]
   },
@@ -80,18 +104,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.20",
     "assets": [
       {
-        "name": "readalong-1.0.20-SHA256SUMS.txt",
-        "size": 104,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.20/readalong-1.0.20-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:977bb7b54d798162e8aec3063b370023ddb49d20160f173cac34a30658c647d4"
-      },
-      {
         "name": "readalong-1.0.20-android-release.apk",
         "size": 106209510,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.20/readalong-1.0.20-android-release.apk",
         "download_count": 2,
         "digest": "sha256:8b57a7e7021b819d137c03e070e78247fd716531be69f2e908faf956494077fa"
+      },
+      {
+        "name": "readalong-1.0.20-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.20/readalong-1.0.20-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:977bb7b54d798162e8aec3063b370023ddb49d20160f173cac34a30658c647d4"
       }
     ]
   },
@@ -104,18 +128,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.19",
     "assets": [
       {
-        "name": "readalong-1.0.19-SHA256SUMS.txt",
-        "size": 104,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.19/readalong-1.0.19-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:abda4677495a8772f81594e6aa8fbec7373a5c1c33dfc0ed3c38abdda5ff45c4"
-      },
-      {
         "name": "readalong-1.0.19-android-release.apk",
         "size": 149779581,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.19/readalong-1.0.19-android-release.apk",
         "download_count": 2,
         "digest": "sha256:6a038b5102bc2404bd2207143a6b5a7085b0c497acf3f9dcdce9dcff594d9002"
+      },
+      {
+        "name": "readalong-1.0.19-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.19/readalong-1.0.19-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:abda4677495a8772f81594e6aa8fbec7373a5c1c33dfc0ed3c38abdda5ff45c4"
       }
     ]
   },
@@ -224,18 +248,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.64",
     "assets": [
       {
-        "name": "freeboard-0.1.64-SHA256SUMS.txt",
-        "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.64/freeboard-0.1.64-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:79a4ab59605d6f9fa33192b37651e95fd7e2ffb29612b78307ef7e3e6db1e16a"
-      },
-      {
         "name": "freeboard-0.1.64-android-stable-debug.apk",
         "size": 111262484,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.64/freeboard-0.1.64-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:22e153fb768496e894f4d6f29531b74dddd4f36b62d48c664546c01c7c54eb63"
+      },
+      {
+        "name": "freeboard-0.1.64-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.64/freeboard-0.1.64-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:79a4ab59605d6f9fa33192b37651e95fd7e2ffb29612b78307ef7e3e6db1e16a"
       }
     ]
   },
@@ -248,18 +272,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.63",
     "assets": [
       {
-        "name": "freeboard-0.1.63-SHA256SUMS.txt",
-        "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.63/freeboard-0.1.63-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:8b6b71470cb6880775ba55e2ba6273dbb32e39df072de9c2e193a98bcbf9b907"
-      },
-      {
         "name": "freeboard-0.1.63-android-stable-debug.apk",
         "size": 111260516,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.63/freeboard-0.1.63-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:0a890f9d6b42764d05be3b8193e86b56b76dc9849e26f8681b7bfdef0bc0f79e"
+      },
+      {
+        "name": "freeboard-0.1.63-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.63/freeboard-0.1.63-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:8b6b71470cb6880775ba55e2ba6273dbb32e39df072de9c2e193a98bcbf9b907"
       }
     ]
   },
@@ -296,11 +320,11 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/mroctopus-v0.1.0",
     "assets": [
       {
-        "name": "mroctopus-0.1.0-windows-portable.exe",
-        "size": 113173147,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-windows-portable.exe",
+        "name": "mroctopus-0.1.0-android-debug.apk",
+        "size": 8586338,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-android-debug.apk",
         "download_count": 1,
-        "digest": "sha256:c455096acd5ea063e4089521044fbd5648fea0b8f2b7978f589f97195e8a9969"
+        "digest": "sha256:b26f11f0c46e49d1a2a8a079408a557d41ccca220b362e3f62a988fac45bd1d5"
       },
       {
         "name": "mroctopus-0.1.0-SHA256SUMS.txt",
@@ -310,11 +334,11 @@
         "digest": "sha256:50ffafcc51cdfe398b18e17c34fa73c199b6cc85073a5308a2078a7eaaad40dd"
       },
       {
-        "name": "mroctopus-0.1.0-android-debug.apk",
-        "size": 8586338,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-android-debug.apk",
+        "name": "mroctopus-0.1.0-windows-portable.exe",
+        "size": 113173147,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-windows-portable.exe",
         "download_count": 1,
-        "digest": "sha256:b26f11f0c46e49d1a2a8a079408a557d41ccca220b362e3f62a988fac45bd1d5"
+        "digest": "sha256:c455096acd5ea063e4089521044fbd5648fea0b8f2b7978f589f97195e8a9969"
       }
     ]
   },
@@ -351,18 +375,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.61",
     "assets": [
       {
-        "name": "freeboard-0.1.61-SHA256SUMS.txt",
-        "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.61/freeboard-0.1.61-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:f71ca3ec486061eb6752e51990c0de785db54dbcda7fe94930f57db91e9bc8da"
-      },
-      {
         "name": "freeboard-0.1.61-android-stable-debug.apk",
         "size": 111257860,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.61/freeboard-0.1.61-android-stable-debug.apk",
         "download_count": 3,
         "digest": "sha256:0b42b835bef7cf791a7ff2c40c660ee16ac50436674cb3eb22b46389ecbfb923"
+      },
+      {
+        "name": "freeboard-0.1.61-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.61/freeboard-0.1.61-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:f71ca3ec486061eb6752e51990c0de785db54dbcda7fe94930f57db91e9bc8da"
       }
     ]
   },
@@ -423,18 +447,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.17",
     "assets": [
       {
-        "name": "readalong-1.0.17-SHA256SUMS.txt",
-        "size": 104,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.17/readalong-1.0.17-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:7cc925ea58ad0e921960fee791d10fed8dfdff0e4df25cf27fd533ae2ae5daec"
-      },
-      {
         "name": "readalong-1.0.17-android-release.apk",
         "size": 142602242,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.17/readalong-1.0.17-android-release.apk",
         "download_count": 3,
         "digest": "sha256:57ce9ec0694b5c48690badd67b5847d1e4732d83115f9b139bdfb4c3e5e06deb"
+      },
+      {
+        "name": "readalong-1.0.17-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.17/readalong-1.0.17-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:7cc925ea58ad0e921960fee791d10fed8dfdff0e4df25cf27fd533ae2ae5daec"
       }
     ]
   },
@@ -495,18 +519,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.6",
     "assets": [
       {
-        "name": "nextrep-0.1.6-SHA256SUMS.txt",
-        "size": 99,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.6/nextrep-0.1.6-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:463e7ca2c599756b9899ed9160f1ebd9d07f3bafcce93536e31f28de37db26c6"
-      },
-      {
         "name": "nextrep-0.1.6-android-debug.apk",
         "size": 9494161,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.6/nextrep-0.1.6-android-debug.apk",
         "download_count": 1,
         "digest": "sha256:5709f8caf9ae785e96de95d039ea1a4dca44af61fd60f5ed8f49f3d760140894"
+      },
+      {
+        "name": "nextrep-0.1.6-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.6/nextrep-0.1.6-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:463e7ca2c599756b9899ed9160f1ebd9d07f3bafcce93536e31f28de37db26c6"
       }
     ]
   },
@@ -519,18 +543,11 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v2026.12.11",
     "assets": [
       {
-        "name": "moonlight-2026.12.11-android-x86-release.apk",
-        "size": 47719866,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-x86-release.apk",
+        "name": "moonlight-2026.12.11-android-arm64-v8a-release.apk",
+        "size": 39387540,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-arm64-v8a-release.apk",
         "download_count": 2,
-        "digest": "sha256:03488c12251841210250fe3edbe3e4089110bc92e40099384483ebc624025242"
-      },
-      {
-        "name": "moonlight-2026.12.11-android-universal-release.apk",
-        "size": 101382626,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-universal-release.apk",
-        "download_count": 1,
-        "digest": "sha256:a4b5a8d92a16bc4866bd8b481b2fe782dd8b1b5bbb55d8ad83775f8251a87f61"
+        "digest": "sha256:def5382f4b9ec28bc29070e9b343b80f88da634c61caa112e3827cd2113fa235"
       },
       {
         "name": "moonlight-2026.12.11-android-armeabi-v7a-release.apk",
@@ -540,11 +557,18 @@
         "digest": "sha256:a34b778f4c050b14bc1693c8659d81593ac280f049140148f7dd1dad4b404452"
       },
       {
-        "name": "moonlight-2026.12.11-android-arm64-v8a-release.apk",
-        "size": 39387540,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-arm64-v8a-release.apk",
+        "name": "moonlight-2026.12.11-android-universal-release.apk",
+        "size": 101382626,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-universal-release.apk",
+        "download_count": 1,
+        "digest": "sha256:a4b5a8d92a16bc4866bd8b481b2fe782dd8b1b5bbb55d8ad83775f8251a87f61"
+      },
+      {
+        "name": "moonlight-2026.12.11-android-x86-release.apk",
+        "size": 47719866,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.11/moonlight-2026.12.11-android-x86-release.apk",
         "download_count": 2,
-        "digest": "sha256:def5382f4b9ec28bc29070e9b343b80f88da634c61caa112e3827cd2113fa235"
+        "digest": "sha256:03488c12251841210250fe3edbe3e4089110bc92e40099384483ebc624025242"
       },
       {
         "name": "moonlight-2026.12.11-android-x86_64-release.apk",
@@ -643,18 +667,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.58",
     "assets": [
       {
-        "name": "freeboard-0.1.58-SHA256SUMS.txt",
-        "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.58/freeboard-0.1.58-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:130f32559df3794420185390a1cdf4e16b9c7d315d4591177a6270ec90b28a9c"
-      },
-      {
         "name": "freeboard-0.1.58-android-stable-debug.apk",
         "size": 111260712,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.58/freeboard-0.1.58-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:1cc403ea3cba9d2356dda616f0d043edfd094fc528416b871a4bb6e2c5537f82"
+      },
+      {
+        "name": "freeboard-0.1.58-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.58/freeboard-0.1.58-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:130f32559df3794420185390a1cdf4e16b9c7d315d4591177a6270ec90b28a9c"
       }
     ]
   },
@@ -667,18 +691,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.13",
     "assets": [
       {
-        "name": "couchfront-1.1.13-windows-portable.exe",
-        "size": 20780032,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.13/couchfront-1.1.13-windows-portable.exe",
-        "download_count": 1,
-        "digest": "sha256:4ec08f26a1357bb087a2a619c04d396877bde6e41b226a4a21c6cca1576fecbc"
-      },
-      {
         "name": "couchfront-1.1.13-SHA256SUMS.txt",
         "size": 106,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.13/couchfront-1.1.13-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:7d6ab78b40cc71a4e668034f57920a9c1baac84a96ebf871fde6034a0324f428"
+      },
+      {
+        "name": "couchfront-1.1.13-windows-portable.exe",
+        "size": 20780032,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.13/couchfront-1.1.13-windows-portable.exe",
+        "download_count": 1,
+        "digest": "sha256:4ec08f26a1357bb087a2a619c04d396877bde6e41b226a4a21c6cca1576fecbc"
       }
     ]
   },
@@ -715,18 +739,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.57",
     "assets": [
       {
-        "name": "freeboard-0.1.57-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.57/freeboard-0.1.57-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:15a672012ade597e3576993904e706ae1acb0a4f1da409e1d786c516efa8876f"
-      },
-      {
         "name": "freeboard-0.1.57-android-stable-debug.apk",
         "size": 111260724,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.57/freeboard-0.1.57-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:b1f03377f98868a9480d9e2d97a9abaf257b9b484af110af83bffa65f2057e51"
+      },
+      {
+        "name": "freeboard-0.1.57-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.57/freeboard-0.1.57-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:15a672012ade597e3576993904e706ae1acb0a4f1da409e1d786c516efa8876f"
       }
     ]
   },
@@ -763,18 +787,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.2",
     "assets": [
       {
-        "name": "oasis-launcher-1.11.2-SHA256SUMS.txt",
-        "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.2/oasis-launcher-1.11.2-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:22210c17f4d78c940b1bcc49789bd0d5810b50191bc704f78f3ffc3b9c9ae459"
-      },
-      {
         "name": "oasis-launcher-1.11.2-android-release.apk",
         "size": 196385554,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.2/oasis-launcher-1.11.2-android-release.apk",
         "download_count": 1,
         "digest": "sha256:248e578170f31ce5c0b60b4d52c14b0a5be3b186e174726a3410087cb53405e2"
+      },
+      {
+        "name": "oasis-launcher-1.11.2-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.2/oasis-launcher-1.11.2-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:22210c17f4d78c940b1bcc49789bd0d5810b50191bc704f78f3ffc3b9c9ae459"
       }
     ]
   },
@@ -787,18 +811,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.5",
     "assets": [
       {
-        "name": "nextrep-0.1.5-SHA256SUMS.txt",
-        "size": 99,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.5/nextrep-0.1.5-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:a3e8e267a323f164fa51dcd3b8b3f7c88a5fb8542460b6c86e10adf331824f4c"
-      },
-      {
         "name": "nextrep-0.1.5-android-debug.apk",
         "size": 9492341,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.5/nextrep-0.1.5-android-debug.apk",
         "download_count": 1,
         "digest": "sha256:3cfbb85441f26385b94d8ac381014e018c98894d55308baf3508f3870d796e34"
+      },
+      {
+        "name": "nextrep-0.1.5-SHA256SUMS.txt",
+        "size": 99,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.5/nextrep-0.1.5-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:a3e8e267a323f164fa51dcd3b8b3f7c88a5fb8542460b6c86e10adf331824f4c"
       }
     ]
   },
@@ -859,18 +883,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.54",
     "assets": [
       {
-        "name": "freeboard-0.1.54-SHA256SUMS.txt",
-        "size": 109,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.54/freeboard-0.1.54-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:b98e44e98eebed40b0983dbfda78b616eccfd2e32086ae454e2beb3531fdbcf4"
-      },
-      {
         "name": "freeboard-0.1.54-android-stable-debug.apk",
         "size": 111117553,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.54/freeboard-0.1.54-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:53bcc6b7d7138bfbaac0615a4d7678d113dcd64114297b261d57e580c0ec8641"
+      },
+      {
+        "name": "freeboard-0.1.54-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.54/freeboard-0.1.54-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:b98e44e98eebed40b0983dbfda78b616eccfd2e32086ae454e2beb3531fdbcf4"
       }
     ]
   },
@@ -883,18 +907,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.22",
     "assets": [
       {
-        "name": "android-resolution-changer-1.0.22-SHA256SUMS.txt",
-        "size": 121,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.22/android-resolution-changer-1.0.22-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:484161d901bacd25306dcd5ebd3e4defd57bc012b58c4acd6c511e3499f34594"
-      },
-      {
         "name": "android-resolution-changer-1.0.22-android-release.apk",
         "size": 23560274,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.22/android-resolution-changer-1.0.22-android-release.apk",
         "download_count": 1,
         "digest": "sha256:265468e6cbb9bb0d35bb4572581b7a6a46ec4c6e357c1264bdd60e68b45674cf"
+      },
+      {
+        "name": "android-resolution-changer-1.0.22-SHA256SUMS.txt",
+        "size": 121,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.22/android-resolution-changer-1.0.22-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:484161d901bacd25306dcd5ebd3e4defd57bc012b58c4acd6c511e3499f34594"
       }
     ]
   },
@@ -931,18 +955,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.8",
     "assets": [
       {
-        "name": "readalong-1.0.8-SHA256SUMS.txt",
-        "size": 102,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.8/readalong-1.0.8-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:2a2a9bbcc8e2845168c45e9968b7864de466de7ba2a8484d411b1a48cf51c623"
-      },
-      {
         "name": "readalong-1.0.8-android-release.apk",
         "size": 138067186,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.8/readalong-1.0.8-android-release.apk",
         "download_count": 2,
         "digest": "sha256:5bc7ee8241c662b2c22bd237ef446d3df25d7bdea297bc8fd82929a917fb9e76"
+      },
+      {
+        "name": "readalong-1.0.8-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.8/readalong-1.0.8-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:2a2a9bbcc8e2845168c45e9968b7864de466de7ba2a8484d411b1a48cf51c623"
       }
     ]
   },
@@ -979,18 +1003,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.14",
     "assets": [
       {
-        "name": "readalong-1.0.14-SHA256SUMS.txt",
-        "size": 103,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.14/readalong-1.0.14-SHA256SUMS.txt",
-        "download_count": 2,
-        "digest": "sha256:75da8e39e70a6395ed6de8ffd5e6a039bb368f16edc673dc992f88733c87a148"
-      },
-      {
         "name": "readalong-1.0.14-android-release.apk",
         "size": 142399146,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.14/readalong-1.0.14-android-release.apk",
         "download_count": 1,
         "digest": "sha256:5b75f4369f5c323bf0b8fd7b1e77e6586d7f7044d561fe636b311e5d9901856f"
+      },
+      {
+        "name": "readalong-1.0.14-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.14/readalong-1.0.14-SHA256SUMS.txt",
+        "download_count": 2,
+        "digest": "sha256:75da8e39e70a6395ed6de8ffd5e6a039bb368f16edc673dc992f88733c87a148"
       }
     ]
   },
@@ -1051,18 +1075,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.11",
     "assets": [
       {
-        "name": "readalong-1.0.11-SHA256SUMS.txt",
-        "size": 104,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.11/readalong-1.0.11-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:593c84158c3099fd06f5a52621c67a99bd50a94e8be13562f5eaffa61fca2704"
-      },
-      {
         "name": "readalong-1.0.11-android-release.apk",
         "size": 138083570,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.11/readalong-1.0.11-android-release.apk",
         "download_count": 1,
         "digest": "sha256:33cf17108dad98068be05bcf081d7fe03835b1504688f77e2001f1d37836b3b2"
+      },
+      {
+        "name": "readalong-1.0.11-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.11/readalong-1.0.11-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:593c84158c3099fd06f5a52621c67a99bd50a94e8be13562f5eaffa61fca2704"
       }
     ]
   },
@@ -1075,18 +1099,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.10",
     "assets": [
       {
-        "name": "readalong-1.0.10-SHA256SUMS.txt",
-        "size": 103,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-SHA256SUMS.txt",
-        "download_count": 2,
-        "digest": "sha256:966d959867183d36635d96373b222a6801210d8b4fe85cdeeb63a173451a7c34"
-      },
-      {
         "name": "readalong-1.0.10-android-release.apk",
         "size": 138083570,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-android-release.apk",
         "download_count": 2,
         "digest": "sha256:875a2ae6ee033af21bc053eb259c2cc303b7b43fc9d754d092639e69ef0df027"
+      },
+      {
+        "name": "readalong-1.0.10-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.10/readalong-1.0.10-SHA256SUMS.txt",
+        "download_count": 2,
+        "digest": "sha256:966d959867183d36635d96373b222a6801210d8b4fe85cdeeb63a173451a7c34"
       }
     ]
   },
@@ -1123,18 +1147,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.10",
     "assets": [
       {
-        "name": "freechat-1.1.10-SHA256SUMS.txt",
-        "size": 103,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.10/freechat-1.1.10-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:64f072b5289e45f1e20d6bc940f210108c5cec14502e679d65730398f16bb30a"
-      },
-      {
         "name": "freechat-1.1.10-android-release.apk",
         "size": 115228680,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.10/freechat-1.1.10-android-release.apk",
         "download_count": 2,
         "digest": "sha256:b9f2324655f4f93c77382d9787e77255d9de64e23d410d7d2ea5b96c6eb1d1d4"
+      },
+      {
+        "name": "freechat-1.1.10-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.10/freechat-1.1.10-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:64f072b5289e45f1e20d6bc940f210108c5cec14502e679d65730398f16bb30a"
       }
     ]
   },
@@ -1171,18 +1195,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.52",
     "assets": [
       {
-        "name": "freeboard-0.1.52-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.52/freeboard-0.1.52-SHA256SUMS.txt",
-        "download_count": 2,
-        "digest": "sha256:4bfa996ad3d3b94372ba3e97dc77db2b62020a65b89d93cad7c7de5bf5b2520d"
-      },
-      {
         "name": "freeboard-0.1.52-android-stable-debug.apk",
         "size": 111058450,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.52/freeboard-0.1.52-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:f7ba13cc1dde6a8a5c68c38027f2403c7175dfd817e5b2339c98150d29134301"
+      },
+      {
+        "name": "freeboard-0.1.52-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.52/freeboard-0.1.52-SHA256SUMS.txt",
+        "download_count": 2,
+        "digest": "sha256:4bfa996ad3d3b94372ba3e97dc77db2b62020a65b89d93cad7c7de5bf5b2520d"
       }
     ]
   },
@@ -1363,18 +1387,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/nextrep-v0.1.4",
     "assets": [
       {
-        "name": "nextrep-0.1.4-SHA256SUMS.txt",
-        "size": 98,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.4/nextrep-0.1.4-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:ddfe4b4f81a4449f046494da2f1f6172b0aeb189f0aed47e34f44350740d2de2"
-      },
-      {
         "name": "nextrep-0.1.4-android-debug.apk",
         "size": 9492341,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.4/nextrep-0.1.4-android-debug.apk",
         "download_count": 2,
         "digest": "sha256:06187aa8787c0a1af4a36b09510e62e04e29895278059dbf9f0318a0b36c070a"
+      },
+      {
+        "name": "nextrep-0.1.4-SHA256SUMS.txt",
+        "size": 98,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/nextrep-v0.1.4/nextrep-0.1.4-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:ddfe4b4f81a4449f046494da2f1f6172b0aeb189f0aed47e34f44350740d2de2"
       }
     ]
   },
@@ -1386,20 +1410,6 @@
     "prerelease": false,
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v2026.12.10",
     "assets": [
-      {
-        "name": "moonlight-2026.12.10-android-x86-debug.apk",
-        "size": 51042113,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-x86-debug.apk",
-        "download_count": 2,
-        "digest": "sha256:d6b8f0631cd7b472fcfd06abd927473a7ac942c654272c216237ff838a405fe9"
-      },
-      {
-        "name": "moonlight-2026.12.10-android-x86_64-debug.apk",
-        "size": 57646596,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-x86_64-debug.apk",
-        "download_count": 2,
-        "digest": "sha256:c12acddf8bf16dec902177f5fac449a2b29450b9f2cbba1f8a659e395eebe5eb"
-      },
       {
         "name": "moonlight-2026.12.10-android-arm64-v8a-debug.apk",
         "size": 41372622,
@@ -1422,6 +1432,20 @@
         "digest": "sha256:06b82859977f209cf27946a3f1c9f13b5246a2d499cba8847f12894dd9b68ea9"
       },
       {
+        "name": "moonlight-2026.12.10-android-x86-debug.apk",
+        "size": 51042113,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-x86-debug.apk",
+        "download_count": 2,
+        "digest": "sha256:d6b8f0631cd7b472fcfd06abd927473a7ac942c654272c216237ff838a405fe9"
+      },
+      {
+        "name": "moonlight-2026.12.10-android-x86_64-debug.apk",
+        "size": 57646596,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-android-x86_64-debug.apk",
+        "download_count": 2,
+        "digest": "sha256:c12acddf8bf16dec902177f5fac449a2b29450b9f2cbba1f8a659e395eebe5eb"
+      },
+      {
         "name": "moonlight-2026.12.10-SHA256SUMS.txt",
         "size": 568,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.10/moonlight-2026.12.10-SHA256SUMS.txt",
@@ -1439,18 +1463,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.8",
     "assets": [
       {
-        "name": "freechat-1.1.8-SHA256SUMS.txt",
-        "size": 102,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.8/freechat-1.1.8-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:67e6d192a3c0fc5b1f0b4900d8601193d7c253739174004dec3fd1f830c27cc1"
-      },
-      {
         "name": "freechat-1.1.8-android-release.apk",
         "size": 115228416,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.8/freechat-1.1.8-android-release.apk",
         "download_count": 2,
         "digest": "sha256:33d0e1ccc9fa54c034d94647a3de028ac12b22eca632496c3cf7f38cf8cc2f05"
+      },
+      {
+        "name": "freechat-1.1.8-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.8/freechat-1.1.8-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:67e6d192a3c0fc5b1f0b4900d8601193d7c253739174004dec3fd1f830c27cc1"
       }
     ]
   },
@@ -1463,18 +1487,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.7",
     "assets": [
       {
-        "name": "freechat-1.1.7-SHA256SUMS.txt",
-        "size": 102,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.7/freechat-1.1.7-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:9f1dce55c93a58d1d5ef4ad198385d5022287374acd2e2a72cdee9e8a0b75336"
-      },
-      {
         "name": "freechat-1.1.7-android-release.apk",
         "size": 113791296,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.7/freechat-1.1.7-android-release.apk",
         "download_count": 2,
         "digest": "sha256:7c541453d93fc51a34f1eb9b9fb6aad4ffd9468c826a6fe6e6c2ab087e745ab8"
+      },
+      {
+        "name": "freechat-1.1.7-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.7/freechat-1.1.7-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:9f1dce55c93a58d1d5ef4ad198385d5022287374acd2e2a72cdee9e8a0b75336"
       }
     ]
   },
@@ -1487,18 +1511,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.6",
     "assets": [
       {
-        "name": "freechat-1.1.6-SHA256SUMS.txt",
-        "size": 102,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.6/freechat-1.1.6-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:3ea2b8c64e634652a9e14f2e172f9c56ee67ed2e5bebdef78b0a152f45c48fd5"
-      },
-      {
         "name": "freechat-1.1.6-android-release.apk",
         "size": 113770648,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.6/freechat-1.1.6-android-release.apk",
         "download_count": 2,
         "digest": "sha256:07112bb4087505450286d90b75db71e0d934390919c7bfc58dc8dea96b249eed"
+      },
+      {
+        "name": "freechat-1.1.6-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.6/freechat-1.1.6-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:3ea2b8c64e634652a9e14f2e172f9c56ee67ed2e5bebdef78b0a152f45c48fd5"
       }
     ]
   },
@@ -1535,18 +1559,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.4",
     "assets": [
       {
-        "name": "freechat-1.1.4-SHA256SUMS.txt",
-        "size": 102,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.4/freechat-1.1.4-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:1018cd08e66157644571257d34ef39577d1af8dcdb6c20e83ddb0be213d0515e"
-      },
-      {
         "name": "freechat-1.1.4-android-release.apk",
         "size": 113770048,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.4/freechat-1.1.4-android-release.apk",
         "download_count": 1,
         "digest": "sha256:607ab5a26699b1253eafbe550cc4ca917a9d1fb2ce519f0d4edf4e2faf111b8b"
+      },
+      {
+        "name": "freechat-1.1.4-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.4/freechat-1.1.4-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:1018cd08e66157644571257d34ef39577d1af8dcdb6c20e83ddb0be213d0515e"
       }
     ]
   },
@@ -1583,18 +1607,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.50",
     "assets": [
       {
-        "name": "freeboard-0.1.50-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-SHA256SUMS.txt",
-        "download_count": 2,
-        "digest": "sha256:a376dd1ccdd67e6d465e9d07019ddc684ecbdf3b874c4fc75f7ae94b62ae1844"
-      },
-      {
         "name": "freeboard-0.1.50-android-stable-debug.apk",
         "size": 111925134,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:5cf7496d99cbcf3361dbcc2c5b455bbaf240f1bd8fef4f9cca3ffb8084976163"
+      },
+      {
+        "name": "freeboard-0.1.50-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.50/freeboard-0.1.50-SHA256SUMS.txt",
+        "download_count": 2,
+        "digest": "sha256:a376dd1ccdd67e6d465e9d07019ddc684ecbdf3b874c4fc75f7ae94b62ae1844"
       }
     ]
   },
@@ -1607,18 +1631,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.11",
     "assets": [
       {
-        "name": "couchfront-1.1.11-windows-portable.exe",
-        "size": 20780032,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.11/couchfront-1.1.11-windows-portable.exe",
-        "download_count": 1,
-        "digest": "sha256:efccc7ce3a6ec8c6c59004f9438726e3902d95719b300806dd62be0c33aab3e8"
-      },
-      {
         "name": "couchfront-1.1.11-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.11/couchfront-1.1.11-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:e94754e38026d07baa6cf13eaac419a0788c277f39e0c9d5ee470b5445518478"
+      },
+      {
+        "name": "couchfront-1.1.11-windows-portable.exe",
+        "size": 20780032,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.11/couchfront-1.1.11-windows-portable.exe",
+        "download_count": 1,
+        "digest": "sha256:efccc7ce3a6ec8c6c59004f9438726e3902d95719b300806dd62be0c33aab3e8"
       }
     ]
   },
@@ -1631,18 +1655,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.21",
     "assets": [
       {
-        "name": "android-resolution-changer-1.0.21-SHA256SUMS.txt",
-        "size": 120,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.21/android-resolution-changer-1.0.21-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:262a25e63d4ca040ae2d9123870beb164ed1711e861c443a927f5864f65655ab"
-      },
-      {
         "name": "android-resolution-changer-1.0.21-android-release.apk",
         "size": 23560270,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.21/android-resolution-changer-1.0.21-android-release.apk",
         "download_count": 2,
         "digest": "sha256:e68f2f2155eb7091fc0bb7881f8e5943d26b47f6c130528c5880fca163e1dbce"
+      },
+      {
+        "name": "android-resolution-changer-1.0.21-SHA256SUMS.txt",
+        "size": 120,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.21/android-resolution-changer-1.0.21-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:262a25e63d4ca040ae2d9123870beb164ed1711e861c443a927f5864f65655ab"
       }
     ]
   },
@@ -1655,18 +1679,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.1",
     "assets": [
       {
-        "name": "readalong-1.0.1-SHA256SUMS.txt",
-        "size": 102,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.1/readalong-1.0.1-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:6140a4ea2013536ced57603d8f23c160c987ed15077c001d1855c02b4895e748"
-      },
-      {
         "name": "readalong-1.0.1-android-release.apk",
         "size": 100082336,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.1/readalong-1.0.1-android-release.apk",
         "download_count": 1,
         "digest": "sha256:fdcef0883aaa38d4c01d2758e2738c28818f74d1c0fda16e35d05872036caa30"
+      },
+      {
+        "name": "readalong-1.0.1-SHA256SUMS.txt",
+        "size": 102,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.1/readalong-1.0.1-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:6140a4ea2013536ced57603d8f23c160c987ed15077c001d1855c02b4895e748"
       }
     ]
   },
@@ -1679,18 +1703,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.0",
     "assets": [
       {
-        "name": "oasis-launcher-1.11.0-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.0/oasis-launcher-1.11.0-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:8101aa03ed697086f9e44155f2f32ed3ee6e05f8be41db1032add1e117a1fe10"
-      },
-      {
         "name": "oasis-launcher-1.11.0-android-release.apk",
         "size": 194623107,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.0/oasis-launcher-1.11.0-android-release.apk",
         "download_count": 1,
         "digest": "sha256:d00e1b935a095c817cbc7e2378bb976202d54640435a7b8be38dbb8225bff50c"
+      },
+      {
+        "name": "oasis-launcher-1.11.0-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.0/oasis-launcher-1.11.0-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:8101aa03ed697086f9e44155f2f32ed3ee6e05f8be41db1032add1e117a1fe10"
       }
     ]
   },
@@ -1751,20 +1775,6 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v2026.12.9",
     "assets": [
       {
-        "name": "moonlight-2026.12.9-android-nonroot_game-x86-debug.apk",
-        "size": 51041707,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-x86-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:80f43b3a559c25bf0fcc318104fd56cab4b6526eff5eeec3ae5bb3555c3d6c30"
-      },
-      {
-        "name": "moonlight-2026.12.9-android-nonroot_game-universal-debug.apk",
-        "size": 108734183,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-universal-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:d13e77937d51141231b18bce025be5fdb6f7b40110a43fcbcd9bb351e2683cd9"
-      },
-      {
         "name": "moonlight-2026.12.9-android-nonroot_game-arm64-v8a-debug.apk",
         "size": 41372214,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-arm64-v8a-debug.apk",
@@ -1777,6 +1787,20 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-armeabi-v7a-debug.apk",
         "download_count": 1,
         "digest": "sha256:f3127e28b3f66e1bf0b6850921ba0f8c6738ba7ad1a4e5844d62b91ab517678d"
+      },
+      {
+        "name": "moonlight-2026.12.9-android-nonroot_game-universal-debug.apk",
+        "size": 108734183,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-universal-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:d13e77937d51141231b18bce025be5fdb6f7b40110a43fcbcd9bb351e2683cd9"
+      },
+      {
+        "name": "moonlight-2026.12.9-android-nonroot_game-x86-debug.apk",
+        "size": 51041707,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.9/moonlight-2026.12.9-android-nonroot_game-x86-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:80f43b3a559c25bf0fcc318104fd56cab4b6526eff5eeec3ae5bb3555c3d6c30"
       },
       {
         "name": "moonlight-2026.12.9-android-nonroot_game-x86_64-debug.apk",
@@ -1827,18 +1851,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.49",
     "assets": [
       {
-        "name": "freeboard-0.1.49-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.49/freeboard-0.1.49-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:3fa35f3bd864a5947c5ea969f90bd9346cdf9eed6dd9380a21ee023c7231b14f"
-      },
-      {
         "name": "freeboard-0.1.49-android-stable-debug.apk",
         "size": 111059626,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.49/freeboard-0.1.49-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:a772c43a7cbbb75a4213988f820d9e266c56b668187d95c7d7319b2592e7350a"
+      },
+      {
+        "name": "freeboard-0.1.49-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.49/freeboard-0.1.49-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:3fa35f3bd864a5947c5ea969f90bd9346cdf9eed6dd9380a21ee023c7231b14f"
       }
     ]
   },
@@ -1851,18 +1875,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.48",
     "assets": [
       {
-        "name": "freeboard-0.1.48-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.48/freeboard-0.1.48-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:42bee63a18d4dccabc9a8b398dc8b313eb8a3e1f2384be8be8e50e0f96eb0a7d"
-      },
-      {
         "name": "freeboard-0.1.48-android-stable-debug.apk",
         "size": 111041474,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.48/freeboard-0.1.48-android-stable-debug.apk",
         "download_count": 3,
         "digest": "sha256:18ce332bece1d0afd3e23bae6805fd37db75798e59fb532654d827d3801ca09b"
+      },
+      {
+        "name": "freeboard-0.1.48-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.48/freeboard-0.1.48-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:42bee63a18d4dccabc9a8b398dc8b313eb8a3e1f2384be8be8e50e0f96eb0a7d"
       }
     ]
   },
@@ -1899,18 +1923,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.46",
     "assets": [
       {
-        "name": "freeboard-0.1.46-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.46/freeboard-0.1.46-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:1f390912975fea8fa071593b69aec68c199c0881ab75d710a1161092506a4902"
-      },
-      {
         "name": "freeboard-0.1.46-android-stable-debug.apk",
         "size": 111036434,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.46/freeboard-0.1.46-android-stable-debug.apk",
         "download_count": 2,
         "digest": "sha256:c762011c3689b41f09e0a91326cbc6f24c3031cf69582c9f04ff4e38424371f9"
+      },
+      {
+        "name": "freeboard-0.1.46-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.46/freeboard-0.1.46-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:1f390912975fea8fa071593b69aec68c199c0881ab75d710a1161092506a4902"
       }
     ]
   },
@@ -1995,18 +2019,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.42",
     "assets": [
       {
-        "name": "freeboard-0.1.42-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.42/freeboard-0.1.42-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:0d8b5cb135a88ae8fcf430fcc991e21491679fb29f181b5195f6435b2380655d"
-      },
-      {
         "name": "freeboard-0.1.42-android-stable-debug.apk",
         "size": 111022810,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.42/freeboard-0.1.42-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:29d9843525ff03d65481ddbb6be8a080e4bdbd28c40165f1562780eaabbb7866"
+      },
+      {
+        "name": "freeboard-0.1.42-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.42/freeboard-0.1.42-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:0d8b5cb135a88ae8fcf430fcc991e21491679fb29f181b5195f6435b2380655d"
       }
     ]
   },
@@ -2019,18 +2043,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.41",
     "assets": [
       {
-        "name": "freeboard-0.1.41-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:033970197ae39bc89a83ce622e4282853567136aa2c77bfe1141e32515d90a87"
-      },
-      {
         "name": "freeboard-0.1.41-android-stable-debug.apk",
         "size": 110988659,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-android-stable-debug.apk",
         "download_count": 4,
         "digest": "sha256:a884d92010c0350ab5a6f6367071931fcb595eeb12c4566f7aa884b39c30ae02"
+      },
+      {
+        "name": "freeboard-0.1.41-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.41/freeboard-0.1.41-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:033970197ae39bc89a83ce622e4282853567136aa2c77bfe1141e32515d90a87"
       }
     ]
   },
@@ -2091,18 +2115,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.39",
     "assets": [
       {
-        "name": "freeboard-0.1.39-SHA256SUMS.txt",
-        "size": 108,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.39/freeboard-0.1.39-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:ac313bd594916b102218bf638a4644ef7eb76e11c3cfc7f09970937c708bc48a"
-      },
-      {
         "name": "freeboard-0.1.39-android-stable-debug.apk",
         "size": 110987987,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.39/freeboard-0.1.39-android-stable-debug.apk",
         "download_count": 1,
         "digest": "sha256:877dcbfa0160a35c48c6e4eab558be2a17cbd9b5b9e4d9f5f4564ea2fa6a4749"
+      },
+      {
+        "name": "freeboard-0.1.39-SHA256SUMS.txt",
+        "size": 108,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.39/freeboard-0.1.39-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:ac313bd594916b102218bf638a4644ef7eb76e11c3cfc7f09970937c708bc48a"
       }
     ]
   },
@@ -2122,18 +2146,18 @@
         "digest": "sha256:2d7ff0e9b374dfecda998eeb885c387d89173f5188acda7ab6b2ca70183758b4"
       },
       {
-        "name": "freeboard-0.1.38-SHA256SUMS.txt",
-        "size": 218,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:af08b45ecd4f1bbc488e8817197837cdd569b73b1f0c6aa080b885ab958db348"
-      },
-      {
         "name": "freeboard-0.1.38-android-unstable-debug.apk",
         "size": 110912301,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-android-unstable-debug.apk",
         "download_count": 1,
         "digest": "sha256:c4283f841d9db46937789ecd5b500b6034f53eab8206e889abdb645055e56473"
+      },
+      {
+        "name": "freeboard-0.1.38-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.38/freeboard-0.1.38-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:af08b45ecd4f1bbc488e8817197837cdd569b73b1f0c6aa080b885ab958db348"
       }
     ]
   },
@@ -2177,6 +2201,13 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.36",
     "assets": [
       {
+        "name": "freeboard-0.1.36-android-stable-debug.apk",
+        "size": 110971583,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-stable-debug.apk",
+        "download_count": 2,
+        "digest": "sha256:4acc86d770e70e6727045cfc37125ad76a356cc6110dab00edb4e08bc5b6b3a5"
+      },
+      {
         "name": "freeboard-0.1.36-android-unstable-debug.apk",
         "size": 110896957,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-unstable-debug.apk",
@@ -2189,13 +2220,6 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-SHA256SUMS.txt",
         "download_count": 2,
         "digest": "sha256:c8834b1defebf6781d20ffbcd99b8f43e6abb412faa92f7b1cfb02975ab44ef7"
-      },
-      {
-        "name": "freeboard-0.1.36-android-stable-debug.apk",
-        "size": 110971583,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-stable-debug.apk",
-        "download_count": 2,
-        "digest": "sha256:4acc86d770e70e6727045cfc37125ad76a356cc6110dab00edb4e08bc5b6b3a5"
       }
     ]
   },
@@ -2208,18 +2232,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.35",
     "assets": [
       {
-        "name": "freeboard-0.1.35-android-unstable-debug.apk",
-        "size": 110892089,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-unstable-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:7b3cbb86b8acf3fcfd375875ed678f836088eb2e5826fad2c1d1480facdbcf17"
-      },
-      {
         "name": "freeboard-0.1.35-android-stable-debug.apk",
         "size": 110966807,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-stable-debug.apk",
         "download_count": 3,
         "digest": "sha256:72fb88285032eb18db8228e7563501aa0b825da634b91fcf1184a1ba3f4149f9"
+      },
+      {
+        "name": "freeboard-0.1.35-android-unstable-debug.apk",
+        "size": 110892089,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-unstable-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:7b3cbb86b8acf3fcfd375875ed678f836088eb2e5826fad2c1d1480facdbcf17"
       },
       {
         "name": "freeboard-0.1.35-SHA256SUMS.txt",
@@ -2246,18 +2270,18 @@
         "digest": "sha256:9d166943b05e60a1fb7ab89bb3d5e00e6799159c6ef172e8a9f57500753c3540"
       },
       {
-        "name": "freeboard-0.1.34-SHA256SUMS.txt",
-        "size": 218,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:8e1d1904c1a90ef1579a8756160e5f170702fe5f2e392e5c2bcb02aab599bbd9"
-      },
-      {
         "name": "freeboard-0.1.34-android-unstable-debug.apk",
         "size": 110876257,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-android-unstable-debug.apk",
         "download_count": 1,
         "digest": "sha256:057f4c8185b74a949648adfce69996d042da2cf40c32d9da1700ee2fc0dae0b0"
+      },
+      {
+        "name": "freeboard-0.1.34-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:8e1d1904c1a90ef1579a8756160e5f170702fe5f2e392e5c2bcb02aab599bbd9"
       }
     ]
   },
@@ -2269,6 +2293,13 @@
     "prerelease": false,
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.33",
     "assets": [
+      {
+        "name": "freeboard-0.1.33-android-stable-debug.apk",
+        "size": 110950903,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-android-stable-debug.apk",
+        "download_count": 2,
+        "digest": "sha256:83146a874009c6e30452c50e221368dab1f4097eed599550bec2161e867e3cfb"
+      },
       {
         "name": "freeboard-0.1.33-android-unstable-debug.apk",
         "size": 110876269,
@@ -2282,13 +2313,6 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-SHA256SUMS.txt",
         "download_count": 2,
         "digest": "sha256:3204a3f42081c7d7e223ff994a47d0e95bb3c49e78d37ffdcb847f3cfd99746d"
-      },
-      {
-        "name": "freeboard-0.1.33-android-stable-debug.apk",
-        "size": 110950903,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.33/freeboard-0.1.33-android-stable-debug.apk",
-        "download_count": 2,
-        "digest": "sha256:83146a874009c6e30452c50e221368dab1f4097eed599550bec2161e867e3cfb"
       }
     ]
   },
@@ -2308,18 +2332,18 @@
         "digest": "sha256:6a051f3d0bdddb02fb457c5c1ad44ee3ddc1478c4c412387b459eed5bec7c409"
       },
       {
-        "name": "freeboard-0.1.32-SHA256SUMS.txt",
-        "size": 218,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-SHA256SUMS.txt",
-        "download_count": 2,
-        "digest": "sha256:933bc1611b2fcba77a6dfae9590ad5ce039c4fc3521505731938f8e4e49fcf9b"
-      },
-      {
         "name": "freeboard-0.1.32-android-unstable-debug.apk",
         "size": 110883389,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-android-unstable-debug.apk",
         "download_count": 1,
         "digest": "sha256:7ea5a56447bce05b2cbb6efbd56311c8c5c74d4d298bdbdab2d2a0dbc7c37ca3"
+      },
+      {
+        "name": "freeboard-0.1.32-SHA256SUMS.txt",
+        "size": 218,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.32/freeboard-0.1.32-SHA256SUMS.txt",
+        "download_count": 2,
+        "digest": "sha256:933bc1611b2fcba77a6dfae9590ad5ce039c4fc3521505731938f8e4e49fcf9b"
       }
     ]
   },
@@ -2473,18 +2497,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.8",
     "assets": [
       {
-        "name": "oasis-launcher-1.8-SHA256SUMS.txt",
-        "size": 105,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:f0aa6a443f7a9c006faadfb196729470432fcf6d85142dbac3dfb5b409708090"
-      },
-      {
         "name": "oasis-launcher-1.8-android-release.apk",
         "size": 194589515,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-android-release.apk",
         "download_count": 1,
         "digest": "sha256:7b650ecafc2c4000cd8bbc8f209bf1715f76e991bf246a163ff9bae679f75d26"
+      },
+      {
+        "name": "oasis-launcher-1.8-SHA256SUMS.txt",
+        "size": 105,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:f0aa6a443f7a9c006faadfb196729470432fcf6d85142dbac3dfb5b409708090"
       }
     ]
   },
@@ -2528,13 +2552,6 @@
         "digest": "sha256:29d423c48e785f158dd7b7cca6ace09f3f9f2d9def82849d1b82410f19fd8abc"
       },
       {
-        "name": "moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
-        "size": 51029038,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:80b5e5969ec937cac06a9cabc5cfc02ba90cf33f67d636c44a4e95cc7153d167"
-      },
-      {
         "name": "moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
         "size": 38864056,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
@@ -2542,18 +2559,25 @@
         "digest": "sha256:df2481d62c24a54f6f19ca6e21df9f941e02882e1ac091d74f75634661bcd4b2"
       },
       {
-        "name": "moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
-        "size": 57633726,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:88004234dff906ff6b5dd9402118e14047f89ddae3e17f32f7771a445e59ae47"
-      },
-      {
         "name": "moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
         "size": 108721507,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
         "download_count": 1,
         "digest": "sha256:914ff45a4affa67c2047751d504e22c2d96500c165cadebbd43c0d83204901be"
+      },
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
+        "size": 51029038,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:80b5e5969ec937cac06a9cabc5cfc02ba90cf33f67d636c44a4e95cc7153d167"
+      },
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
+        "size": 57633726,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:88004234dff906ff6b5dd9402118e14047f89ddae3e17f32f7771a445e59ae47"
       },
       {
         "name": "moonlight-2026.12.08-SHA256SUMS.txt",
@@ -2597,18 +2621,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.0",
     "assets": [
       {
-        "name": "freechat-1.1.0-android-debug.apk",
-        "size": 138927775,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-android-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:93eda4730031960aa64031474e50f0252d76d926c4d45a0b53dbc8e370f136f8"
-      },
-      {
         "name": "freechat-1.1.0-SHA256SUMS.txt",
         "size": 99,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:3a407b4af380d3a7769e5d069fc632322e3c72bf00b06e7e86fb32cab7a59bf0"
+      },
+      {
+        "name": "freechat-1.1.0-android-debug.apk",
+        "size": 138927775,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.0/freechat-1.1.0-android-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:93eda4730031960aa64031474e50f0252d76d926c4d45a0b53dbc8e370f136f8"
       }
     ]
   },
@@ -2621,18 +2645,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-211-g65387da5e",
     "assets": [
       {
-        "name": "freeboard-0.1.30-211-g65387da5e-android-stable-debug.apk",
-        "size": 99780462,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-211-g65387da5e/freeboard-0.1.30-211-g65387da5e-android-stable-debug.apk",
-        "download_count": 2,
-        "digest": "sha256:104fef83aaa2275359323667e157a4e7ae3c9b98ada4de5421990ea59915116f"
-      },
-      {
         "name": "freeboard-0.1.30-211-g65387da5e-android-unstable-debug.apk",
         "size": 99705880,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-211-g65387da5e/freeboard-0.1.30-211-g65387da5e-android-unstable-debug.apk",
         "download_count": 1,
         "digest": "sha256:5e6da9780aa7b0f538598b7b2b3a256689eb44ecfa3ddcc854b8b49b829ac0f3"
+      },
+      {
+        "name": "freeboard-0.1.30-211-g65387da5e-android-stable-debug.apk",
+        "size": 99780462,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-211-g65387da5e/freeboard-0.1.30-211-g65387da5e-android-stable-debug.apk",
+        "download_count": 2,
+        "digest": "sha256:104fef83aaa2275359323667e157a4e7ae3c9b98ada4de5421990ea59915116f"
       },
       {
         "name": "freeboard-0.1.30-211-g65387da5e-SHA256SUMS.txt",
@@ -2659,18 +2683,18 @@
         "digest": "sha256:8ffa1497df48fb8f2aa12d08afa9379e465adb91423b85ebeaa83095073282b3"
       },
       {
-        "name": "freeboard-0.1.30-187-g9940f4fdc-android-unstable-debug.apk",
-        "size": 99527925,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-187-g9940f4fdc/freeboard-0.1.30-187-g9940f4fdc-android-unstable-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:0a2338ef631d2ba9b23d72871f8f16c8a9efa79c5462ab35dcabbd6b24f3e9e8"
-      },
-      {
         "name": "freeboard-0.1.30-187-g9940f4fdc-SHA256SUMS.txt",
         "size": 248,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-187-g9940f4fdc/freeboard-0.1.30-187-g9940f4fdc-SHA256SUMS.txt",
         "download_count": 2,
         "digest": "sha256:c0d730dd448731786d45745d92b6de30cf89abc1b7dd21c59db55854675d5fe4"
+      },
+      {
+        "name": "freeboard-0.1.30-187-g9940f4fdc-android-unstable-debug.apk",
+        "size": 99527925,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-187-g9940f4fdc/freeboard-0.1.30-187-g9940f4fdc-android-unstable-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:0a2338ef631d2ba9b23d72871f8f16c8a9efa79c5462ab35dcabbd6b24f3e9e8"
       }
     ]
   },
@@ -2683,11 +2707,11 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-179-gfbd3bb63e",
     "assets": [
       {
-        "name": "freeboard-0.1.30-179-gfbd3bb63e-android-stable-debug.apk",
-        "size": 99557183,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-179-gfbd3bb63e/freeboard-0.1.30-179-gfbd3bb63e-android-stable-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:422a018e34faa8c4ff83169b563f7944e8fb328d2f2e0a92aa6ba829d72a4d1d"
+        "name": "freeboard-0.1.30-179-gfbd3bb63e-SHA256SUMS.txt",
+        "size": 248,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-179-gfbd3bb63e/freeboard-0.1.30-179-gfbd3bb63e-SHA256SUMS.txt",
+        "download_count": 2,
+        "digest": "sha256:16579f55b0376f81cb320297881fe2cc6e441bb30470b08affd9ccf64f4550a1"
       },
       {
         "name": "freeboard-0.1.30-179-gfbd3bb63e-android-unstable-debug.apk",
@@ -2697,11 +2721,11 @@
         "digest": "sha256:4b3cb01506ea15dc2abb761ddf8083fd83fdf3f72d65101e74642eb5b82b5c46"
       },
       {
-        "name": "freeboard-0.1.30-179-gfbd3bb63e-SHA256SUMS.txt",
-        "size": 248,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-179-gfbd3bb63e/freeboard-0.1.30-179-gfbd3bb63e-SHA256SUMS.txt",
-        "download_count": 2,
-        "digest": "sha256:16579f55b0376f81cb320297881fe2cc6e441bb30470b08affd9ccf64f4550a1"
+        "name": "freeboard-0.1.30-179-gfbd3bb63e-android-stable-debug.apk",
+        "size": 99557183,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-179-gfbd3bb63e/freeboard-0.1.30-179-gfbd3bb63e-android-stable-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:422a018e34faa8c4ff83169b563f7944e8fb328d2f2e0a92aa6ba829d72a4d1d"
       }
     ]
   },
@@ -2714,18 +2738,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-142-g5c72d81be",
     "assets": [
       {
-        "name": "freeboard-0.1.30-142-g5c72d81be-android-release.apk",
-        "size": 35388828,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-android-release.apk",
-        "download_count": 1,
-        "digest": "sha256:5159c4233fd869f3e1a0589c230c540edef7bd3822278a8e34ffeefd8756256f"
-      },
-      {
         "name": "freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
         "size": 118,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:0d9173cf06e0a4f50b063903e66398d45ffd77cddc24ce7e96561e07de8f5046"
+      },
+      {
+        "name": "freeboard-0.1.30-142-g5c72d81be-android-release.apk",
+        "size": 35388828,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-142-g5c72d81be/freeboard-0.1.30-142-g5c72d81be-android-release.apk",
+        "download_count": 1,
+        "digest": "sha256:5159c4233fd869f3e1a0589c230c540edef7bd3822278a8e34ffeefd8756256f"
       }
     ]
   },
@@ -2762,18 +2786,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.30-124-gef83ffdef",
     "assets": [
       {
-        "name": "freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
-        "size": 35302073,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
-        "download_count": 2,
-        "digest": "sha256:0fe978fe842bd54f38c7ab046f852931dab252d9ea1edb7973b4b7d9d48fbfe5"
-      },
-      {
         "name": "freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
         "size": 127,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:7df1fa087cc372879dec85f0318a3d9352cee15db76c0f240673b0b455caaf75"
+      },
+      {
+        "name": "freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
+        "size": 35302073,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.30-124-gef83ffdef/freeboard-0.1.30-124-gef83ffdef-android-unstable-release.apk",
+        "download_count": 2,
+        "digest": "sha256:0fe978fe842bd54f38c7ab046f852931dab252d9ea1edb7973b4b7d9d48fbfe5"
       }
     ]
   },
@@ -2786,18 +2810,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.3",
     "assets": [
       {
-        "name": "couchfront-1.1.3-SHA256SUMS.txt",
-        "size": 104,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:a690912ab62820b3caced75aa69f9b6abf258dbb23d57113c0ea0dfc120a5bce"
-      },
-      {
         "name": "couchfront-1.1.3-windows-portable.exe",
         "size": 21172224,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-windows-portable.exe",
         "download_count": 1,
         "digest": "sha256:f3943545bbac340b2ac65877a743a11e205ee943c5a5c962bf331abcd1515c9a"
+      },
+      {
+        "name": "couchfront-1.1.3-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.3/couchfront-1.1.3-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:a690912ab62820b3caced75aa69f9b6abf258dbb23d57113c0ea0dfc120a5bce"
       }
     ]
   },
@@ -2858,18 +2882,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.6",
     "assets": [
       {
-        "name": "oasis-launcher-1.6-android-release.apk",
-        "size": 194484128,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-android-release.apk",
-        "download_count": 1,
-        "digest": "sha256:f98ca9935881e3bb8c899c462302bcf7579322fe0b7a5d50ee7b8c25844cdbbc"
-      },
-      {
         "name": "oasis-launcher-1.6-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:9c66e08c40e253b1adad32fe60ed2623be8531dab858261f194eb0d4141d92ba"
+      },
+      {
+        "name": "oasis-launcher-1.6-android-release.apk",
+        "size": 194484128,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.6/oasis-launcher-1.6-android-release.apk",
+        "download_count": 1,
+        "digest": "sha256:f98ca9935881e3bb8c899c462302bcf7579322fe0b7a5d50ee7b8c25844cdbbc"
       }
     ]
   },
@@ -2882,18 +2906,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.5",
     "assets": [
       {
-        "name": "oasis-launcher-1.5-android-release.apk",
-        "size": 194467744,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.5/oasis-launcher-1.5-android-release.apk",
-        "download_count": 1,
-        "digest": "sha256:32be82ea2d1945198d40f9351b8295b4e3ff669dced461045f73ef6fa3b534b1"
-      },
-      {
         "name": "oasis-launcher-1.5-SHA256SUMS.txt",
         "size": 106,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.5/oasis-launcher-1.5-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:ee5df6cf226416df6d4d4740e95b5a96fdddc066ca98500ac9050069fbf295f2"
+      },
+      {
+        "name": "oasis-launcher-1.5-android-release.apk",
+        "size": 194467744,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.5/oasis-launcher-1.5-android-release.apk",
+        "download_count": 1,
+        "digest": "sha256:32be82ea2d1945198d40f9351b8295b4e3ff669dced461045f73ef6fa3b534b1"
       }
     ]
   },
@@ -2906,18 +2930,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.4",
     "assets": [
       {
-        "name": "oasis-launcher-1.4-android-release.apk",
-        "size": 194467740,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-android-release.apk",
-        "download_count": 3,
-        "digest": "sha256:b7dd0ef5cb814b52a53ac8156ea3d5fd69b47a7ed2ac5e1ea0d56fe3b81e9c5b"
-      },
-      {
         "name": "oasis-launcher-1.4-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:463e69034b55c76c9bd8cc6fe19135003165f6e4a006d427fa4bf35c76c2fbdd"
+      },
+      {
+        "name": "oasis-launcher-1.4-android-release.apk",
+        "size": 194467740,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.4/oasis-launcher-1.4-android-release.apk",
+        "download_count": 3,
+        "digest": "sha256:b7dd0ef5cb814b52a53ac8156ea3d5fd69b47a7ed2ac5e1ea0d56fe3b81e9c5b"
       }
     ]
   },
@@ -2978,18 +3002,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/webpage-parser-v0.0.0-7681c2e",
     "assets": [
       {
-        "name": "webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
-        "size": 112,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:0b48f66b894c9e70726293619fe994d1e7a809e812c97606820b97a9bc2a16c0"
-      },
-      {
         "name": "webpage-parser-0.0.0-7681c2e-windows-main.exe",
         "size": 17999376,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-windows-main.exe",
         "download_count": 1,
         "digest": "sha256:a8c9aaf219d46ee4c4d5a951a291d1ba350fd31384488f4d4999bee8e699ac5d"
+      },
+      {
+        "name": "webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
+        "size": 112,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/webpage-parser-v0.0.0-7681c2e/webpage-parser-0.0.0-7681c2e-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:0b48f66b894c9e70726293619fe994d1e7a809e812c97606820b97a9bc2a16c0"
       }
     ]
   },
@@ -3026,18 +3050,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/stremio-switch-v0.5.0",
     "assets": [
       {
-        "name": "stremio-switch-0.5.0-SHA256SUMS.txt",
-        "size": 189,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/stremio-switch-v0.5.0/stremio-switch-0.5.0-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:239fd65c526af0e865f5eda165cba92e0e2bf3800ff667aa5f954bc49a31f640"
-      },
-      {
         "name": "stremio-switch-0.5.0-switch.nro",
         "size": 32548250,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/stremio-switch-v0.5.0/stremio-switch-0.5.0-switch.nro",
         "download_count": 2,
         "digest": "sha256:8bbbe759b6922b297d661ae35ce3bbdaf3e9ae41519e5ec7792211646cfe1f39"
+      },
+      {
+        "name": "stremio-switch-0.5.0-SHA256SUMS.txt",
+        "size": 189,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/stremio-switch-v0.5.0/stremio-switch-0.5.0-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:239fd65c526af0e865f5eda165cba92e0e2bf3800ff667aa5f954bc49a31f640"
       },
       {
         "name": "stremio-switch-0.5.0.zip",
@@ -3081,11 +3105,11 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/moonlight-v3",
     "assets": [
       {
-        "name": "moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
-        "size": 41352081,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
+        "name": "moonlight-3-android-nonroot_game-universal-debug.apk",
+        "size": 108714079,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-universal-debug.apk",
         "download_count": 1,
-        "digest": "sha256:5667582dfb5685d4fb192ab59662d4a109e6f8708e6bf538e001978a418c9cf6"
+        "digest": "sha256:22d8daad49d6701d86bd84edcf166dbc6023b37c8a09470a74f3afb606c0d05f"
       },
       {
         "name": "moonlight-3-android-nonroot_game-armeabi-v7a-debug.apk",
@@ -3095,18 +3119,11 @@
         "digest": "sha256:f19e9fcba49509d99fdd087a4d86781caa85786ba9236235eacd5b60503dd7cc"
       },
       {
-        "name": "moonlight-3-android-nonroot_game-universal-debug.apk",
-        "size": 108714079,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-universal-debug.apk",
+        "name": "moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
+        "size": 41352081,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-arm64-v8a-debug.apk",
         "download_count": 1,
-        "digest": "sha256:22d8daad49d6701d86bd84edcf166dbc6023b37c8a09470a74f3afb606c0d05f"
-      },
-      {
-        "name": "moonlight-3-android-nonroot_game-x86-debug.apk",
-        "size": 51021521,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:016952c51e1130f7423a4f39d381b3a36c1f2e70a583d39ffc32ec5de7553712"
+        "digest": "sha256:5667582dfb5685d4fb192ab59662d4a109e6f8708e6bf538e001978a418c9cf6"
       },
       {
         "name": "moonlight-3-android-nonroot_game-x86_64-debug.apk",
@@ -3114,6 +3131,13 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86_64-debug.apk",
         "download_count": 1,
         "digest": "sha256:8ee9f462de67306014eeeaf520344ac52f23245d673c57df62bd8705129e2ae9"
+      },
+      {
+        "name": "moonlight-3-android-nonroot_game-x86-debug.apk",
+        "size": 51021521,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v3/moonlight-3-android-nonroot_game-x86-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:016952c51e1130f7423a4f39d381b3a36c1f2e70a583d39ffc32ec5de7553712"
       },
       {
         "name": "moonlight-3-SHA256SUMS.txt",
@@ -3133,18 +3157,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/integer-scale-v0.0.0-65e9c1e",
     "assets": [
       {
-        "name": "integer-scale-0.0.0-65e9c1e-powershell.ps1",
-        "size": 30586,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-powershell.ps1",
-        "download_count": 2,
-        "digest": "sha256:ec6e9eb252cab483799daeae562618261b5fcad4e6e343f8009a2fc8525aa18a"
-      },
-      {
         "name": "integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:9b917996c43f09efcdcf72800e70a25dc2a30bd30731e7e8d6121393ed1ffbb1"
+      },
+      {
+        "name": "integer-scale-0.0.0-65e9c1e-powershell.ps1",
+        "size": 30586,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/integer-scale-v0.0.0-65e9c1e/integer-scale-0.0.0-65e9c1e-powershell.ps1",
+        "download_count": 2,
+        "digest": "sha256:ec6e9eb252cab483799daeae562618261b5fcad4e6e343f8009a2fc8525aa18a"
       }
     ]
   },
@@ -3195,18 +3219,18 @@
         "digest": "sha256:66344db5846993aca00c362748a39c51ec3c82ce1eb0f03386445da820ebabea"
       },
       {
-        "name": "couchfront-1.1.111-windows-portable.exe",
-        "size": 20592640,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-portable.exe",
-        "download_count": 1,
-        "digest": "sha256:a4e588dd52c520e31c0d27308be31741ee472658095ce10b0eea1db217672050"
-      },
-      {
         "name": "couchfront-1.1.111-windows-setup.exe",
         "size": 5352702,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-setup.exe",
         "download_count": 1,
         "digest": "sha256:1ebcde7228d5f6ca74970ccb0b2b9fad6996ad6f0264a1bcf169169d2b9ef511"
+      },
+      {
+        "name": "couchfront-1.1.111-windows-portable.exe",
+        "size": 20592640,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.111/couchfront-1.1.111-windows-portable.exe",
+        "download_count": 1,
+        "digest": "sha256:a4e588dd52c520e31c0d27308be31741ee472658095ce10b0eea1db217672050"
       }
     ]
   },
@@ -3219,18 +3243,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/android-resolution-changer-v1.0.18",
     "assets": [
       {
+        "name": "android-resolution-changer-1.0.18-SHA256SUMS.txt",
+        "size": 350,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-SHA256SUMS.txt",
+        "download_count": 1,
+        "digest": "sha256:310af10362f6a9badfe6355bc3bfaf240fd559940f98e8c7232abceeb4b9028f"
+      },
+      {
         "name": "android-resolution-changer-1.0.18-android-debug.apk",
         "size": 25877148,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-debug.apk",
         "download_count": 2,
         "digest": "sha256:7f3092ce115069e012d12c509f2bf0f9b3a7f63322da6fe12f41e057d5a7a603"
-      },
-      {
-        "name": "android-resolution-changer-1.0.18-android-release.apk",
-        "size": 21203627,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-release.apk",
-        "download_count": 0,
-        "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       },
       {
         "name": "android-resolution-changer-1.0.18-android.apk",
@@ -3240,11 +3264,11 @@
         "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       },
       {
-        "name": "android-resolution-changer-1.0.18-SHA256SUMS.txt",
-        "size": 350,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-SHA256SUMS.txt",
-        "download_count": 1,
-        "digest": "sha256:310af10362f6a9badfe6355bc3bfaf240fd559940f98e8c7232abceeb4b9028f"
+        "name": "android-resolution-changer-1.0.18-android-release.apk",
+        "size": 21203627,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.18/android-resolution-changer-1.0.18-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:1e17936ef753b8579b93515bc164dc31e7d239b300064c507117b62f78d9a8d4"
       }
     ]
   }
