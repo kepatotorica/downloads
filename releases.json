@@ -11,14 +11,14 @@
         "name": "readalong-1.0.25-android-release.apk",
         "size": 107542626,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.25/readalong-1.0.25-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:305bfcc14404eb4f429d6fbd74748bcc06d671091eea063a37c3f1c512e87fa2"
       },
       {
         "name": "readalong-1.0.25-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.25/readalong-1.0.25-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:ed8cd45b23ad5ff70eff096d00f071886721e946809a3f8e6dcc2cfa033eddb1"
       }
     ]
@@ -59,15 +59,39 @@
         "name": "oasis-launcher-1.11.6-android-release.apk",
         "size": 196385554,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.6/oasis-launcher-1.11.6-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:ccf82d54f50fcf50029600835686c4e710282794119088749122354fbdcce56c"
       },
       {
         "name": "oasis-launcher-1.11.6-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.6/oasis-launcher-1.11.6-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:9196eb338751c6feaa980a434f9d1efae67809035efde3f03ec41f6dedd1b509"
+      }
+    ]
+  },
+  {
+    "tag_name": "freechat-v1.1.13",
+    "name": "FreeChat 1.1.13",
+    "body": "FreeChat 1.1.13",
+    "published_at": "2026-12-28T20:57:53Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freechat-v1.1.13",
+    "assets": [
+      {
+        "name": "freechat-1.1.13-android-release.apk",
+        "size": 111831279,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.13/freechat-1.1.13-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:8a276ac233ac3dac2902e93337b469afceebd947beb6f4203ab08250b414be5d"
+      },
+      {
+        "name": "freechat-1.1.13-SHA256SUMS.txt",
+        "size": 103,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.13/freechat-1.1.13-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:9d1e254027ee42e492cb809cfb454f81197800be92bc556672e789cf6ea1e283"
       }
     ]
   },
