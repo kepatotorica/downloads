@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.24",
+    "name": "ReadAlong 1.0.24",
+    "body": "ReadAlong 1.0.24",
+    "published_at": "2026-12-28T17:22:53Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.24",
+    "assets": [
+      {
+        "name": "readalong-1.0.24-android-release.apk",
+        "size": 107542626,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.24/readalong-1.0.24-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:1a4ab61fd7a0bc972230c8ef20b9baac3af451def9833860947b936c98bbb108"
+      },
+      {
+        "name": "readalong-1.0.24-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.24/readalong-1.0.24-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:fa207c5b7bb356ac9e00774690e3d992977d4d66e2e6783dcc4c4ac0d8d839d8"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.23",
     "name": "ReadAlong 1.0.23",
     "body": "ReadAlong 1.0.23",
@@ -11,14 +35,14 @@
         "name": "readalong-1.0.23-android-release.apk",
         "size": 107541902,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.23/readalong-1.0.23-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:3da828af57d9bc62f78cd6d30242b046391fecc9a6e68ebc1507241f7a0cfdfc"
       },
       {
         "name": "readalong-1.0.23-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.23/readalong-1.0.23-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:5b13f5fecf617d029e6aff9da94f3674d69aef7e3e80a95181547cb66be28272"
       }
     ]
@@ -83,7 +107,7 @@
         "name": "freeboard-0.1.65-android-stable-debug.apk",
         "size": 111263552,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.65/freeboard-0.1.65-android-stable-debug.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:d89ecde79eadac21487262880c25c4044eaf6aeb1ec4f5ff4bef39a459dee3e2"
       },
       {
@@ -1174,7 +1198,7 @@
         "name": "freechat-1.1.10-android-release.apk",
         "size": 115228680,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.10/freechat-1.1.10-android-release.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:b9f2324655f4f93c77382d9787e77255d9de64e23d410d7d2ea5b96c6eb1d1d4"
       },
       {
