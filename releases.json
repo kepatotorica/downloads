@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.25",
+    "name": "ReadAlong 1.0.25",
+    "body": "ReadAlong 1.0.25",
+    "published_at": "2026-12-28T17:40:10Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.25",
+    "assets": [
+      {
+        "name": "readalong-1.0.25-android-release.apk",
+        "size": 107542626,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.25/readalong-1.0.25-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:305bfcc14404eb4f429d6fbd74748bcc06d671091eea063a37c3f1c512e87fa2"
+      },
+      {
+        "name": "readalong-1.0.25-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.25/readalong-1.0.25-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:ed8cd45b23ad5ff70eff096d00f071886721e946809a3f8e6dcc2cfa033eddb1"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.24",
     "name": "ReadAlong 1.0.24",
     "body": "ReadAlong 1.0.24",
@@ -11,14 +35,14 @@
         "name": "readalong-1.0.24-android-release.apk",
         "size": 107542626,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.24/readalong-1.0.24-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:1a4ab61fd7a0bc972230c8ef20b9baac3af451def9833860947b936c98bbb108"
       },
       {
         "name": "readalong-1.0.24-SHA256SUMS.txt",
         "size": 104,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.24/readalong-1.0.24-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:fa207c5b7bb356ac9e00774690e3d992977d4d66e2e6783dcc4c4ac0d8d839d8"
       }
     ]
@@ -2545,18 +2569,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.8",
     "assets": [
       {
-        "name": "oasis-launcher-1.8-android-release.apk",
-        "size": 194589515,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-android-release.apk",
-        "download_count": 1,
-        "digest": "sha256:7b650ecafc2c4000cd8bbc8f209bf1715f76e991bf246a163ff9bae679f75d26"
-      },
-      {
         "name": "oasis-launcher-1.8-SHA256SUMS.txt",
         "size": 105,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:f0aa6a443f7a9c006faadfb196729470432fcf6d85142dbac3dfb5b409708090"
+      },
+      {
+        "name": "oasis-launcher-1.8-android-release.apk",
+        "size": 194589515,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.8/oasis-launcher-1.8-android-release.apk",
+        "download_count": 1,
+        "digest": "sha256:7b650ecafc2c4000cd8bbc8f209bf1715f76e991bf246a163ff9bae679f75d26"
       }
     ]
   },
