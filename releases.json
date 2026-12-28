@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "readalong-v1.0.23",
+    "name": "ReadAlong 1.0.23",
+    "body": "ReadAlong 1.0.23",
+    "published_at": "2026-12-28T03:33:58Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/readalong-v1.0.23",
+    "assets": [
+      {
+        "name": "readalong-1.0.23-android-release.apk",
+        "size": 107541902,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.23/readalong-1.0.23-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:3da828af57d9bc62f78cd6d30242b046391fecc9a6e68ebc1507241f7a0cfdfc"
+      },
+      {
+        "name": "readalong-1.0.23-SHA256SUMS.txt",
+        "size": 104,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.23/readalong-1.0.23-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:5b13f5fecf617d029e6aff9da94f3674d69aef7e3e80a95181547cb66be28272"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.22",
     "name": "ReadAlong 1.0.22",
     "body": "ReadAlong 1.0.22",
@@ -11,7 +35,7 @@
         "name": "readalong-1.0.22-android-release.apk",
         "size": 106209510,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/readalong-v1.0.22/readalong-1.0.22-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:8b57a7e7021b819d137c03e070e78247fd716531be69f2e908faf956494077fa"
       },
       {
@@ -59,14 +83,14 @@
         "name": "freeboard-0.1.65-android-stable-debug.apk",
         "size": 111263552,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.65/freeboard-0.1.65-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:d89ecde79eadac21487262880c25c4044eaf6aeb1ec4f5ff4bef39a459dee3e2"
       },
       {
         "name": "freeboard-0.1.65-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.65/freeboard-0.1.65-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:8b674695916d31b15a6223e12874c77ab2f6a10e6c6e5d04714a744eae324b21"
       }
     ]
@@ -2552,20 +2576,6 @@
         "digest": "sha256:29d423c48e785f158dd7b7cca6ace09f3f9f2d9def82849d1b82410f19fd8abc"
       },
       {
-        "name": "moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
-        "size": 38864056,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
-        "download_count": 2,
-        "digest": "sha256:df2481d62c24a54f6f19ca6e21df9f941e02882e1ac091d74f75634661bcd4b2"
-      },
-      {
-        "name": "moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
-        "size": 108721507,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:914ff45a4affa67c2047751d504e22c2d96500c165cadebbd43c0d83204901be"
-      },
-      {
         "name": "moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
         "size": 51029038,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86-debug.apk",
@@ -2573,11 +2583,25 @@
         "digest": "sha256:80b5e5969ec937cac06a9cabc5cfc02ba90cf33f67d636c44a4e95cc7153d167"
       },
       {
+        "name": "moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
+        "size": 38864056,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-armeabi-v7a-debug.apk",
+        "download_count": 2,
+        "digest": "sha256:df2481d62c24a54f6f19ca6e21df9f941e02882e1ac091d74f75634661bcd4b2"
+      },
+      {
         "name": "moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
         "size": 57633726,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-x86_64-debug.apk",
         "download_count": 1,
         "digest": "sha256:88004234dff906ff6b5dd9402118e14047f89ddae3e17f32f7771a445e59ae47"
+      },
+      {
+        "name": "moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
+        "size": 108721507,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/moonlight-v2026.12.08/moonlight-2026.12.08-android-nonroot_game-universal-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:914ff45a4affa67c2047751d504e22c2d96500c165cadebbd43c0d83204901be"
       },
       {
         "name": "moonlight-2026.12.08-SHA256SUMS.txt",
@@ -3029,7 +3053,7 @@
         "name": "unscope-0.14.0-android.apk",
         "size": 9371834,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/unscope-v0.14.0/unscope-0.14.0-android.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:d363f6ae8ff04c38940e95425dfcca91058a12344f88599a9a52466a54abf364"
       },
       {
