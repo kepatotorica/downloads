@@ -48,6 +48,30 @@
     ]
   },
   {
+    "tag_name": "oasis-launcher-v1.11.6",
+    "name": "Oasis Launcher 1.11.6",
+    "body": "Oasis Launcher 1.11.6",
+    "published_at": "2026-12-28T17:47:18Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.6",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.11.6-android-release.apk",
+        "size": 196385554,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.6/oasis-launcher-1.11.6-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:ccf82d54f50fcf50029600835686c4e710282794119088749122354fbdcce56c"
+      },
+      {
+        "name": "oasis-launcher-1.11.6-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.6/oasis-launcher-1.11.6-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:9196eb338751c6feaa980a434f9d1efae67809035efde3f03ec41f6dedd1b509"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.23",
     "name": "ReadAlong 1.0.23",
     "body": "ReadAlong 1.0.23",
