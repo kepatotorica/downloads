@@ -72,6 +72,30 @@
     ]
   },
   {
+    "tag_name": "mroctopus-v0.1.1",
+    "name": "MrOctopus 0.1.1",
+    "body": "MrOctopus 0.1.1 Android APK. Offline board management: cached board state, offline task add/edit/delete/move, and automatic replay/merge when the server reconnects.",
+    "published_at": "2026-12-29T18:11:11Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/mroctopus-v0.1.1",
+    "assets": [
+      {
+        "name": "mroctopus-0.1.1-android-debug.apk",
+        "size": 9930535,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.1/mroctopus-0.1.1-android-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:c3294a40ff29b2535a9335c1352abc45cd5432f95f591485ead73dfd6043c7e3"
+      },
+      {
+        "name": "mroctopus-0.1.1-SHA256SUMS.txt",
+        "size": 100,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.1/mroctopus-0.1.1-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:d40772e79100788b4bf37aa3992050ab7c8d0385e38a55eb6cd0d86af942231d"
+      }
+    ]
+  },
+  {
     "tag_name": "freechat-v1.1.13",
     "name": "FreeChat 1.1.13",
     "body": "FreeChat 1.1.13",
@@ -83,14 +107,14 @@
         "name": "freechat-1.1.13-android-release.apk",
         "size": 111831279,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.13/freechat-1.1.13-android-release.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:8a276ac233ac3dac2902e93337b469afceebd947beb6f4203ab08250b414be5d"
       },
       {
         "name": "freechat-1.1.13-SHA256SUMS.txt",
         "size": 103,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.13/freechat-1.1.13-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:9d1e254027ee42e492cb809cfb454f81197800be92bc556672e789cf6ea1e283"
       }
     ]
