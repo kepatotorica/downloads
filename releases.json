@@ -11,15 +11,39 @@
         "name": "freeboard-0.1.67-android-stable-debug.apk",
         "size": 111274740,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.67/freeboard-0.1.67-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:635bf3ef16c41c41ed960cef8ad0759a0a8533af9401177940c7ca8aa70e6451"
       },
       {
         "name": "freeboard-0.1.67-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.67/freeboard-0.1.67-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:d12db27516f59337fe7698b2c0f388fcae899202f2c48ddf3a05cde04a4bfd00"
+      }
+    ]
+  },
+  {
+    "tag_name": "couchfront-v1.1.18",
+    "name": "Couchfront 1.1.18",
+    "body": "Couchfront 1.1.18",
+    "published_at": "2026-12-30T17:04:38Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/couchfront-v1.1.18",
+    "assets": [
+      {
+        "name": "couchfront-1.1.18-SHA256SUMS.txt",
+        "size": 106,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.18/couchfront-1.1.18-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:48445389f0adf638b1b5be6ac1dbd43a2f5b8e641c217bf55210657258053971"
+      },
+      {
+        "name": "couchfront-1.1.18-windows-portable.exe",
+        "size": 21564928,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.18/couchfront-1.1.18-windows-portable.exe",
+        "download_count": 0,
+        "digest": "sha256:a7dd5c002ed9ecf5de7ce511968e737dea794765e2f88bce70cb423d7d43fa88"
       }
     ]
   },
@@ -35,14 +59,14 @@
         "name": "couchfront-1.1.17-SHA256SUMS.txt",
         "size": 106,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.17/couchfront-1.1.17-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:ad576190887eb4bbeca046e2dbccf071d19eba28530801347a969f79679db5da"
       },
       {
         "name": "couchfront-1.1.17-windows-portable.exe",
         "size": 21564928,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.17/couchfront-1.1.17-windows-portable.exe",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:db3fd3fddd9190daa269e62cadff35db27a073316ea7f43a34a261d52c742277"
       }
     ]
@@ -2510,18 +2534,18 @@
         "digest": "sha256:9d166943b05e60a1fb7ab89bb3d5e00e6799159c6ef172e8a9f57500753c3540"
       },
       {
-        "name": "freeboard-0.1.34-android-unstable-debug.apk",
-        "size": 110876257,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-android-unstable-debug.apk",
-        "download_count": 1,
-        "digest": "sha256:057f4c8185b74a949648adfce69996d042da2cf40c32d9da1700ee2fc0dae0b0"
-      },
-      {
         "name": "freeboard-0.1.34-SHA256SUMS.txt",
         "size": 218,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-SHA256SUMS.txt",
         "download_count": 1,
         "digest": "sha256:8e1d1904c1a90ef1579a8756160e5f170702fe5f2e392e5c2bcb02aab599bbd9"
+      },
+      {
+        "name": "freeboard-0.1.34-android-unstable-debug.apk",
+        "size": 110876257,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.34/freeboard-0.1.34-android-unstable-debug.apk",
+        "download_count": 1,
+        "digest": "sha256:057f4c8185b74a949648adfce69996d042da2cf40c32d9da1700ee2fc0dae0b0"
       }
     ]
   },
