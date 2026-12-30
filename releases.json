@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.66",
+    "name": "FreeBoard 0.1.66",
+    "body": "FreeBoard 0.1.66 (commit 567e77530f5f)",
+    "published_at": "2026-12-30T03:24:35Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.66",
+    "assets": [
+      {
+        "name": "freeboard-0.1.66-android-stable-debug.apk",
+        "size": 112207320,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.66/freeboard-0.1.66-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:37b6765791ccb34224416919449f3c9c376e7a255354d0d48c3a5516b10391df"
+      },
+      {
+        "name": "freeboard-0.1.66-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.66/freeboard-0.1.66-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:ffdcc15623273afe2b0a7e3216879200ae1224ed8923ea733b180c0b93a8c709"
+      }
+    ]
+  },
+  {
     "tag_name": "readalong-v1.0.25",
     "name": "ReadAlong 1.0.25",
     "body": "ReadAlong 1.0.25",
@@ -83,14 +107,14 @@
         "name": "mroctopus-0.1.1-android-debug.apk",
         "size": 9930535,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.1/mroctopus-0.1.1-android-debug.apk",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:c3294a40ff29b2535a9335c1352abc45cd5432f95f591485ead73dfd6043c7e3"
       },
       {
         "name": "mroctopus-0.1.1-SHA256SUMS.txt",
         "size": 100,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.1/mroctopus-0.1.1-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 2,
         "digest": "sha256:d40772e79100788b4bf37aa3992050ab7c8d0385e38a55eb6cd0d86af942231d"
       }
     ]
@@ -107,7 +131,7 @@
         "name": "freechat-1.1.13-android-release.apk",
         "size": 111831279,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freechat-v1.1.13/freechat-1.1.13-android-release.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:8a276ac233ac3dac2902e93337b469afceebd947beb6f4203ab08250b414be5d"
       },
       {
@@ -203,7 +227,7 @@
         "name": "freeboard-0.1.65-android-stable-debug.apk",
         "size": 111263552,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.65/freeboard-0.1.65-android-stable-debug.apk",
-        "download_count": 2,
+        "download_count": 3,
         "digest": "sha256:d89ecde79eadac21487262880c25c4044eaf6aeb1ec4f5ff4bef39a459dee3e2"
       },
       {
@@ -227,7 +251,7 @@
         "name": "android-resolution-changer-1.0.25-android-release.apk",
         "size": 23560342,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/android-resolution-changer-v1.0.25/android-resolution-changer-1.0.25-android-release.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:e76814c023a3a2a02620cbcd0a6a245972765df04eb98533e2439dc3318ec46d"
       },
       {
@@ -371,7 +395,7 @@
         "name": "freebod-0.1.2-android-debug.apk",
         "size": 9498780,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freebod-v0.1.2/freebod-0.1.2-android-debug.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:5b4ec97bd33a4b5b6079d613d227bcc5ba39eda3673109b8401f124d04fc3e01"
       },
       {
@@ -467,7 +491,7 @@
         "name": "mroctopus-0.1.0-android-debug.apk",
         "size": 8586338,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/mroctopus-v0.1.0/mroctopus-0.1.0-android-debug.apk",
-        "download_count": 1,
+        "download_count": 2,
         "digest": "sha256:b26f11f0c46e49d1a2a8a079408a557d41ccca220b362e3f62a988fac45bd1d5"
       },
       {
