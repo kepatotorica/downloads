@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "freeboard-v0.1.68",
+    "name": "FreeBoard 0.1.68",
+    "body": "FreeBoard 0.1.68 (commit 1227587dc402)",
+    "published_at": "2026-12-30T19:43:52Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.68",
+    "assets": [
+      {
+        "name": "freeboard-0.1.68-android-stable-debug.apk",
+        "size": 111280668,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.68/freeboard-0.1.68-android-stable-debug.apk",
+        "download_count": 0,
+        "digest": "sha256:f64226316dd750af6eb77b83a09236504591ffa9efe9f1627e9e0f4fc1f4a2fc"
+      },
+      {
+        "name": "freeboard-0.1.68-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.68/freeboard-0.1.68-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:3fa962a552cf08b8cf86c1148a2e8d7e082fc2d8538e2b7202e9ab03bf3a7291"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.67",
     "name": "FreeBoard 0.1.67",
     "body": "FreeBoard 0.1.67 (commit 2ec4c2594f12)",
@@ -35,14 +59,14 @@
         "name": "couchfront-1.1.18-SHA256SUMS.txt",
         "size": 106,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.18/couchfront-1.1.18-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:48445389f0adf638b1b5be6ac1dbd43a2f5b8e641c217bf55210657258053971"
       },
       {
         "name": "couchfront-1.1.18-windows-portable.exe",
         "size": 21564928,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/couchfront-v1.1.18/couchfront-1.1.18-windows-portable.exe",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a7dd5c002ed9ecf5de7ce511968e737dea794765e2f88bce70cb423d7d43fa88"
       }
     ]
@@ -2496,18 +2520,18 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.35",
     "assets": [
       {
-        "name": "freeboard-0.1.35-android-stable-debug.apk",
-        "size": 110966807,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-stable-debug.apk",
-        "download_count": 3,
-        "digest": "sha256:72fb88285032eb18db8228e7563501aa0b825da634b91fcf1184a1ba3f4149f9"
-      },
-      {
         "name": "freeboard-0.1.35-android-unstable-debug.apk",
         "size": 110892089,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-unstable-debug.apk",
         "download_count": 1,
         "digest": "sha256:7b3cbb86b8acf3fcfd375875ed678f836088eb2e5826fad2c1d1480facdbcf17"
+      },
+      {
+        "name": "freeboard-0.1.35-android-stable-debug.apk",
+        "size": 110966807,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.35/freeboard-0.1.35-android-stable-debug.apk",
+        "download_count": 3,
+        "digest": "sha256:72fb88285032eb18db8228e7563501aa0b825da634b91fcf1184a1ba3f4149f9"
       },
       {
         "name": "freeboard-0.1.35-SHA256SUMS.txt",
