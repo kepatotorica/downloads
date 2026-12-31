@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "octo-v0.2.0",
+    "name": "Octo 0.2.0",
+    "body": "Standalone zero-dependency Rust BYOK coding agent CLI (150-turn budget, native glob/grep/list_dir, tool-call repair, loop detection, write-overwrite guard, and context pruning).",
+    "published_at": "2026-12-31T20:30:17Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/octo-v0.2.0",
+    "assets": [
+      {
+        "name": "octo-0.2.0-SHA256SUMS.txt",
+        "size": 89,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/octo-v0.2.0/octo-0.2.0-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:21c2009ea5a80930ee15637d18e6df6f7810793c500cd8ea108afe24cb97e5c9"
+      },
+      {
+        "name": "octo-0.2.0-windows.exe",
+        "size": 2546688,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/octo-v0.2.0/octo-0.2.0-windows.exe",
+        "download_count": 0,
+        "digest": "sha256:1802053f9cfbaca4525564f90d42ff78f950efee79f41ec7302d48ff604dfb70"
+      }
+    ]
+  },
+  {
     "tag_name": "oasis-launcher-v1.11.7",
     "name": "Oasis Launcher 1.11.7",
     "body": "Oasis Launcher 1.11.7",
@@ -11,14 +35,14 @@
         "name": "oasis-launcher-1.11.7-android-release.apk",
         "size": 196401938,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.7/oasis-launcher-1.11.7-android-release.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:a8e02449d21dccb79cae0a036a236e5da0ed86a1e013a346d885c4c78e98d5a0"
       },
       {
         "name": "oasis-launcher-1.11.7-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.7/oasis-launcher-1.11.7-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:82d5a15ec3a27c30b9ea75746fdd58ce4f2557ae82068606b1caaf32a4d9a13d"
       }
     ]
