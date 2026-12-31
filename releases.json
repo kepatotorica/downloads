@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "oasis-launcher-v1.11.7",
+    "name": "Oasis Launcher 1.11.7",
+    "body": "Oasis Launcher 1.11.7",
+    "published_at": "2026-12-31T05:07:26Z",
+    "prerelease": false,
+    "html_url": "https://github.com/kepatotorica/downloads/releases/tag/oasis-launcher-v1.11.7",
+    "assets": [
+      {
+        "name": "oasis-launcher-1.11.7-android-release.apk",
+        "size": 196401938,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.7/oasis-launcher-1.11.7-android-release.apk",
+        "download_count": 0,
+        "digest": "sha256:a8e02449d21dccb79cae0a036a236e5da0ed86a1e013a346d885c4c78e98d5a0"
+      },
+      {
+        "name": "oasis-launcher-1.11.7-SHA256SUMS.txt",
+        "size": 109,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/oasis-launcher-v1.11.7/oasis-launcher-1.11.7-SHA256SUMS.txt",
+        "download_count": 0,
+        "digest": "sha256:82d5a15ec3a27c30b9ea75746fdd58ce4f2557ae82068606b1caaf32a4d9a13d"
+      }
+    ]
+  },
+  {
     "tag_name": "freeboard-v0.1.68",
     "name": "FreeBoard 0.1.68",
     "body": "FreeBoard 0.1.68 (commit 1227587dc402)",
@@ -11,14 +35,14 @@
         "name": "freeboard-0.1.68-android-stable-debug.apk",
         "size": 111280668,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.68/freeboard-0.1.68-android-stable-debug.apk",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:f64226316dd750af6eb77b83a09236504591ffa9efe9f1627e9e0f4fc1f4a2fc"
       },
       {
         "name": "freeboard-0.1.68-SHA256SUMS.txt",
         "size": 109,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.68/freeboard-0.1.68-SHA256SUMS.txt",
-        "download_count": 0,
+        "download_count": 1,
         "digest": "sha256:3fa962a552cf08b8cf86c1148a2e8d7e082fc2d8538e2b7202e9ab03bf3a7291"
       }
     ]
@@ -2489,13 +2513,6 @@
     "html_url": "https://github.com/kepatotorica/downloads/releases/tag/freeboard-v0.1.36",
     "assets": [
       {
-        "name": "freeboard-0.1.36-android-stable-debug.apk",
-        "size": 110971583,
-        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-stable-debug.apk",
-        "download_count": 2,
-        "digest": "sha256:4acc86d770e70e6727045cfc37125ad76a356cc6110dab00edb4e08bc5b6b3a5"
-      },
-      {
         "name": "freeboard-0.1.36-android-unstable-debug.apk",
         "size": 110896957,
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-unstable-debug.apk",
@@ -2508,6 +2525,13 @@
         "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-SHA256SUMS.txt",
         "download_count": 2,
         "digest": "sha256:c8834b1defebf6781d20ffbcd99b8f43e6abb412faa92f7b1cfb02975ab44ef7"
+      },
+      {
+        "name": "freeboard-0.1.36-android-stable-debug.apk",
+        "size": 110971583,
+        "browser_download_url": "https://github.com/kepatotorica/downloads/releases/download/freeboard-v0.1.36/freeboard-0.1.36-android-stable-debug.apk",
+        "download_count": 2,
+        "digest": "sha256:4acc86d770e70e6727045cfc37125ad76a356cc6110dab00edb4e08bc5b6b3a5"
       }
     ]
   },
